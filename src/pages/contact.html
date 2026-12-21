@@ -1,0 +1,49 @@
+url: /contact/
+title: Contact
+seo_title: Contact East Indonesia Tours
+description: Plan your trip to East Indonesia. Contact our team in Makassar and Yogyakarta by WhatsApp on +62 811 461 6461 or by email.
+eyebrow: Get in touch
+heading: Let’s Talk About Your Trip
+lead: Tell us where you would like to go. For the fastest reply, message or call us on WhatsApp.
+photo: boat-sunset
+
+<section class="section">
+  <div class="container contact">
+    <form class="contact-form" action="{{whatsapp}}" method="get" data-whatsapp-form>
+      <h2>Send Us Your Plans</h2>
+      <p>Fill in what you know. The form opens WhatsApp with your message ready to send.</p>
+      <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" data-label="Name" required></div>
+      <div class="field"><label for="where">Where would you like to go?</label>
+        <select id="where" data-label="Destination">
+          <option>I need advice</option>
+          <option>Sulawesi</option>
+          <option>Kalimantan</option>
+          <option>Moluccas</option>
+          <option>Papua</option>
+          <option>Island combination</option>
+        </select>
+      </div>
+      <div class="field-pair">
+        <div class="field"><label for="when">When?</label><input id="when" type="text" placeholder="e.g. July, two weeks" data-label="When"></div>
+        <div class="field"><label for="people">How many people?</label><input id="people" type="number" min="1" max="99" data-label="People"></div>
+      </div>
+      <div class="field"><label for="message">Your message</label><textarea id="message" name="text" rows="5" data-label="Message" required></textarea></div>
+      <button class="btn" type="submit">{{icon b-whatsapp}} Continue on WhatsApp</button>
+    </form>
+    <div class="contact-info">
+      <h2>Contact Details</h2>
+      <ul class="contact-list">
+        <li>{{icon b-whatsapp}}<div><h3>WhatsApp and phone</h3><p><a class="notranslate" href="{{whatsapp}}">+62 811 461 6461</a></p></div></li>
+        <li>{{icon i-mail}}<div><h3>Email</h3><p class="notranslate"><a href="mailto:info@eastindonesiatours.com">info@eastindonesiatours.com</a><br>CC: <a href="mailto:budinmks@yahoo.com">budinmks@yahoo.com</a></p></div></li>
+        <li>{{icon i-pin}}<div><h3>Makassar office</h3><address class="notranslate">Veteran Regency Blok B no. 2<br>Jl. Veteran Selatan<br>Makassar 90135, Indonesia</address></div></li>
+        <li>{{icon i-pin}}<div><h3>Yogyakarta office</h3><address class="notranslate">Jl. Brajan Kidul no. 14, Tamantirto<br>Kasihan, Bantul<br>Yogyakarta 55584, Indonesia</address></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-head"><h2>What Happens Next?</h2></div>
+    {{steps}}
+  </div>
+</section>

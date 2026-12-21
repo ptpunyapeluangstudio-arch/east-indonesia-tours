@@ -1,0 +1,10 @@
+# Addresses of the previous WordPress site
+/home/ / 301
+/island-destinations/ /destinations/ 301
+/island-destination/ /destinations/ 301
+/island-combination/ /island-combinations/ 301
+/know-us-more/ /about/ 301
+/contact-us-now/ /contact/ 301
+/breaking-news/ /travel-info/ 301
+/wp-content/uploads/2020/06/Selayar-Island-7-Days-Tour-1.pdf /tours/selayar-island/ 301
+/wp-content/uploads/2022/08/SUMATRA-JAWA-SULAWESI-TOURS-1.pdf /tours/sumatra-java-sulawesi/ 301

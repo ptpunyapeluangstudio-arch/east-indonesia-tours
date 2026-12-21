@@ -1,0 +1,691 @@
+{
+ "toraja": {
+  "caption": "Tongkonan houses, Toraja",
+  "alt": "Tongkonan houses with sweeping roofs in Tana Toraja",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tongkonan": {
+  "caption": "Tongkonan, Toraja",
+  "alt": "Traditional tongkonan house among trees in Toraja",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tau-tau": {
+  "caption": "Tau-tau statues, Lemo",
+  "alt": "Wooden tau-tau statues on balconies in the cliff face at Lemo",
+  "w": 800,
+  "h": 450,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "toraja-highland": {
+  "caption": "Village in the Toraja highlands",
+  "alt": "Village on a forested mountainside in the Toraja highlands",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "toraja-grave": {
+  "caption": "Traditional grave, Tana Toraja",
+  "alt": "Old wooden coffins below a cliff in Tana Toraja",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "toraja-ceremony": {
+  "caption": "Ceremony, Toraja",
+  "alt": "Men in black forming a circle at a Torajan ceremony",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "toraja-dance": {
+  "caption": "Traditional dancers, Toraja",
+  "alt": "Torajan dancers in red with horned headdresses",
+  "w": 800,
+  "h": 534,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "rammang": {
+  "caption": "Rammang-Rammang near Makassar",
+  "alt": "Limestone cliffs of Rammang-Rammang above a river",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "ricefields": {
+  "caption": "Walking through rice fields",
+  "alt": "Two travellers walking through green rice fields below palm trees",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "togian": {
+  "caption": "Sunset, Togian Islands",
+  "alt": "Sunset behind a pier in the Togian Islands",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "bada-road": {
+  "caption": "On the way through Bada Valley",
+  "alt": "Off-road vehicle crossing the grassland of Bada Valley",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "selayar-beach": {
+  "caption": "A beach on Selayar Island",
+  "alt": "White beach and blue bay below dry hills on Selayar Island",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tangkoko": {
+  "caption": "Trekking in Tangkoko",
+  "alt": "Two hikers on a forest path in Tangkoko National Park",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "lake-tempe": {
+  "caption": "Floating village, Lake Tempe",
+  "alt": "Floating houses on Lake Tempe near Sengkang",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "boatbuilding": {
+  "caption": "Traditional boat building, Bulukumba",
+  "alt": "Large wooden ship under construction on the beach in Bulukumba",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "megalith": {
+  "caption": "Megalith, Bada Valley",
+  "alt": "Travellers beside a tall leaning megalith in Bada Valley",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "erotic-mountain": {
+  "caption": "Buntu Kabobong, Enrekang",
+  "alt": "Folded green ridges of Buntu Kabobong in Enrekang",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "trekking": {
+  "caption": "Trekking in Sulawesi",
+  "alt": "Hikers following a path through a green valley in Sulawesi",
+  "w": 800,
+  "h": 534,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "boat-sunset": {
+  "caption": "Fishing boat at sunset",
+  "alt": "Silhouette of a traditional fishing boat at sunset",
+  "w": 800,
+  "h": 536,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "black-orchid": {
+  "caption": "Black orchid, Kalimantan",
+  "alt": "Black orchid, a rare flower found in Kalimantan",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "dayak-welcome": {
+  "caption": "Welcome at an Iban longhouse",
+  "alt": "Women in beaded dress at a welcome ceremony in a Dayak Iban longhouse",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "sentarum": {
+  "caption": "Floating village, Lake Sentarum",
+  "alt": "Floating houses on Lake Sentarum in evening light",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "diamond-mining": {
+  "caption": "Traditional diamond mining, Martapura",
+  "alt": "Man panning for diamonds in a muddy pool at Martapura",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "tanjung-puting": {
+  "caption": "Houseboat, Tanjung Puting",
+  "alt": "White and blue houseboat on the river in Tanjung Puting",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "orangutan": {
+  "caption": "Young orangutan, Camp Leakey",
+  "alt": "Young orangutan sitting on a branch at Camp Leakey",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "samboja": {
+  "caption": "Orangutan forest, Samboja",
+  "alt": "Lodge above the treetops of the Samboja forest",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "orangutan-island": {
+  "caption": "Orangutan island, Samboja",
+  "alt": "Small boat beside a forest island for orangutans at Samboja",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "mahakam-boat": {
+  "caption": "Houseboat on the Mahakam",
+  "alt": "Blue wooden houseboat on the Mahakam River",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "dayak-ritual": {
+  "caption": "Dayak ritual",
+  "alt": "Dayak healer and dancers performing a ritual",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "dayak-dance": {
+  "caption": "Dayak dance performance",
+  "alt": "Group of Dayak dancers in front of a carved longhouse",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "blowpipe": {
+  "caption": "Dayak hunter with blowpipe",
+  "alt": "Dayak hunter aiming a blowpipe in front of a longhouse",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "longhouse": {
+  "caption": "Dayak Benuaq longhouse",
+  "alt": "Dayak Benuaq longhouse on stilts with carved posts",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "trekking-kalimantan": {
+  "caption": "Trekking in the rainforest",
+  "alt": "Hikers climbing over a fallen tree in the rainforest of Kalimantan",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "wild-orangutan": {
+  "caption": "Wild orangutan",
+  "alt": "Wild orangutan stretching between branches",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "derawan": {
+  "caption": "Turtle at the pier, Derawan",
+  "alt": "Sea turtle in clear water beside a wooden pier on Derawan",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "bamboo-raft": {
+  "caption": "Bamboo rafting, Kalimantan",
+  "alt": "Travellers on a long bamboo raft on a calm river",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "ternate-guards": {
+  "caption": "Palace guards, Ternate",
+  "alt": "Two palace guards in green uniforms and gold headdresses in Ternate",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "moluccas": {
+  "caption": "View over the North Moluccas",
+  "alt": "View over a volcanic island and blue sea in the North Moluccas",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "clove-tree": {
+  "caption": "Afo, mother of all clove trees",
+  "alt": "Old Afo clove tree in the forest of Ternate",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "hornbill": {
+  "caption": "Hornbill in the Moluccan forest",
+  "alt": "Hornbill sitting among green leaves",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "lory": {
+  "caption": "Curious lory",
+  "alt": "Red lory looking out of a hole in a tree",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "trekking-moluccas": {
+  "caption": "Into the forest of the Moluccas",
+  "alt": "Group of travellers walking into the forest in the Moluccas",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "dutch-fort": {
+  "caption": "Old Dutch fort",
+  "alt": "Stairs leading to the gate of an old Dutch fort in the Moluccas",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "zum-island": {
+  "caption": "Zum Island, North Moluccas",
+  "alt": "Traveller walking on a white sandbank at Zum Island",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "ideal-island": {
+  "caption": "Island life in the Moluccas",
+  "alt": "Small island with palm trees and a white beach in calm water",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "seram-beach": {
+  "caption": "A beach on Seram",
+  "alt": "White beach and turquoise bay on Seram Island",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "sawai": {
+  "caption": "Guesthouse above the sea, Seram",
+  "alt": "Wooden guesthouse on stilts above the sea on Seram Island",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "nutmeg": {
+  "caption": "Nutmeg and mace",
+  "alt": "Opened nutmeg fruit with bright red mace",
+  "w": 378,
+  "h": 252,
+  "widths": [
+   378
+  ]
+ },
+ "papua": {
+  "caption": "Honai houses, Baliem Valley",
+  "alt": "Round thatched honai houses in the Baliem Valley",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "papua-chief": {
+  "caption": "Papuan chief",
+  "alt": "Smiling Papuan chief with a feather headdress",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "wamena-market": {
+  "caption": "Wamena market",
+  "alt": "Women selling vegetables at the market in Wamena",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "trekking-papua": {
+  "caption": "Trekking in Papua",
+  "alt": "Hikers resting in dense forest in Papua",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "papua-warrior": {
+  "caption": "A Lani man",
+  "alt": "Lani man in traditional dress in the Papuan highlands",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "baliem-valley": {
+  "caption": "Baliem Valley",
+  "alt": "Wide grassland and blue mountains in the Baliem Valley",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "baliem-festival": {
+  "caption": "Baliem Festival",
+  "alt": "Women performing in a line at the Baliem Festival",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "baliem-route": {
+  "caption": "Trekking route, Baliem Valley",
+  "alt": "Evening light on the mountains along a trekking route in Papua",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "papua-rainforest": {
+  "caption": "Papuan rainforest from the air",
+  "alt": "Rainforest of Papua seen from an aircraft window",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "papua-island": {
+  "caption": "Island in Raja Ampat",
+  "alt": "Green island behind shallow turquoise water in Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "papua-guesthouse": {
+  "caption": "Local guesthouse, Raja Ampat",
+  "alt": "Thatched guesthouse on a beach below a limestone cliff in Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "snorkelling": {
+  "caption": "Snorkelling, Raja Ampat",
+  "alt": "Snorkeller above a coral reef in clear water",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "raja-ampat": {
+  "caption": "View of Raja Ampat",
+  "alt": "Green karst islets in the turquoise lagoon of Raja Ampat",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "komodo": {
+  "caption": "Komodo dragon",
+  "alt": "Komodo dragon on a beach in Komodo National Park",
+  "w": 450,
+  "h": 310,
+  "widths": [
+   400,
+   450
+  ]
+ },
+ "bromo": {
+  "caption": "Mount Bromo, Java",
+  "alt": "Smoking volcanoes at Mount Bromo at sunrise",
+  "w": 500,
+  "h": 333,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "rinjani": {
+  "caption": "Forest below the volcano",
+  "alt": "Dense forest on the slopes of a volcano in morning light",
+  "w": 500,
+  "h": 333,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "java-temple": {
+  "caption": "Ancient temple in the mist",
+  "alt": "Ancient stone temple surrounded by trees and mist",
+  "w": 500,
+  "h": 333,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "rafting": {
+  "caption": "Rafting in Bali",
+  "alt": "Group in a red raft on a jungle river",
+  "w": 500,
+  "h": 335,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "flores-house": {
+  "caption": "Traditional house, Flores",
+  "alt": "Tall cone-shaped traditional house in the mountains",
+  "w": 800,
+  "h": 534,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "budin-group": {
+  "caption": "Domestic group tour in Bali",
+  "alt": "Tour group in matching red shirts in Bali",
+  "w": 800,
+  "h": 466,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "travellers": {
+  "caption": "Travellers in the highlands",
+  "alt": "Four travellers looking out over a green valley",
+  "w": 800,
+  "h": 535,
+  "widths": [
+   400,
+   800
+  ]
+ }
+}

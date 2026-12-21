@@ -1,0 +1,48 @@
+[
+  {
+    "@type": "TravelAgency",
+    "@id": "https://eastindonesiatours.com/#organization",
+    "name": "East Indonesia Tours",
+    "legalName": "PT. Indonesia Timur Wisata",
+    "url": "https://eastindonesiatours.com/",
+    "logo": "https://eastindonesiatours.com/assets/img/apple-touch-icon.png",
+    "image": "https://eastindonesiatours.com/assets/img/og.jpg",
+    "description": "Tailor-made tours to Sulawesi, Kalimantan, the Moluccas and Papua.",
+    "foundingDate": "2003",
+    "founder": {
+      "@type": "Person",
+      "name": "Sahabuddin Nur"
+    },
+    "telephone": "+62 811 461 6461",
+    "email": "info@eastindonesiatours.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Veteran Regency B2, Jl. Veteran Selatan",
+      "addressLocality": "Makassar",
+      "postalCode": "90135",
+      "addressCountry": "ID"
+    },
+    "areaServed": [
+      "Sulawesi",
+      "Kalimantan",
+      "Moluccas",
+      "Papua"
+    ],
+    "sameAs": [
+      "https://www.facebook.com/eastindonesiatours.com",
+      "https://www.instagram.com/eastindonesiatours/",
+      "https://x.com/eastindonesia",
+      "https://www.linkedin.com/in/eastindonesiatours/"
+    ]
+  },
+  {
+    "@type": "WebSite",
+    "@id": "https://eastindonesiatours.com/#website",
+    "url": "https://eastindonesiatours.com/",
+    "name": "East Indonesia Tours",
+    "inLanguage": "en",
+    "publisher": {
+      "@id": "https://eastindonesiatours.com/#organization"
+    }
+  }
+]

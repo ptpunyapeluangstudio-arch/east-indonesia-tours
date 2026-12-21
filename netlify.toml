@@ -1,0 +1,3 @@
+# Publish the generated site; no build step on Netlify
+[build]
+  publish = "public"

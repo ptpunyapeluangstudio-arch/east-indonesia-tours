@@ -1,4 +1,9 @@
 /*
   X-Robots-Tag: noindex
-/assets/*
+
+# Images and fonts are cached for a week. CSS and JS keep Netlify's default
+# (revalidate on every visit) so design updates show up straight away.
+/assets/img/*
+  Cache-Control: public, max-age=604800
+/assets/fonts/*
   Cache-Control: public, max-age=604800

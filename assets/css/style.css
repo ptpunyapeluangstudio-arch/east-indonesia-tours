@@ -83,6 +83,15 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .brand img { width: 52px; height: 52px; }
 .brand small { display: block; margin-top: .3rem; font: 600 .6875rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
 
+.lang { display: flex; flex: none; margin-left: auto; padding: 3px; border-radius: 99px; background: rgb(6 63 58 / .1); }
+.lang button { min-width: 38px; height: 38px; padding: 0; border: 0; border-radius: 99px; background: none; color: var(--green-900); font: 700 .875rem var(--sans); cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--white); box-shadow: 0 1px 5px rgb(6 63 58 / .22); }
+
+/* Google Translate: hide its toolbar and hover popups, keep our own switch */
+body { top: 0 !important; }
+body > .skiptranslate, #goog-gt-tt, [class^="VIpgJd-ZVi9od-aZ2wEe"] { display: none !important; }
+font { background: none !important; box-shadow: none !important; }
+
 .nav-toggle .icon { width: 22px; height: 22px; }
 .nav-toggle { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--green-900); color: var(--white); cursor: pointer; }
 .site-nav { position: absolute; top: calc(100% + .25rem); left: 1.25rem; right: 1.25rem; display: none; padding: 1rem 1.25rem 1.5rem; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow); }
@@ -99,7 +108,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 
 .pill { display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1.1rem; padding: .4rem 1rem .4rem .7rem; border-radius: 99px; background: #d3ebf6; color: var(--green-900); font-size: .9375rem; font-weight: 600; line-height: 1.4; }
 .pill .icon { color: var(--sea); }
-.hero h1 { font: 800 clamp(2.6rem, 11.6vw, 5.4rem)/.98 var(--sans); letter-spacing: -.035em; }
+.hero h1 { font: 800 clamp(2.2rem, 11.6vw, 5.4rem)/.98 var(--sans); letter-spacing: -.035em; }
 .hero h1 span { display: block; color: var(--sea); }
 .tagline { position: relative; width: fit-content; margin: .7rem 0 1.5rem; color: var(--green-900); font: 400 clamp(2.1rem, 9vw, 3.4rem)/1.1 "Damion", cursive; transform: rotate(-3deg); transform-origin: left; }
 .tagline svg { position: absolute; left: 28%; bottom: -.3em; width: 68%; height: .26em; fill: var(--sea); }
@@ -111,6 +120,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .chat-link:hover .chat-icon { background: var(--green-900); color: var(--white); }
 
 .features { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem .5rem; margin-top: -60px; padding: 1.5rem .75rem; border-radius: 26px; background: var(--white); box-shadow: 0 14px 40px rgb(6 63 58 / .14); text-align: center; }
+.features span { display: block; max-width: 9.5rem; margin-inline: auto; text-wrap: balance; }
 .features li { color: var(--green-900); font-weight: 600; line-height: 1.35; }
 .features .icon { display: block; width: 36px; height: 36px; margin: 0 auto .5rem; color: var(--sea); }
 
@@ -188,10 +198,19 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .site-footer nav a:hover, address a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .copyright { margin: 0; font-size: .9063rem; }
 
+/* ---------- Phones ---------- */
+@media (max-width: 479px) {
+  /* Only offer the other language, so the logo keeps its space */
+  .lang button { min-width: 42px; height: 42px; }
+  .lang button[aria-pressed="true"] { display: none; }
+}
+
 /* ---------- Small phones ---------- */
 @media (max-width: 359px) {
   .brand { gap: .5rem; font-size: 1.2rem; }
-  .brand img { width: 44px; height: 44px; }
+  .brand img { width: 40px; height: 40px; }
+  .brand small { letter-spacing: .08em; }
+  .header-bar { gap: .5rem; }
 }
 
 /* ---------- Tablet ---------- */
@@ -226,8 +245,11 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 
 @media (min-width: 1100px) {
   .nav-toggle { display: none; }
-  .site-nav, .site-nav.is-open { position: static; display: flex; align-items: center; gap: 2.25rem; padding: 0; background: none; box-shadow: none; }
-  .site-nav ul { display: flex; gap: 1.9rem; }
+  .header-bar { gap: 1.25rem; }
+  .site-nav { margin-left: auto; }
+  .lang { order: 1; margin: 0; }
+  .site-nav, .site-nav.is-open { position: static; display: flex; align-items: center; gap: 1.75rem; padding: 0; background: none; box-shadow: none; }
+  .site-nav ul { display: flex; gap: 1.6rem; }
   .site-nav li a { padding: .5rem 0; border-bottom: 2px solid transparent; font-size: .9688rem; }
   .site-nav li a:hover { border-color: var(--leaf); }
   .site-nav .btn { margin: 0; }

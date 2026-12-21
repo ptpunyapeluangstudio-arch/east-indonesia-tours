@@ -109,9 +109,6 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .chat-link { display: inline-flex; align-items: center; gap: .6rem; color: var(--green-900); font-weight: 600; text-decoration: none; }
 .chat-icon { display: grid; place-items: center; width: 50px; height: 50px; border: 2px solid currentColor; border-radius: 50%; background: rgb(255 255 255 / .6); transition: background-color .2s, color .2s; }
 .chat-link:hover .chat-icon { background: var(--green-900); color: var(--white); }
-.flight { display: none; position: absolute; fill: none; color: var(--green-900); }
-.flight-path { stroke: currentColor; stroke-width: 1.6; stroke-dasharray: 6 6; stroke-linecap: round; }
-.flight use { fill: currentColor; }
 
 .features { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem .5rem; margin-top: -60px; padding: 1.5rem .75rem; border-radius: 26px; background: var(--white); box-shadow: 0 14px 40px rgb(6 63 58 / .14); text-align: center; }
 .features li { color: var(--green-900); font-weight: 600; line-height: 1.35; }
@@ -239,7 +236,6 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   .hero-photo img { object-position: 100% 12%; }
   .hero-photo::after { background: linear-gradient(rgb(234 246 252 / .45), rgb(234 246 252 / 0) 20%), linear-gradient(90deg, var(--sky), rgb(234 246 252 / .86) 22%, rgb(234 246 252 / .64) 37%, rgb(234 246 252 / 0) 58%); }
   .lead { max-width: 29rem; }
-  .flight { display: block; top: 86px; left: 52%; width: clamp(200px, 17vw, 260px); }
   .islands { grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
   .gallery { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0; padding: 0; overflow: visible; }
   .footer-main { grid-template-columns: 1.1fr 1fr 1.1fr; }

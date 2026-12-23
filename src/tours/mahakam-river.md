@@ -10,6 +10,11 @@ summary: Visit an orangutan rehabilitation forest, then travel upriver by houseb
 intro: Two sides of East Kalimantan in one week. First you stay in the regrown forest of Samboja Lestari, home to orangutans and sun bears. Then you board your houseboat for the Mahakam, its lakes and its Dayak villages.
 highlights: Two nights at Samboja Lestari Lodge; Your own houseboat with crew and meals; Lake Jempang and the Ohong creek; Dayak Benuaq welcome dance; A chance to see Irrawaddy dolphins; Black orchids near Melak
 note: The programme depends on the water level of the Mahakam. Some nights may be in a village instead of on board, and some places may be out of reach.
+difficulty: Easy | Relaxed days on board with short walks and canoe trips.
+season: All year | The water level matters more than the month. Ask us what to expect on your dates.
+transport: Houseboat, motorised canoe and car
+stays: Two nights at Samboja Lestari Lodge and three nights on board
+faq: Will we see river dolphins? | With luck. The Irrawaddy dolphin is rare. We cruise the stretch of river where they are monitored, but no sighting can be promised.
 ## 1 | Balikpapan to Samboja Lestari | LD | Samboja Lestari Lodge
 An hour from the airport lies a 2,000-hectare area that was once destroyed by logging and fire. The BOS Foundation has replanted it with native trees and cares for rescued orangutans and sun bears here. Your stay helps to fund the project.
 ## 2 | Samboja Lestari | BLD | Samboja Lestari Lodge

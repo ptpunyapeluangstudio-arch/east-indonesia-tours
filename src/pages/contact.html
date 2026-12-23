@@ -5,31 +5,19 @@ description: Plan your trip to East Indonesia. Contact our team in Makassar and 
 eyebrow: Get in touch
 heading: Let’s Talk About Your Trip
 lead: Tell us where you would like to go. For the fastest reply, message or call us on WhatsApp.
-photo: boat-sunset
+photo: outrigger
 
 <section class="section">
   <div class="container contact">
-    <form class="contact-form" action="{{whatsapp}}" method="get" data-whatsapp-form>
-      <h2>Send Us Your Plans</h2>
-      <p>Fill in what you know. The form opens WhatsApp with your message ready to send.</p>
-      <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" data-label="Name" required></div>
-      <div class="field"><label for="where">Where would you like to go?</label>
-        <select id="where" data-label="Destination">
-          <option>I need advice</option>
-          <option>Sulawesi</option>
-          <option>Kalimantan</option>
-          <option>Moluccas</option>
-          <option>Papua</option>
-          <option>Island combination</option>
-        </select>
+    <div class="copy">
+      <h2>Plan Your Trip With Us</h2>
+      <p>Send us a message with your dates and wishes. The quote form helps you think of everything we need to know.</p>
+      <div class="button-row">
+        <a class="btn" href="/request-a-quote/">Request a quote {{icon i-arrow-right}}</a>
+        <a class="btn btn-whatsapp" href="{{whatsapp Hello, I would like to plan a trip to East Indonesia.}}">{{icon b-whatsapp}} WhatsApp us</a>
       </div>
-      <div class="field-pair">
-        <div class="field"><label for="when">When?</label><input id="when" type="text" placeholder="e.g. July, two weeks" data-label="When"></div>
-        <div class="field"><label for="people">How many people?</label><input id="people" type="number" min="1" max="99" data-label="People"></div>
-      </div>
-      <div class="field"><label for="message">Your message</label><textarea id="message" name="text" rows="5" data-label="Message" required></textarea></div>
-      <button class="btn" type="submit">{{icon b-whatsapp}} Continue on WhatsApp</button>
-    </form>
+      <div class="framed">{{photo guests-snorkelling|(min-width: 900px) 640px, 92vw}}</div>
+    </div>
     <div class="contact-info">
       <h2>Contact Details</h2>
       <ul class="contact-list">
@@ -41,7 +29,7 @@ photo: boat-sunset
     </div>
   </div>
 </section>
-<section class="section section-dark">
+<section class="section section-ocean">
   <div class="container">
     <div class="section-head"><h2>What Happens Next?</h2></div>
     {{steps}}

@@ -1,4 +1,111 @@
 {
+ "rice-terraces": {
+  "caption": "Rice terraces, Sulawesi",
+  "alt": "Bright green rice terraces climbing a hillside in Sulawesi",
+  "w": 1600,
+  "h": 568,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "waterfall": {
+  "caption": "Forest waterfall, Sulawesi",
+  "alt": "Wide terraced waterfall running over rocks in the forest",
+  "w": 1600,
+  "h": 757,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "hiker-view": {
+  "caption": "On the lookout",
+  "alt": "Hiker with binoculars looking over a wide green valley",
+  "w": 1600,
+  "h": 667,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "island-beach": {
+  "caption": "Empty beach and longboat",
+  "alt": "White sandy beach with a wooden longboat in clear turquoise water",
+  "w": 1600,
+  "h": 749,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "sea-village": {
+  "caption": "Arriving at a village on stilts",
+  "alt": "Travellers arriving by boat at a village built on stilts above the sea",
+  "w": 1600,
+  "h": 707,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "orangutan-climbing": {
+  "caption": "Orangutan in the forest",
+  "alt": "Orangutan climbing a tree trunk in the forest of Kalimantan",
+  "w": 1600,
+  "h": 814,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "outrigger": {
+  "caption": "Outrigger at sunset",
+  "alt": "Fishing outrigger on the beach with a red sunset over the sea",
+  "w": 1024,
+  "h": 683,
+  "widths": [
+   400,
+   800,
+   1024
+  ]
+ },
+ "tempe-canoe": {
+  "caption": "By canoe across Lake Tempe",
+  "alt": "Travellers crossing Lake Tempe in a long motorised canoe",
+  "w": 1600,
+  "h": 623,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "guests-snorkelling": {
+  "caption": "Guests with a starfish",
+  "alt": "Two laughing guests in life jackets holding a starfish in shallow water",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
  "toraja": {
   "caption": "Tongkonan houses, Toraja",
   "alt": "Tongkonan houses with sweeping roofs in Tana Toraja",
@@ -62,11 +169,12 @@
  "toraja-dance": {
   "caption": "Traditional dancers, Toraja",
   "alt": "Torajan dancers in red with horned headdresses",
-  "w": 800,
-  "h": 534,
+  "w": 1024,
+  "h": 683,
   "widths": [
    400,
-   800
+   800,
+   1024
   ]
  },
  "rammang": {
@@ -172,21 +280,25 @@
  "trekking": {
   "caption": "Trekking in Sulawesi",
   "alt": "Hikers following a path through a green valley in Sulawesi",
-  "w": 800,
-  "h": 534,
+  "w": 1600,
+  "h": 1067,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "boat-sunset": {
   "caption": "Fishing boat at sunset",
   "alt": "Silhouette of a traditional fishing boat at sunset",
-  "w": 800,
-  "h": 536,
+  "w": 1600,
+  "h": 878,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "black-orchid": {
@@ -611,11 +723,10 @@
  "komodo": {
   "caption": "Komodo dragon",
   "alt": "Komodo dragon on a beach in Komodo National Park",
-  "w": 450,
-  "h": 310,
+  "w": 400,
+  "h": 276,
   "widths": [
-   400,
-   450
+   400
   ]
  },
  "bromo": {
@@ -661,31 +772,36 @@
  "flores-house": {
   "caption": "Traditional house, Flores",
   "alt": "Tall cone-shaped traditional house in the mountains",
-  "w": 800,
-  "h": 534,
+  "w": 1024,
+  "h": 683,
   "widths": [
    400,
-   800
+   800,
+   1024
   ]
  },
  "budin-group": {
   "caption": "Domestic group tour in Bali",
   "alt": "Tour group in matching red shirts in Bali",
-  "w": 800,
-  "h": 466,
+  "w": 1600,
+  "h": 933,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "travellers": {
   "caption": "Travellers in the highlands",
   "alt": "Four travellers looking out over a green valley",
-  "w": 800,
-  "h": 535,
+  "w": 1600,
+  "h": 1070,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  }
 }

@@ -9,6 +9,11 @@ pdf: Best-of-South-Central-kalimantan-14-Days.pdf
 summary: Diamond mines, floating markets and bamboo rafts, ending with orangutans on a klotok.
 intro: A varied route for independent spirits. You travel through the Meratus Mountains and the swamps of South Kalimantan, cross the province by public bus, and end on a houseboat in Tanjung Puting.
 highlights: Traditional diamond mining at Martapura; Trek to Dayak villages near Loksado; Bamboo rafting on the Amandit River; Floating market of Banjarmasin; Orangutan islands on the Rungan River; Two nights on a klotok
+difficulty: Moderate | A day of forest trekking, bamboo rafting and two long rides by public bus.
+season: June to October | Usually drier for trekking and for the forest paths of Tanjung Puting.
+transport: Car, bamboo raft, public bus and houseboat (klotok)
+stays: Hotels, a guesthouse, a lodge in Loksado and two nights on board a klotok
+faq: Do we have to take the public bus? | No. The two bus days are part of the adventure, but you can fly from Palangkaraya to Pangkalan Bun instead.
 ## 1 | Diamond mines of Martapura | | Hotel in Banjarmasin
 From Banjarmasin airport, go straight to the traditional diamond mines, then see how the stones are cut at Martapura market.
 ## 2 | Nagara and Loksado | | Lodge in Loksado

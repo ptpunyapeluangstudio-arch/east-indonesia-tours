@@ -9,6 +9,11 @@ pdf: 6-Days-Best-of-North-Moluccas.pdf
 summary: The original clove islands of Ternate and Tidore, with their forts, sultans and volcanoes.
 intro: Two small volcanic islands once supplied the world with cloves. You visit the forts that Portuguese, Spanish and Dutch traders left behind, and spend a night with a family on the slopes of Tidore.
 highlights: The centuries-old Afo clove tree; Forts Toloko, Kalamata, Kastela and Oranje; Tolire crater lake; Sultanate museum of Tidore; A night in a mountain village
+difficulty: Easy | Sightseeing and village walks. The climb of Kie Matubu is optional.
+season: All year | Rain falls throughout the year. We advise you on sea conditions for your dates.
+transport: Car and fast boat
+stays: Boutique hotel on Ternate and one night in a village house on Tidore
+faq: Can we climb the volcano on Tidore? | Yes. Keen hikers can climb Kie Matubu in about four hours from the village where you stay.
 ## 1 | Arrive in Ternate | B | Villa Marasai, Ternate
 Your boutique hotel stands in a garden of clove and nutmeg trees, with views of Tidore. Relax by the pool or snorkel at Sulamadaha beach.
 ## 2 | Around Ternate | B | Villa Marasai, Ternate

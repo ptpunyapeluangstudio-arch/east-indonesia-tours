@@ -10,6 +10,11 @@ summary: Three birds of paradise, hornbills and perhaps a cassowary in the lowla
 intro: The rainforest behind Sorong is easy to reach and full of life. From a small forest village you walk to the display trees of the birds of paradise with a local guide.
 highlights: Lesser bird of paradise; King bird of paradise; Twelve-wired bird of paradise; A chance to see a cassowary; Medicinal plants explained by your guide
 note: You need to be fit. Paths can be muddy, with leeches after rain. Bring high waterproof boots and your own binoculars.
+difficulty: Challenging | Walks of one to two hours in humid forest, with muddy paths and leeches after rain.
+season: June to October | Often the best months for displaying birds of paradise. We advise you for your dates.
+transport: Four-wheel drive and walking
+stays: Two nights in a forest cabin and one in a hotel in Sorong
+faq: Which birds of paradise live here? | The lesser, the king and the twelve-wired bird of paradise. You visit their display trees before sunrise with a local guide.
 ## 1 | Into the Klasow Valley | D | Forest cabin
 Drive 1.5 hours by four-wheel drive on a rough road, then walk another 1.5 hours over mostly flat ground. Listen for kingfishers, cockatoos and hornbills. In the afternoon, explore the forest and look for the cassowary.
 ## 2 | Birds of paradise | BLD | Forest cabin

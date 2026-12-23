@@ -8,6 +8,8 @@ src/pages/*.html  one file per page: "key: value" lines, a blank line, then HTML
 src/tours/*.md    one file per tour, see the README for the format
 src/shared/*.html blocks used on more than one page
 src/photos.json   caption, alt text and size of every photo
+src/places.json   coordinates for the route maps, src/land.json holds the coastlines
+src/site.json     launch switch, Google Analytics ID and Search Console token
 """
 import json
 import re
@@ -15,11 +17,13 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+import maps
+
 ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '5'  # raise after every change to the CSS, JS or icons
+VERSION = '6'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -30,6 +34,7 @@ REGIONS = {
 }
 MEALS = {'B': 'Breakfast', 'L': 'Lunch', 'D': 'Dinner'}
 PHOTOS = json.loads((SRC / 'photos.json').read_text())
+CONFIG = json.loads((SRC / 'site.json').read_text())
 
 
 # ---------- Content ----------
@@ -46,8 +51,10 @@ def read_tour(path):
     tour, _ = read_fields(head)
     tour['slug'] = path.stem
     tour['url'] = f'/tours/{path.stem}/'
-    for key, separator in (('highlights', '; '), ('route', ', '), ('photos', ', '), ('islands', ', ')):
+    for key, separator in (('highlights', '; '), ('route', ', '), ('photos', ', '), ('islands', ', '), ('included', '; ')):
         tour[key] = tour[key].split(separator) if key in tour else []
+    for key in ('difficulty', 'season', 'faq'):
+        tour[key] = tuple(part.strip() for part in tour[key].split('|', 1))
     tour['itinerary'] = []
     for day in days:
         first, text = day.strip().split('\n', 1)
@@ -70,15 +77,16 @@ def icon(name):
 def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
     p = PHOTOS[name]
     base = f'/assets/img/photos/{name}'
-    srcset = ', '.join(f'{base}-{w}.webp {w}w' for w in p['widths'])
+    avif, webp = (', '.join(f'{base}-{w}.{kind} {w}w' for w in p['widths']) for kind in ('avif', 'webp'))
     loading = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     css = f' class="{css}"' if css else ''
-    return (f'<img{css} src="{base}-{p["widths"][-1]}.webp" srcset="{srcset}" sizes="{sizes}" '
-            f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"])}" {loading}>')
+    return (f'<picture{css}><source type="image/avif" srcset="{avif}" sizes="{sizes}">'
+            f'<img src="{base}-{p["widths"][-1]}.webp" srcset="{webp}" sizes="{sizes}" '
+            f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"])}" {loading}></picture>')
 
 
 def figures(names):
-    sizes = '(min-width: 900px) 280px, (min-width: 640px) 30vw, 45vw'
+    sizes = '(min-width: 900px) 390px, (min-width: 640px) 46vw, 92vw'
     return ''.join(f'<li><figure>{photo(n, sizes)}<figcaption>{escape(PHOTOS[n]["caption"])}</figcaption></figure></li>\n'
                    for n in names.split())
 
@@ -87,8 +95,9 @@ def tour_card(tour):
     label = ' + '.join(tour['islands']) or REGIONS[tour['region']]
     return f'''<li class="card">
   {photo(tour['photo'], '(min-width: 1000px) 380px, (min-width: 640px) 46vw, 92vw')}
+  <p class="card-days">{tour['days']} days</p>
   <div class="card-body">
-    <p class="card-label">{escape(label)} <span>{tour['days']} days</span></p>
+    <p class="card-label">{escape(label)} <span>{tour['difficulty'][0]}</span></p>
     <h3><a href="{tour['url']}">{escape(tour['title'])}</a></h3>
     <p>{escape(tour['summary'])}</p>
   </div>
@@ -102,11 +111,6 @@ def region_tours(region):
 
 def picked_tours(slugs):
     return ''.join(tour_card(TOUR[s]) for s in slugs.split())
-
-
-def tour_list(region):
-    return ''.join(f'<li><a href="{t["url"]}"><span>{escape(t["title"])}</span> <span class="days">{t["days"]} days</span></a></li>\n'
-                   for t in TOURS if t['region'] == region)
 
 
 def article_card(url, name, title, text):
@@ -131,12 +135,16 @@ COMPONENTS = {
     'steps': shared('steps'),
     'articles': shared('articles'),
     'partners': shared('partners'),
+    'quote_form': shared('quote-form'),
+    'quote_band': shared('quote-band'),
+    'agents': shared('agents'),
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),
     'figures': figures,
     'region_tours': region_tours,
     'picked_tours': picked_tours,
-    'tour_list': tour_list,
+    'island_map': maps.island_map,
+    'region_map': maps.region_map,
     'tour_count': lambda _: str(len(TOURS)),
     'whatsapp': lambda text: WHATSAPP + (f'?text={quote(text)}' if text else ''),
 }
@@ -153,16 +161,22 @@ def breadcrumbs(trail):
     return f'<nav aria-label="Breadcrumb"><ol class="crumbs">{links}<li aria-current="page">{escape(trail[-1][0])}</li></ol></nav>'
 
 
-def banner(page, trail):
-    return f'''<section class="banner">
-  <div class="container banner-grid">
-    <div>
-      {breadcrumbs(trail)}
-      <p class="eyebrow">{escape(page['eyebrow'])}</p>
-      <h1>{escape(page.get('heading', page['title']))}</h1>
-      <p class="lead">{escape(page['lead'])}</p>
-    </div>
-    {photo(page['photo'], '(min-width: 900px) 560px, 92vw', 'brush-photo', eager=True)}
+def quote_url(tour):
+    return f"/request-a-quote/?tour={quote(tour['title'])}"
+
+
+def hero(page, trail, actions=''):
+    """Large photo behind the page title. Photos of 1200px and up fill the full width."""
+    wide = PHOTOS[page['photo']]['widths'][-1] >= 1200
+    sizes = '100vw' if wide else '(min-width: 900px) 62vw, 100vw'
+    return f'''<section class="hero{' hero-wide' if wide else ''}">
+  {photo(page['photo'], sizes, 'hero-photo', eager=True)}
+  <div class="container hero-copy">
+    {breadcrumbs(trail)}
+    <p class="eyebrow">{escape(page['eyebrow'])}</p>
+    <h1>{escape(page.get('heading', page['title']))}</h1>
+    <p class="lead">{escape(page['lead'])}</p>
+    {actions}
   </div>
 </section>
 '''
@@ -197,53 +211,151 @@ def related(tour):
     return others[:3]
 
 
+def meal_count(tour):
+    """For example "6 breakfasts, 4 lunches and 3 dinners", counted from the itinerary."""
+    total = dict.fromkeys(MEALS, 0)
+    for day in tour['itinerary']:
+        first, _, last = day['day'].partition('-')
+        for meal in day['meals']:
+            total[meal] += int(last or first) - int(first) + 1
+    plural = {'B': 'breakfast', 'L': 'lunch', 'D': 'dinner'}
+    parts = [f"{n} {plural[m]}{'' if n == 1 else 'es' if m == 'L' else 's'}" for m, n in total.items() if n]
+    return ' and '.join([', '.join(parts[:-1]), parts[-1]] if len(parts) > 1 else parts)
+
+
+def included(tour):
+    meals = meal_count(tour)
+    return ['Accommodation as described in the itinerary',
+            f'Meals: {meals}' if meals else 'Meals as listed in your quotation',
+            'Transport by road and water as described in the itinerary',
+            'Local guide', *tour['included'], 'Trip planning and support from our local team']
+
+
+def excluded(tour):
+    flights = 'International flights'
+    if 'flight' in tour['transport'].lower() or 'aircraft' in tour['transport'].lower():
+        flights += ', and domestic flights unless your quotation lists them'
+    return [flights, 'Visa and travel insurance', 'Meals and drinks that are not listed',
+            'Optional activities', 'Personal expenses and tips']
+
+
+
+def questions(tour):
+    level, effort = tour['difficulty']
+    season, reason = tour['season']
+    return [
+        tour['faq'],
+        ('How difficult is this tour?', f'We rate it as {level.lower()}. {effort}'),
+        ("When is the best time for this tour?", f'{season}. {reason}'),
+        ('Can you adapt this itinerary?', f"Yes. This {tour['days']}-day programme is a sample. We can make it shorter, longer, "
+         'more active or more comfortable, and combine it with other islands.'),
+        ('How do I get a price?', 'Send us your travel dates, group size and wishes through the quote form or WhatsApp. '
+         'You receive a written quotation that lists exactly what is included.'),
+    ]
+
+
+def faq_html(items):
+    return ''.join(f'<details><summary>{escape(q, quote=False)}</summary>\n<p>{escape(a, quote=False)}</p></details>\n' for q, a in items)
+
+
+def faq_data(items):
+    return {'@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in items]}
+
+
+def bullets(items, name):
+    return ''.join(f'<li>{icon(name)} {escape(item, quote=False)}</li>' for item in items)
+
+
 def tour_page(tour):
     region = tour['region']
     region_url = '/island-combinations/' if region == 'combination' else f'/destinations/{region}/'
     trail = [('Home', '/'), (REGIONS[region], region_url), (tour['title'], tour['url'])]
     length = f"{tour['days']} days, {tour['nights']} nights"
-    ask = f'{WHATSAPP}?text=' + quote(f"Hello, I am interested in the {tour['title']} tour ({tour['days']} days).")
+    chat = f'{WHATSAPP}?text=' + quote(f"Hello, I am interested in the {tour['title']} tour ({tour['days']} days).")
     where = ', '.join(tour['islands']) or f'{REGIONS[region]}, Indonesia'
+    level, effort = tour['difficulty']
+    season, reason = tour['season']
     note = f'<p class="note">{icon("i-info")} <span>{escape(tour["note"])}</span></p>' if 'note' in tour else ''
-    body = banner({**tour, 'eyebrow': length, 'lead': tour['summary']}, trail) + f'''
+    faq = questions(tour)
+    actions = f'''<div class="button-row">
+      <a class="btn" href="{quote_url(tour)}">Request a quote {icon("i-arrow-right")}</a>
+      <a class="btn btn-ghost" href="{chat}">{icon("b-whatsapp")} Ask on WhatsApp</a>
+    </div>'''
+    body = hero({**tour, 'eyebrow': f'{where} · {length}', 'lead': tour['summary']}, trail, actions) + f'''
+<div class="container">
+  <dl class="tour-facts">
+    <div>{icon("i-clock")}<dt>Length</dt><dd>{length}</dd></div>
+    <div>{icon("i-gauge")}<dt>Difficulty</dt><dd>{level}</dd></div>
+    <div>{icon("i-sun")}<dt>Best season</dt><dd>{escape(season)}</dd></div>
+    <div>{icon("i-route")}<dt>Travel style</dt><dd>Tailor-made for you</dd></div>
+  </dl>
+</div>
+<nav class="jump no-print" aria-label="On this page"><ul><li><a href="#overview">Overview</a></li><li><a href="#itinerary">Itinerary</a></li><li><a href="#route">Route map</a></li><li><a href="#practical">Practical</a></li><li><a href="#included">Included</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
 <div class="container tour">
   <div class="tour-main">
-    <section>
-      <h2>About this tour</h2>
-      <p>{escape(tour['intro'])}</p>
+    <section id="overview">
+      <h2>About This Tour</h2>
+      <p class="intro">{escape(tour['intro'])}</p>
       <h3>Highlights</h3>
-      <ul class="checks">{''.join(f'<li>{icon("i-check")} {escape(h)}</li>' for h in tour['highlights'])}</ul>
+      <ul class="checks">{bullets(tour['highlights'], 'i-check')}</ul>
       {note}
     </section>
-    <section>
-      <h2>Day-by-day itinerary</h2>
+    <section id="itinerary">
+      <h2>Day-by-Day Itinerary</h2>
       <ol class="itinerary">
 {''.join(day_item(d) for d in tour['itinerary'])}      </ol>
       <p class="small">Hotels are examples and depend on availability. If one is full, we book a similar place.</p>
     </section>
+    <section id="route">
+      <h2>Route Map</h2>
+      {maps.route_map(tour['route'], tour['title'])}
+    </section>
+    <section id="practical">
+      <h2>Practical Information</h2>
+      <dl class="practical">
+        <div>{icon("i-bed")}<dt>Accommodation</dt><dd>{escape(tour['stays'])}.</dd></div>
+        <div>{icon("i-car")}<dt>Transportation</dt><dd>{escape(tour['transport'])}.</dd></div>
+        <div>{icon("i-gauge")}<dt>Difficulty: {level}</dt><dd>{escape(effort)}</dd></div>
+        <div>{icon("i-sun")}<dt>Best season: {escape(season)}</dt><dd>{escape(reason)}</dd></div>
+      </dl>
+    </section>
+    <section id="included">
+      <h2>What Is Included</h2>
+      <div class="included">
+        <div><h3>Included</h3><ul class="checks">{bullets(included(tour), 'i-check')}</ul></div>
+        <div><h3>Not included</h3><ul class="checks crosses">{bullets(excluded(tour), 'i-x')}</ul></div>
+      </div>
+      <p class="small">This is the usual setup for this sample tour. Your quotation shows exactly what is included for your dates.</p>
+    </section>
+    <section id="faq">
+      <h2>Questions About This Tour</h2>
+      <div class="faq">
+{faq_html(faq)}      </div>
+    </section>
   </div>
-  <aside class="tour-side" aria-label="Tour facts">
-    <dl>
-      <div><dt>{icon("i-clock")} Length</dt><dd>{length}</dd></div>
-      <div><dt>{icon("i-pin")} Where</dt><dd>{escape(where)}</dd></div>
-      <div><dt>{icon("i-route")} Route</dt><dd>{escape(' – '.join(tour['route']))}</dd></div>
-      <div><dt>{icon("i-users")} Travel style</dt><dd>Tailor-made</dd></div>
-    </dl>
-    <p>We send you a price for your dates and group size.</p>
-    <a class="btn" href="{ask}">Ask about this tour {icon("i-arrow-right")}</a>
+  <aside class="tour-side" aria-label="Request a quote">
+    <h2>Make It Your Own</h2>
+    <p>Tell us your dates, group size and wishes. We adapt this route and send you a personal quotation.</p>
+    <a class="btn" href="{quote_url(tour)}">Request a quote {icon("i-arrow-right")}</a>
+    <a class="btn btn-whatsapp" href="{chat}">{icon("b-whatsapp")} WhatsApp us</a>
+    <ul class="checks">
+      <li>{icon("i-shield-check")} Licensed local operator since 2003</li>
+      <li>{icon("i-users")} Planned by people who live here</li>
+    </ul>
     <button class="text-button" type="button" data-print>{icon("i-download")} Print or save as PDF</button>
   </aside>
 </div>
-<section class="section section-white no-print">
+<section class="section section-forest no-print">
   <div class="container">
-    <h2 class="center">Photos from the region</h2>
-    <ul class="photo-grid photo-grid-3">
-{figures(' '.join(tour['photos']))}    </ul>
+    <h2 class="center">What You Will See</h2>
+    <ul class="mosaic mosaic-3">
+{figures(' '.join(tour['photos'][:3]))}    </ul>
   </div>
 </section>
 <section class="section no-print">
   <div class="container">
-    <h2 class="center">You may also like</h2>
+    <h2 class="center">You May Also Like</h2>
     <ul class="cards">
 {''.join(tour_card(t) for t in related(tour))}    </ul>
   </div>
@@ -254,17 +366,18 @@ def tour_page(tour):
         'name': f"{tour['title']}, {tour['days']} days",
         'description': tour['summary'],
         'url': SITE + tour['url'],
-        'image': f"{SITE}/assets/img/photos/{tour['photo']}-{PHOTOS[tour['photo']]['widths'][-1]}.webp",
+        'image': f"{SITE}/assets/img/og/{tour['photo']}.jpg",
+        'touristType': 'Adventure and culture travellers',
         'provider': {'@id': f'{SITE}/#organization'},
         'itinerary': {'@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i, 'name': f"Day {d['day']}: {d['title']}"}
             for i, d in enumerate(tour['itinerary'], 1)]},
-    }]
+    }, faq_data(faq)]
     name = tour['title'] if 'Tour' in tour['title'] else f"{tour['title']} Tour"
     if len(name) > 50:
         name = name.removesuffix(' Tour')
     write(tour['url'], f"{name}, {tour['days']} Days",
-          f"{tour['summary']} See the {tour['days']}-day itinerary by a local operator since 2003.", body, data)
+          f"{tour['summary']} {tour['days']}-day itinerary with route map, best season and FAQ.", body, data, tour['photo'])
 
 
 # ---------- Output ----------
@@ -273,13 +386,15 @@ LAYOUT = (SRC / 'layout.html').read_text()
 WRITTEN = []
 
 
-def write(url, title, description, body, data=(), filename='index.html'):
+def write(url, title, description, body, data=(), photo_name='boat-sunset', filename='index.html'):
     if 'East Indonesia Tours' not in title and len(title) < 45:
         title += ' | East Indonesia Tours'
     graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1) if data else ''
     values = {
         'title': escape(title), 'description': escape(description), 'canonical': SITE + url, 'body': body,
-        'version': VERSION, 'data': f'<script type="application/ld+json">\n{graph}\n</script>' if graph else '',
+        'image': f'{SITE}/assets/img/og/{photo_name}.jpg', 'version': VERSION, 'ga4': CONFIG['ga4_id'],
+        'verification': f'<meta name="google-site-verification" content="{CONFIG["search_console_token"]}">' if CONFIG['search_console_token'] else '',
+        'data': f'<script type="application/ld+json">\n{graph}\n</script>' if graph else '',
     }
     html = re.sub(r'\[\[(\w+)\]\]', lambda m: values[m[1]], LAYOUT)
     section = '/' + url.strip('/').split('/')[0] + '/'
@@ -296,24 +411,23 @@ def write(url, title, description, body, data=(), filename='index.html'):
 def content_page(path):
     page, body = read_fields(path.read_text())
     url = page['url']
-    data = json.loads((SRC / 'organization.json').read_text()) if url == '/' else []
+    organization = json.loads((SRC / 'organization.json').read_text())
+    data = organization if url == '/' else organization[:1] if url in ('/about/', '/contact/') else []
     if 'eyebrow' in page:
         trail = [('Home', '/')]
         if 'parent' in page:
             trail.append(tuple(page['parent'].rsplit(' ', 1)))
         trail.append((page.get('crumb', page['title']), url))
-        body = banner(page, trail) + body
+        body = hero(page, trail, page.get('actions', '')) + body
         data.append(breadcrumb_data(trail))
-    questions = re.findall(r'<summary>(.*?)</summary>\s*<p>(.*?)</p>', body, re.S)
-    if questions:
-        data.append({'@type': 'FAQPage', 'mainEntity': [
-            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub('<[^>]+>', '', a)}}
-            for q, a in questions]})
+    faq = re.findall(r'<summary>(.*?)</summary>\s*<p>(.*?)</p>', body, re.S)
+    if faq:
+        data.append(faq_data([(q, re.sub('<[^>]+>', '', a)) for q, a in faq]))
     if 'published' in page:
         data.append({'@type': 'Article', 'headline': page['title'], 'datePublished': page['published'],
-                     'url': SITE + url, 'author': {'@id': f'{SITE}/#organization'}, 'publisher': {'@id': f'{SITE}/#organization'}})
+                     'url': SITE + url, 'image': f"{SITE}/assets/img/og/{page['photo']}.jpg", 'author': {'@id': f'{SITE}/#organization'}, 'publisher': {'@id': f'{SITE}/#organization'}})
     write(url, page.get('seo_title', page['title']), page['description'], body, data,
-          page.get('filename', 'index.html'))
+          page.get('photo', 'boat-sunset'), page.get('filename', 'index.html'))
 
 
 def main():
@@ -330,7 +444,11 @@ def main():
     pdf_paths = (SRC / 'old-pdf-paths.txt').read_text().split()
     by_name = {t['pdf']: t['url'] for t in TOURS}
     old_pdfs = ''.join(f"{p} {by_name[p.rsplit('/', 1)[1]]} 301\n" for p in pdf_paths if p.rsplit('/', 1)[1] in by_name)
-    (OUT / '_redirects').write_text((SRC / 'redirects.txt').read_text() + old_pdfs)
+    # Before launch the preview stays out of Google. After launch the preview address leads to the real domain.
+    preview = f'https://east-indonesia-tours.netlify.app/* {SITE}/:splat 301!\n' if CONFIG['live'] else ''
+    noindex = '' if CONFIG['live'] else '/*\n  X-Robots-Tag: noindex\n\n'
+    (OUT / '_redirects').write_text(preview + (SRC / 'redirects.txt').read_text() + old_pdfs)
+    (OUT / '_headers').write_text(noindex + (SRC / 'headers.txt').read_text())
     print(f'{len(WRITTEN)} pages written to {OUT.relative_to(ROOT)}/')
 
 

@@ -10,6 +10,11 @@ pdf: Best-of-East-Indonesia-Tours-23-Days.pdf
 summary: Orangutans, a private houseboat, Toraja and the rainforest of Seram in one trip.
 intro: Our signature combination links three very different regions. You help at an orangutan centre, cruise the Mahakam, walk in Toraja and end with reefs and jungle in the Moluccas.
 highlights: Volunteer day at Samboja Lestari; Three days on a private houseboat; Dayak welcome ceremony; Proboscis monkeys near Balikpapan; Walks and ceremonies in Toraja; Snorkelling and a jungle night on Seram
+difficulty: Moderate | One full day of walking in Toraja, a jungle night on Seram and several long travel days.
+season: September and October | Usually still dry in Kalimantan and Sulawesi and getting drier on Seram.
+transport: Domestic flights, houseboat, car, fast boat and longboat
+stays: Eco-lodge, houseboat, hotels, a guesthouse above the sea and one jungle night
+faq: How much time do we spend travelling? | The islands are far apart, so expect three domestic flights and about four long travel days in 23 days. Free days in between give you time to rest.
 ## 1 | Fly to Indonesia | |
 Your international flight to Jakarta and on to Balikpapan.
 ## 2 | Samboja Lestari | D | Samboja Lestari Lodge

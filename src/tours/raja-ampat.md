@@ -10,6 +10,11 @@ summary: Island views, coral walls and birds of paradise in the richest reefs on
 intro: Five days at a dive resort, with full-day boat trips to the best viewpoints and snorkelling spots. You do not need to be a diver to enjoy it.
 highlights: The viewpoint of Pianemo; Giant clams and shoals at Arborek; Red bird of paradise on Gam; Wilson's bird of paradise at dawn; The coral wall of Friwen
 note: Morning fast boats from Waisai run on Monday, Wednesday and Friday only, so the day of departure matters.
+difficulty: Easy | Boat trips and snorkelling, about 320 steps to a viewpoint and one two-hour walk before dawn.
+season: October to April | Usually the calmest sea and the best visibility.
+transport: Public ferry and private boat trips
+stays: Raja Ampat Dive Resort, four nights
+faq: Do I need to be a diver to enjoy Raja Ampat? | Not at all. This programme is made for snorkelling, viewpoints and birds. Divers can add dives at the resort.
 ## 1 | Sorong to Raja Ampat | LD | Raja Ampat Dive Resort
 We meet you at Sorong airport for lunch. The 2 pm ferry reaches Waisai in two hours, and your resort is 20 minutes further by boat.
 ## 2 | Pianemo and Arborek | BLD | Raja Ampat Dive Resort

@@ -10,6 +10,11 @@ summary: Swim with gentle giants in Cenderawasih Bay and stay with a Papuan fami
 intro: Whale sharks can grow to 12 metres, and in Cenderawasih Bay they gather around the traditional fishing platforms, attracted by fish from the nets. You stay with a local family, so the visit benefits the community as well.
 highlights: Two trips to see the whale sharks; Traditional bagan fishing platforms; Fish barbecue on a small island; Homestay with a Papuan family; Nabire market and its noken bags
 note: The best time is around new moon, from June to October. Whale sharks are a protected species, and we watch closely that every visit is safe and respectful.
+difficulty: Easy | No trekking. You need to swim well and accept one night with basic facilities.
+season: June to October | Best around new moon. We plan your dates with the lunar calendar.
+transport: Car, partly on a rough road, and boat
+stays: Hotel in Nabire and one night in a homestay
+faq: Is it safe to swim with whale sharks? | They feed on plankton and small fish and are calm around people. Your guide explains the rules: approach quietly, keep your distance and never touch them.
 ## 1 | Nabire | |
 After check-in, discover this small, friendly town. See the market where Papuan women sell their harvest and handmade noken bags, and join the locals at their favourite sunset spot.
 ## 2 | First whale shark trip | BLD | Homestay

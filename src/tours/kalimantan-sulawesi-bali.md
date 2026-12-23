@@ -10,6 +10,11 @@ pdf: Kalimantan-Sulawesi-Bali-Best-Option-25-Days.pdf
 summary: Volunteering, river cruising, trekking, snorkelling and cycling, with time to rest.
 intro: A balanced holiday on three islands. Active days alternate with free time, and the last days in Ubud are a gentle way to finish.
 highlights: Orangutans and sun bears at Samboja; Five days on a private houseboat; Two nights in a karst village; Three-day trek in Toraja; Beach days in Bira; Cycling near Ubud
+difficulty: Moderate | Three days of village trekking in Toraja, a two-hour cave hike and a cycling tour.
+season: May to October | Usually the driest months on all three islands.
+transport: Domestic flights, houseboat, car, canoe and bicycle
+stays: Eco-lodge, houseboat, hotels and village houses
+faq: How long is the cycling tour in Bali? | It is a one-day trip from Kintamani through villages and rice fields. We can swap it for another activity.
 ## 1 | Fly to Balikpapan | |
 Your international flight via Singapore.
 ## 2 | Samboja Lestari | LD | Samboja Lestari Lodge

@@ -10,6 +10,12 @@ pdf: Sulawesi-Baliem-Tour-20-Days.pdf
 summary: From prehistoric Sulawesi to the highland villages of Papua.
 intro: A journey for travellers who love culture. You see cave art, Toraja and the mysterious statues of Bada Valley, then fly to Papua to trek among the Dani.
 highlights: Cave paintings at Leang-Leang; Sunset on Lake Tempe; A night in a Torajan village; The megaliths of Bada Valley; Tarsiers in Tangkoko; A trek in the Baliem Valley
+difficulty: Challenging | Two village treks, in Toraja and in the Baliem Valley, both with hilly paths.
+season: May to September | Usually the driest months in South Sulawesi and the Baliem Valley.
+transport: Car, domestic flights and walking
+stays: Hotels, eco-lodge, cottages by Lake Poso and village houses
+included: Trekking guide, cook and porters in the Baliem Valley
+faq: Why does the Papua part need flexibility? | Flights to Wamena depend on the weather in the mountains. We plan spare time around them and adapt the programme if needed.
 ## 1 | Arrive in Makassar | | Hotel in Makassar
 Meet your guide and driver. City tour today or tomorrow, depending on your arrival time.
 ## 2 | Leang-Leang and Rammang-Rammang | | Eco-lodge, Rammang-Rammang

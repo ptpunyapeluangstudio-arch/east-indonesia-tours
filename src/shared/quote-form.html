@@ -1,0 +1,36 @@
+<form class="quote-form" action="{{whatsapp}}" method="get" data-quote-form data-email="info@eastindonesiatours.com">
+  <h2>Tell Us About Your Trip</h2>
+  <p>Fill in what you know. We only need a name and a few words to start.</p>
+  <div class="field-pair">
+    <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name" data-label="Name" required></div>
+    <div class="field"><label for="country">Country</label><input id="country" type="text" autocomplete="country-name" data-label="Country"></div>
+  </div>
+  <div class="field"><label for="type">You are a</label>
+    <select id="type" data-label="I am a">
+      <option>Private traveller</option>
+      <option>Travel agent or tour operator</option>
+      <option>Group or organisation</option>
+    </select>
+  </div>
+  <div class="field"><label for="destination">Tour or destination</label><input id="destination" type="text" placeholder="e.g. Toraja, Raja Ampat, or no idea yet" data-label="Tour or destination"></div>
+  <div class="field-pair">
+    <div class="field"><label for="when">When?</label><input id="when" type="text" placeholder="e.g. July 2027" data-label="When"></div>
+    <div class="field"><label for="days">How many days?</label><input id="days" type="number" min="1" max="99" data-label="Days"></div>
+  </div>
+  <div class="field-pair">
+    <div class="field"><label for="people">How many people?</label><input id="people" type="number" min="1" max="99" data-label="People"></div>
+    <div class="field"><label for="comfort">Where would you like to stay?</label>
+      <select id="comfort" data-label="Accommodation">
+        <option>Mix of comfort and adventure</option>
+        <option>As comfortable as possible</option>
+        <option>Simple and local</option>
+      </select>
+    </div>
+  </div>
+  <div class="field"><label for="message">Your wishes</label><textarea id="message" name="text" rows="5" placeholder="What would you love to see or do?" data-label="Wishes" required></textarea></div>
+  <div class="button-row">
+    <button class="btn" type="submit" value="whatsapp">{{icon b-whatsapp}} Send with WhatsApp</button>
+    <button class="btn btn-ghost" type="submit" value="email">{{icon i-mail}} Send by email</button>
+  </div>
+  <p class="small">Your message opens in WhatsApp or your email program, ready to send. We do not store it on this website.</p>
+</form>

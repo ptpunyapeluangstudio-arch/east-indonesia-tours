@@ -10,6 +10,12 @@ summary: Cross the heart of Borneo on foot and by longboat, from the Kapuas to t
 intro: This is a true expedition for fit and experienced hikers. With Dayak porters you follow rivers and jungle trails over the Muller Range, from West to East Kalimantan, sleeping in tents and village houses.
 highlights: Lake Sentarum and an Iban longhouse; Rapids on the Bungan River with expert boatmen; Eight days of trekking through primary forest; Crossing the range at 1,000 metres; Jungle skills from your Dayak porters; The upper Mahakam by boat
 note: You need to be in very good physical condition. The trail includes steep climbs, wet rocks and many river crossings.
+difficulty: Expedition | Eight days on foot with steep climbs, wet rocks and many river crossings. For very fit, experienced hikers.
+season: June to September | Usually the driest months. The rivers must be low enough to cross.
+transport: Domestic flight, speedboat, longboat, public boat and bus
+stays: Hotels at the start and end, tents and village houses in between
+included: Dayak porters and expert boatmen; Camping meals during the trek
+faq: What if someone cannot continue the trek? | This is a remote area without roads. We discuss fitness, equipment and emergency plans with you before you book, and insurance that covers evacuation is essential.
 ## 1 | Pontianak to Putussibau | | Hotel in Putussibau
 We meet you at Pontianak airport for your connecting flight to Putussibau, followed by rest and a briefing.
 ## 2 | Lake Sentarum and Iban longhouse | | Hotel in Putussibau

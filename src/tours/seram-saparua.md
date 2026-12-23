@@ -9,6 +9,11 @@ pdf: 7-DAYS-SERAM-SAPARUA-EXPERIENCE-TOURS.pdf
 summary: Snorkelling and a jungle river on Seram, then forts, pottery and village life on Saparua.
 intro: A relaxed week on two islands near Ambon. Seram gives you reefs and forest, and Saparua gives you history and friendly villages.
 highlights: Longboat arrival in Sawai; Snorkelling at Tanjung Batu; Salawai River and sago makers; Fort Duurstede; The pottery village of Ouw
+difficulty: Easy | Boat trips, snorkelling and short walks.
+season: September to April | Usually drier on Seram and Saparua, where the middle of the year is wet.
+transport: Fast boat, longboat, chartered speedboat and car
+stays: Hotels in Ambon and Saparua, and a guesthouse above the sea in Sawai
+faq: Is the snorkelling suitable for beginners? | Yes. There is coral right in front of the guesthouse in Sawai, and your boatman takes you to calm spots.
 ## 1 | Arrive in Ambon | B | Hotel in Ambon
 A free day. Optional visits include Soya Atas, the Allied war memorial, the museum or Namalatu beach.
 ## 2 | Ambon to Sawai | BD | Lisar Bahari Guesthouse, Sawai

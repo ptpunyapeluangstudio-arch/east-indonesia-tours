@@ -9,6 +9,11 @@ pdf: Moluccas-Tour-25-Days-1.pdf
 summary: Every highlight of the original Spice Islands in one journey, with plenty of free days.
 intro: Cloves in the north, nutmeg in Banda and rainforest on Seram. This original route takes you to places that very few travellers see, at a pace that leaves room to rest.
 highlights: Ternate and Tidore, the clove islands; A night with a family on Tidore; Four nights on Banda; Two days in the Manusela rainforest; Pottery and forts on Saparua; Free days with optional activities
+difficulty: Moderate | Island life with a jungle night, forest walks and many boat crossings.
+season: September to November, March and April | Usually the best balance of dry weather on Seram and calm sea around Banda.
+transport: Domestic flights, fast boat, longboat, chartered speedboat and car
+stays: Hotels and guesthouses, one village house and one jungle hut
+faq: Can we shorten this tour? | Yes. North Moluccas, Banda and Seram with Saparua also work as separate tours of six to seven days.
 ## 1 | Fly to Jakarta | |
 Your international flight to Indonesia.
 ## 2 | Jakarta | B | Airport hotel, Jakarta

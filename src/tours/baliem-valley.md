@@ -10,6 +10,12 @@ summary: Trek between Dani villages over hanging bridges, timed to end at the Ba
 intro: In the highlands of Papua the Dani people still farm the steep slopes as their ancestors did. You walk with a guide, porters and a cook, sleep in the villages, and finish with a full day at the festival.
 highlights: Hanging bridges over the Baliem River; Nights in Dani villages; Sweet potato gardens on steep hills; Views over the Baliem Gorge; A full day at the Baliem Festival
 note: The Baliem Festival takes place once a year. Outside that period we adapt the last days of the programme.
+difficulty: Challenging | Three to four days on foot, with steep and slippery paths and hanging bridges.
+season: May to September | Usually drier in the highlands. The Baliem Festival is held once a year, normally in August.
+transport: Domestic flight to Wamena, then car and walking
+stays: Village houses and traditional guesthouses, then a hotel in Wamena
+included: Trekking guide, cook and porters
+faq: Is a permit needed for the Baliem Valley? | Foreign visitors may need a travel permit for parts of Papua. We tell you the current rules and arrange what is needed.
 ## 1 | Wamena to Hitugi | BLD | Village house
 Your team meets you at Wamena airport with a briefing. Drive to Sogokmo, cross the suspension bridge and hike five hours past Dani gardens to Hitugi.
 ## 2 | Hitugi to Syokosimo | BLD | Teacher's house

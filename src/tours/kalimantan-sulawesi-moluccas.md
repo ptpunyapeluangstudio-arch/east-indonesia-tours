@@ -10,6 +10,11 @@ pdf: 23-Days-Best-of-east-Indonesia.pdf
 summary: Orangutans, houseboat and Toraja, with beach time in Bira and on Saparua.
 intro: A relaxed version of our three-region journey. It replaces the jungle nights with more beach days and stays in good hotels between the adventures.
 highlights: Samboja Lestari orangutan centre; Three-day Mahakam cruise; Proboscis monkeys in the mangroves; Two days in Toraja; Free time on Bira beach; Saparua and Molana Island
+difficulty: Easy | Sightseeing, short walks and one full day on foot in Toraja.
+season: September to November | Usually still dry in Kalimantan and Sulawesi and getting drier around Ambon.
+transport: Domestic flights, houseboat, car, canoe and fast boat
+stays: Eco-lodge, houseboat, hotels and beach bungalows
+faq: Is there time to relax at the beach? | Yes. You have a free day in Bira, time on Saparua and Molana Island, and a last night at a beach resort near Ambon.
 ## 1 | Fly to Indonesia | |
 Your international flight to Jakarta and on to Balikpapan.
 ## 2 | Arrive in Balikpapan | | Hotel in Balikpapan

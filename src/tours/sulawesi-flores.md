@@ -10,6 +10,12 @@ pdf: Sulawesi-Flores-23-days.pdf
 summary: Toraja, coloured crater lakes and Komodo dragons, ending on a private boat.
 intro: Two islands known for strong traditions and beautiful landscapes. You trek in Toraja, cross Flores from east to west and sail through Komodo National Park.
 highlights: Three-day trek in Toraja; Sunrise over the Kelimutu crater lakes; The 17 Islands of Riung; A night in a traditional Ngada village; Spider-web rice fields near Ruteng; Two days by private boat in Komodo
+difficulty: Moderate | Village trekking in Toraja, early starts for sunrise walks and hikes on Komodo and Rinca.
+season: April to October | The drier season on Bali, Java and Flores. It is also a good time for Toraja.
+transport: Bus and car, domestic flights and a private boat
+stays: Hotels, lodges, village houses, a convent guesthouse and one night on board
+included: Park ranger on Rinca and Komodo
+faq: Will we see Komodo dragons? | Almost certainly. You walk with a ranger on both Rinca and Komodo, where the dragons live in the wild.
 ## 1 | Fly to Indonesia | |
 Your international flight.
 ## 2 | Arrive in Makassar | | Hotel in Makassar

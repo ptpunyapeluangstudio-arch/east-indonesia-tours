@@ -10,6 +10,11 @@ pdf: Best-of-Bali-Java-Tours-25-Days.pdf
 summary: Overland from the beaches of Bali to Jakarta, past volcanoes, temples and tea fields.
 intro: Beyond the east we also know Java and Bali well. With your own driver you travel at your own pace, with several free days to plan along the way.
 highlights: Turtle patrol at Sukamade beach; Sunrise at Mount Bromo; Batik and palaces of Solo; Borobudur and village life in Candirejo; Four nights for Yogyakarta and Borobudur; Tea plantations at Puncak Pass
+difficulty: Easy | An overland journey with short walks. Bromo and Sukamade mean early or late hours.
+season: April to October | The drier season on Bali, Java and Flores.
+transport: Car with driver, ferry and jeep
+stays: Beach hotels, plantation hotel, resorts and city hotels
+faq: Do we need to be fit for Mount Bromo? | Not especially. A jeep takes you to the viewpoint, and the walk across the sand to the crater ends with a flight of steps.
 ## 1 | Arrive in Bali | | Beach hotel, Sanur
 Transfer to your hotel on the beach.
 ## 2 | Free day in Sanur | B | Beach hotel, Sanur

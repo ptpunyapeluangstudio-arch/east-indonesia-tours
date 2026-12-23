@@ -9,6 +9,12 @@ pdf: 6-Days-Manusela-Rainforest-Expedition.pdf
 summary: A compact jungle trip on Seram, camping by a river and searching for parrots and hornbills.
 intro: Seram has some of the richest rainforest in the Moluccas. You stay in a fishing village on the edge of the national park, then camp in the forest with a guide who grew up there.
 highlights: Sawai, a village half built over the sea; Sago making in the forest; A night in a riverside camp; Hornbills, cockatoos and lories; Bird rescue centre near Masihulang
+difficulty: Challenging | Rainforest walks of several hours with a night in a tent.
+season: September to April | Usually drier on Seram, where the middle of the year is wet.
+transport: Air-conditioned fast boat and car
+stays: Resort near Ambon, guesthouse above the sea in Sawai and one night camping
+included: Tent and camp meals; Local forest guide
+faq: What do we need for the night in the forest? | Good shoes, light long clothes, insect repellent and a dry bag. We bring the tent and cook dinner at the camp.
 ## 1 | Arrive in Ambon | | The Natsepa Resort, Ambon
 City tour of Ambon, then free time at your resort on the bay.
 ## 2 | Ambon to Sawai | BLD | Lisar Bahari Guesthouse, Sawai

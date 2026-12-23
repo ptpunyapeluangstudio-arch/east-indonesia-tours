@@ -10,6 +10,12 @@ pdf: SUMATRA-JAWA-SULAWESI-TOURS.pdf
 summary: Jungle, temples and ancestral culture: our recommended highlights of Indonesia.
 intro: If this is your first visit and you want to see the best of the country, this is the combination we recommend. It joins the rainforest of Sumatra, the great temples of Java and the culture of Toraja.
 highlights: Two-day jungle trek at Bukit Lawang; Tubing back to the village; Three nights on Lake Toba; Sunrise at Borobudur; Dieng Plateau and Prambanan; Three days in Toraja
+difficulty: Moderate | Two days of jungle trekking with a night in camp, and a five-hour forest hike.
+season: May to September | Usually drier in all three regions.
+transport: Car, domestic flights, ferry and river raft
+stays: Guesthouses, one jungle camp, cottages at Lake Toba and hotels
+included: Local jungle guides
+faq: Is this a good first trip to Indonesia? | Yes. It combines wild orangutans, the great temples of Java and the living traditions of Toraja, with free days to rest.
 ## 1 | Medan to Bukit Lawang | | Guesthouse in Bukit Lawang
 Drive from Medan to the edge of Gunung Leuser National Park, the best place to see Sumatran orangutans.
 ## 2 | Village walk | BL | Guesthouse in Bukit Lawang

@@ -6,16 +6,15 @@
   <title>[[title]]</title>
   <meta name="description" content="[[description]]">
   <link rel="canonical" href="[[canonical]]">
-  <meta name="theme-color" content="#063f3a">
+  <meta name="theme-color" content="#142b25">
+  [[verification]]
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="East Indonesia Tours">
   <meta property="og:title" content="[[title]]">
   <meta property="og:description" content="[[description]]">
   <meta property="og:url" content="[[canonical]]">
-  <meta property="og:image" content="https://eastindonesiatours.com/assets/img/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="[[image]]">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon.png">
@@ -25,7 +24,7 @@
   <script src="/assets/js/main.js?v=[[version]]" defer></script>
   [[data]]
 </head>
-<body>
+<body data-ga4="[[ga4]]">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <div class="top-sentinel" id="top"></div>
@@ -48,8 +47,9 @@
         <li><a href="/about/" data-nav>About</a></li>
         <li><a href="/gallery/" data-nav>Gallery</a></li>
         <li><a href="/travel-info/" data-nav>Travel info</a></li>
+        <li><a href="/contact/" data-nav>Contact</a></li>
       </ul>
-      <a class="btn btn-small" href="/contact/">Contact us {{icon i-arrow-right}}</a>
+      <a class="btn btn-small" href="/request-a-quote/">Request a quote</a>
     </nav>
   </div>
 </header>
@@ -59,29 +59,14 @@
 </main>
 
 <footer class="site-footer">
-  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C200-4 420 4 680 32s520 34 760-10v48H0Z"/></svg>
   <div class="container">
-    <div class="plan">
-      <div class="plan-title">
-        {{icon i-send}}
-        <div>
-          <h2>Let&rsquo;s Plan Your Next Adventure</h2>
-          <p>Tell us your idea and continue the chat on WhatsApp.</p>
-        </div>
-      </div>
-      <form class="plan-form" action="{{whatsapp}}" method="get">
-        <label class="visually-hidden" for="trip">Where would you like to go, and when?</label>
-        <input id="trip" name="text" type="text" placeholder="e.g. Toraja in July, 2 people" required>
-        <button type="submit">{{icon b-whatsapp}} Send</button>
-      </form>
-    </div>
     <div class="footer-main">
       <div>
         <a class="brand notranslate" href="/">
           <img src="/assets/img/logo.webp" width="52" height="52" alt="" loading="lazy">
           <span>East Indonesia <small>Tours &amp; Travel</small></span>
         </a>
-        <p class="footer-about">Licensed local tour operator since 2003, run by local people.</p>
+        <p class="footer-about">Adventure travel and tailor-made journeys in eastern Indonesia. Licensed local tour operator since 2003.</p>
         <ul class="social">
           <li><a href="https://www.facebook.com/eastindonesiatours.com" aria-label="Facebook">{{icon b-facebook}}</a></li>
           <li><a href="https://www.instagram.com/eastindonesiatours/" aria-label="Instagram">{{icon b-instagram}}</a></li>
@@ -90,7 +75,7 @@
         </ul>
       </div>
       <nav aria-label="Destinations">
-        <h3>Destinations</h3>
+        <h2>Destinations</h2>
         <ul>
           <li><a href="/destinations/sulawesi/">Sulawesi</a></li>
           <li><a href="/destinations/kalimantan/">Kalimantan</a></li>
@@ -100,17 +85,18 @@
         </ul>
       </nav>
       <nav aria-label="Company">
-        <h3>Company</h3>
+        <h2>Company</h2>
         <ul>
           <li><a href="/tours/">All tours</a></li>
           <li><a href="/about/">About us</a></li>
           <li><a href="/gallery/">Gallery</a></li>
           <li><a href="/travel-info/">Travel info</a></li>
           <li><a href="/contact/">Contact</a></li>
+          <li><a href="/request-a-quote/">Request a quote</a></li>
         </ul>
       </nav>
       <div>
-        <h3>Contact</h3>
+        <h2>Contact</h2>
         <address class="notranslate">
           Veteran Regency B2, Jl. Veteran Selatan<br>
           Makassar 90135, Indonesia<br>
@@ -119,10 +105,13 @@
         </address>
       </div>
     </div>
-    <p class="copyright notranslate">&copy; 2026 East Indonesia Tours &middot; PT. Indonesia Timur Wisata</p>
+    <p class="copyright"><span class="notranslate">&copy; 2026 East Indonesia Tours, PT. Indonesia Timur Wisata</span> <a href="/privacy/">Privacy</a></p>
   </div>
 </footer>
-<a class="wa-float" href="{{whatsapp}}" aria-label="Chat on WhatsApp">{{icon b-whatsapp}}</a>
+<div class="contact-bar no-print">
+  <a class="btn" href="/request-a-quote/">Request a quote</a>
+  <a class="btn btn-whatsapp" href="{{whatsapp}}">{{icon b-whatsapp}} WhatsApp</a>
+</div>
 <div id="google-translate" hidden></div>
 </body>
 </html>

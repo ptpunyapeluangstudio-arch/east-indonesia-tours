@@ -9,6 +9,12 @@ pdf: Best-of-Kalimantan-23-Days.pdf
 summary: River cruise, two rainforest parks, Dayak villages and the Derawan Islands in one trip.
 intro: A route that few foreign visitors have travelled. It combines four days on the Mahakam with trekking in Kutai and Lesan, and ends on the islands off the coast.
 highlights: Optional volunteer day at Samboja Lestari; Four days on a private houseboat; The equator monument near Bontang; Searching for wild orangutans in Kutai; Two nights in the Lesan rainforest; Turtles, mantas and jellyfish at Derawan
+difficulty: Moderate | Several rainforest walks of two to four hours in heat and humidity, and simple lodging in the forest.
+season: June to October | Usually drier for jungle walks, with a calmer sea around Derawan.
+transport: Car, houseboat, longtail boat, motorised canoe and speedboat
+stays: Hotels, eco-lodge, houseboat, research station, forest lodge and cottages above the sea
+included: Park rangers in Kutai National Park
+faq: How basic is the accommodation in the forest? | The research station in Kutai and the lodge in Lesan are simple, and Lesan has no electricity. Comfortable hotels before and after let you rest.
 ## 1 | Fly to Kalimantan | |
 Your international flight to Indonesia.
 ## 2 | Arrive in Balikpapan | | Hotel in Balikpapan

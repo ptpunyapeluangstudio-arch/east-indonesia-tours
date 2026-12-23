@@ -1,21 +1,24 @@
 # East Indonesia Tours
 
-Static website: HTML, CSS and a little JavaScript. A small Python script (standard library only) puts the shared header and footer around the content.
+Static website: HTML, CSS and a little JavaScript. A small Python script (standard library only) puts the shared header and footer around the content and draws the route maps.
 
 ## Edit the site
 
 1. Change the content in `src/`, or the design in `public/assets/`.
 2. Run `python3 build.py`.
-3. Commit everything, including the generated pages in `public/`, and push to `main`.
+3. Commit everything, including the generated pages in `public/`, and push to `main`. Netlify publishes `public/` without a build step.
 
 After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visitors get the new files.
 
 - `src/layout.html`: header, footer and SEO tags
 - `src/pages/*.html`: one file per page
-- `src/shared/*.html`: blocks used on several pages
+- `src/shared/*.html`: blocks used on several pages, such as the quote form
 - `src/tours/*.md`: one file per tour
 - `src/photos.json`: caption, alt text and sizes of the photos in `public/assets/img/photos/`
+- `src/places.json`: coordinates of every stop, for the route maps
+- `src/land.json`: coastlines from Natural Earth (public domain)
 - `src/redirects.txt`: addresses of the old website and where they lead now
+- `src/site.json`: launch switch, Google Analytics and Search Console
 
 ## Add a tour
 
@@ -26,7 +29,14 @@ Copy a file in `src/tours/`. The file name becomes the address. After the fields
 What happens on this day.
 ```
 
-`BLD` stands for breakfast, lunch and dinner. The new tour shows up in all lists by itself.
+`BLD` stands for breakfast, lunch and dinner. Every stop in `route` needs coordinates in `src/places.json`. The tour shows up in all lists by itself.
+
+## Launch on eastindonesiatours.com
+
+1. Add the domain in Netlify (Domain management) and change the DNS records at the domain provider. Leave the MX and other email records as they are, or email will stop working.
+2. Set `live` to `true` in `src/site.json`, build and push. This lets Google index the site and sends the preview address to the real domain.
+3. In Google Search Console, add the site. Put the code of the HTML tag method in `search_console_token`, build, push and verify. Then submit `https://eastindonesiatours.com/sitemap.xml`.
+4. Create a GA4 property and put its ID (`G-...`) in `ga4_id`. Visitors are asked for permission first. Clicks on WhatsApp are counted as `whatsapp_click`, sent quote forms as `generate_lead`.
 
 ## Languages
 
@@ -37,9 +47,3 @@ The pages are written in English. The EN/ID switch translates them with Google T
 ```bash
 python3 -m http.server 8000 -d public
 ```
-
-## Deploy on Netlify
-
-Every push to `main` goes live. `netlify.toml` publishes the `public/` folder without a build step.
-
-At launch, remove the `X-Robots-Tag: noindex` rule from `public/_headers` so search engines can index the site.

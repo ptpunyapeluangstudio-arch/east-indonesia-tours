@@ -9,6 +9,11 @@ pdf: South-Sulawesi-Tour-8-Days.pdf
 summary: Beaches, boat builders, a floating village and Toraja in one loop from Makassar.
 intro: This loop shows how varied the south is. Start on the white sand of Bira, continue through the old Bugis kingdom, and finish in the Toraja highlands.
 highlights: Phinisi boat builders at Tana Beru; A free day on Bira beach; The floating village on Lake Tempe; Bugis silk weaving; The burial sites of Toraja
+difficulty: Easy | A road trip with sightseeing, short walks and free time at the beach.
+season: May to October | Usually the drier months in South Sulawesi. Many funeral ceremonies in Toraja take place in July and August. Lake Tempe can be too shallow for boats late in the dry season.
+transport: Car or van with driver, and a canoe on Lake Tempe
+stays: Cosmo Bungalows in Bira, Hotel BBC in Sengkang, Misiliana Hotel in Toraja and Novotel Makassar, or similar
+faq: Can we still visit Lake Tempe in the dry season? | It depends on the water level. If the lake is too shallow for boats, your guide suggests another visit around Sengkang.
 ## 1 | Makassar to Bira | | Cosmo Bungalows, Bira
 Drive south for about six hours, past the salt farms of Jeneponto and the Bisappu waterfall in Bantaeng. After a seafood lunch by the sea, see the famous Bugis-Makassar boat builders at Tana Beru. You reach the white sand of Bira in the afternoon.
 ## 2 | Free day in Bira | B | Cosmo Bungalows, Bira

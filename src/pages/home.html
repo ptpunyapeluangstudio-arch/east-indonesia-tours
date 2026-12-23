@@ -1,171 +1,134 @@
 url: /
-title: East Indonesia Tours | Sulawesi, Kalimantan, Moluccas & Papua
-description: Tailor-made tours to Sulawesi, Kalimantan, the Moluccas and Papua with a licensed local operator since 2003. See 34 day-by-day itineraries and plan your trip.
+title: East Indonesia Tours | Adventure Travel in Eastern Indonesia
+description: Tailor-made adventure tours to Sulawesi, Kalimantan, the Moluccas and Papua by a licensed local operator since 2003. Request a personal quotation.
+photo: boat-sunset
 
-  <section class="hero" aria-label="Introduction">
-    <picture class="hero-photo">
-      <source type="image/avif" srcset="/assets/img/hero-selayar-800.avif 800w, /assets/img/hero-selayar-1200.avif 1200w, /assets/img/hero-selayar-1600.avif 1600w" sizes="(min-width: 768px) 100vw, 130vw">
-      <img src="/assets/img/hero-selayar-1600.webp" srcset="/assets/img/hero-selayar-800.webp 800w, /assets/img/hero-selayar-1200.webp 1200w, /assets/img/hero-selayar-1600.webp 1600w" sizes="(min-width: 768px) 100vw, 130vw" width="1600" height="1035" alt="Turquoise bay and white beach below golden hills on Selayar Island, Sulawesi" fetchpriority="high">
-    </picture>
-    <div class="container hero-copy">
-      <p class="pill">{{icon i-pin}} Nature &bull; Culture &bull; Adventure</p>
-      <h1>Explore <span>East Indonesia</span></h1>
-      <p class="tagline notranslate">One Island at a Time
-        <svg viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 11C70 3 160 1 238 4 160 4 80 7 2 11Z"/></svg>
-      </p>
-      <p class="lead">Tailor-made journeys to the less visited islands of Sulawesi, Kalimantan, the Moluccas and Papua, guided by the people who live here.</p>
-      <div class="hero-actions">
-        <a class="btn" href="/tours/">Explore tours {{icon i-arrow-right}}</a>
-        <a class="chat-link" href="https://wa.me/628114616461"><span class="chat-icon">{{icon b-whatsapp}}</span> WhatsApp</a>
-      </div>
+<section class="hero hero-home hero-wide">
+  {{photo boat-sunset|100vw|hero-photo|1}}
+  <div class="container hero-copy">
+    <p class="eyebrow">Local tour operator since 2003</p>
+    <h1>Tailor-Made Adventures in Eastern Indonesia</h1>
+    <p class="lead">We are a local team from Makassar. We take you to the remote islands of Sulawesi, Kalimantan, the Moluccas and Papua, with local guides who know the way.</p>
+    <div class="button-row">
+      <a class="btn" href="/request-a-quote/">Request a quote {{icon i-arrow-right}}</a>
+      <a class="btn btn-ghost" href="{{whatsapp Hello, I would like to plan a trip to East Indonesia.}}">{{icon b-whatsapp}} Chat on WhatsApp</a>
     </div>
-  </section>
-
-  <div class="container">
-    <ul class="features">
-      <li>{{icon i-compass}}<span>Local Travel Agency Since 2003</span></li>
-      <li>{{icon i-route}}<span>Tailor-Made Itineraries</span></li>
-      <li>{{icon i-users}}<span>Local Guides</span></li>
-      <li>{{icon i-shield-check}}<span>Licensed Tour Operator</span></li>
-    </ul>
   </div>
+</section>
 
-  <section class="section about" id="about">
-    <div class="container split">
-      <div class="collage">
-        <img class="collage-main" src="/assets/img/toraja-800.webp" srcset="/assets/img/toraja-400.webp 400w, /assets/img/toraja-800.webp 800w" sizes="(min-width: 900px) 500px, 92vw" width="800" height="533" alt="Traditional tongkonan houses with curved roofs in Tana Toraja, Sulawesi" loading="lazy" decoding="async">
-        <img class="collage-inset" src="/assets/img/travellers-300.webp" srcset="/assets/img/travellers-300.webp 300w, /assets/img/travellers-600.webp 600w" sizes="(min-width: 900px) 250px, 45vw" width="600" height="571" alt="Four travellers looking out over a green valley" loading="lazy" decoding="async">
-        <svg class="sprig sprig-a" aria-hidden="true"><use href="/assets/icons.svg#sprig"/></svg>
-        <svg class="sprig sprig-b" aria-hidden="true"><use href="/assets/icons.svg#sprig"/></svg>
-      </div>
-      <div class="copy">
-        <p class="eyebrow">Welcome to East Indonesia Tours</p>
-        <h2>A Local Company, Run by Local People</h2>
-        <p>Sahabuddin Nur, known to his guests as Budin, spent more than 25 years guiding European groups and families across Sulawesi. In 2003 he opened his own agency.</p>
-        <p>Today our team in Makassar and Yogyakarta plans personal journeys to the parts of Indonesia most visitors never see.</p>
-        <a class="btn" href="/about/">Read our story {{icon i-arrow-right}}</a>
+<div class="section-forest">
+  <div class="container">
+    <dl class="trust">
+      <div><dt>Year our company was founded</dt><dd>2003</dd></div>
+      <div><dt>Guiding experience of our founder</dt><dd>25+ years</dd></div>
+      <div><dt>Sample routes to make your own</dt><dd>{{tour_count}}</dd></div>
+      <div><dt>Licensed operator and member</dt><dd>ASITA</dd></div>
+    </dl>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="container split">
+    <div class="photo-pair">{{photo toraja|(min-width: 900px) 380px, 56vw}}{{photo papua-chief|(min-width: 900px) 240px, 36vw}}</div>
+    <div class="copy">
+      <p class="eyebrow">Who we are</p>
+      <h2>Remote Places Need Someone Who Knows the Way</h2>
+      <p>Sahabuddin Nur, known to his guests as Budin, guided European groups and families across Sulawesi for more than 25 years. In 2003 he opened his own agency.</p>
+      <p>Today our team in Makassar and Yogyakarta arranges journeys to places without big hotels or tour buses: longhouses on the Mahakam, villages in the Baliem Valley, reefs around quiet islands.</p>
+      <div class="button-row"><a class="btn" href="/about/">Meet our team {{icon i-arrow-right}}</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-forest" id="destinations">
+  <div class="container">
+    <div class="section-head">
+      <h2>Four Worlds, One Local Team</h2>
+      <p>Rainforest, mountains, ancient cultures and coral seas. Choose a region, or let us combine them.</p>
+    </div>
+    <div class="panels">
+      <article class="panel">
+        {{photo rammang|(min-width: 1100px) 480px, (min-width: 640px) 60vw, 110vw}}
+        <div class="panel-body"><h3><a href="/destinations/sulawesi/">Sulawesi</a></h3><p>Toraja highlands, megaliths and the Togian Islands</p><p class="more">Discover Sulawesi {{icon i-arrow-right}}</p></div>
+      </article>
+      <article class="panel">
+        {{photo orangutan|(min-width: 1100px) 480px, (min-width: 640px) 60vw, 110vw}}
+        <div class="panel-body"><h3><a href="/destinations/kalimantan/">Kalimantan</a></h3><p>Orangutans, great rivers and Dayak longhouses</p><p class="more">Discover Kalimantan {{icon i-arrow-right}}</p></div>
+      </article>
+      <article class="panel">
+        {{photo seram-beach|(min-width: 1100px) 480px, (min-width: 640px) 60vw, 110vw}}
+        <div class="panel-body"><h3><a href="/destinations/moluccas/">Moluccas</a></h3><p>The original Spice Islands, with forts, reefs and forest</p><p class="more">Discover the Moluccas {{icon i-arrow-right}}</p></div>
+      </article>
+      <article class="panel">
+        {{photo raja-ampat|(min-width: 1100px) 480px, (min-width: 640px) 60vw, 110vw}}
+        <div class="panel-body"><h3><a href="/destinations/papua/">Papua</a></h3><p>Raja Ampat, highland valleys and birds of paradise</p><p class="more">Discover Papua {{icon i-arrow-right}}</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Adventures to Start With</h2>
+      <p>Each itinerary is a sample. Tell us what you would change, and we do the rest.</p>
+    </div>
+    <ul class="cards">
+{{picked_tours makassar-toraja orangutan-experience raja-ampat baliem-valley banda-islands muller-expedition}}    </ul>
+    <p class="center"><a class="btn" href="/tours/">See all {{tour_count}} tours {{icon i-arrow-right}}</a></p>
+  </div>
+</section>
+
+<section class="section section-ocean">
+  <div class="container">
+    <div class="section-head">
+      <h2>Why Travel With Us</h2>
+      <p>In eastern Indonesia, good plans depend on knowing people. We do.</p>
+    </div>
+    {{reasons}}
+  </div>
+</section>
+
+<section class="band">
+  {{photo island-beach|100vw|hero-photo}}
+  <div class="container">
+    <h2>See More Than One Island</h2>
+    <p class="lead">In three to four weeks you can meet orangutans, sleep in a Torajan village and swim above a coral reef. We connect the flights, boats and guides.</p>
+    <div class="button-row"><a class="btn" href="/island-combinations/">Island combinations {{icon i-arrow-right}}</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="copy">
+      <p class="eyebrow">Recommended by our guides</p>
+      <h2>Tana Toraja, Land of the Ancestors</h2>
+      <p>High in the mountains of South Sulawesi, families still honour their dead with ceremonies that last for days. Wooden statues look out from the cliffs, and carved houses rise like ships above the rice fields.</p>
+      <p>Our guides know which ceremonies take place and how to visit them with respect.</p>
+      <div class="button-row">
+        <a class="btn" href="/tours/makassar-toraja/">Toraja in 7 days {{icon i-arrow-right}}</a>
+        <a class="text-link" href="/travel-info/toraja/">Read more about Toraja</a>
       </div>
     </div>
-  </section>
+    <div class="framed">{{photo toraja-dance|(min-width: 900px) 580px, 92vw}}</div>
+  </div>
+</section>
 
-  <section class="section section-white" id="destinations">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Our destinations</p>
-        <h2>Four Destinations, Far From the Crowds</h2>
-        <p>Every tour is a sample. Choose one as it is, or let us adapt the route, pace and budget to you.</p>
-      </div>
-      <div class="islands">
-        <article class="island">
-          <a href="/destinations/sulawesi/" tabindex="-1" aria-hidden="true">{{photo rammang|(min-width: 1100px) 270px, (min-width: 640px) 45vw, 92vw}}</a>
-          <div class="island-body">
-            <h3><a href="/destinations/sulawesi/">Sulawesi</a></h3>
-            <p>Toraja highlands, megaliths and reefs</p>
-            <ul class="tour-list">
-{{tour_list sulawesi}}            </ul>
-          </div>
-        </article>
-        <article class="island">
-          <a href="/destinations/kalimantan/" tabindex="-1" aria-hidden="true">{{photo tanjung-puting|(min-width: 1100px) 270px, (min-width: 640px) 45vw, 92vw}}</a>
-          <div class="island-body">
-            <h3><a href="/destinations/kalimantan/">Kalimantan</a></h3>
-            <p>Orangutans, rivers and Dayak longhouses</p>
-            <ul class="tour-list">
-{{tour_list kalimantan}}            </ul>
-          </div>
-        </article>
-        <article class="island">
-          <a href="/destinations/moluccas/" tabindex="-1" aria-hidden="true">{{photo moluccas|(min-width: 1100px) 270px, (min-width: 640px) 45vw, 92vw}}</a>
-          <div class="island-body">
-            <h3><a href="/destinations/moluccas/">Moluccas</a></h3>
-            <p>The original Spice Islands</p>
-            <ul class="tour-list">
-{{tour_list moluccas}}            </ul>
-          </div>
-        </article>
-        <article class="island">
-          <a href="/destinations/papua/" tabindex="-1" aria-hidden="true">{{photo papua|(min-width: 1100px) 270px, (min-width: 640px) 45vw, 92vw}}</a>
-          <div class="island-body">
-            <h3><a href="/destinations/papua/">Papua</a></h3>
-            <p>Raja Ampat, Baliem Valley and birds of paradise</p>
-            <ul class="tour-list">
-{{tour_list papua}}            </ul>
-          </div>
-        </article>
-      </div>
+<section class="section section-forest">
+  <div class="container">
+    <div class="section-head">
+      <h2>From Our Journeys</h2>
+      <p>Photos taken on the road, on the river and under water.</p>
     </div>
-  </section>
+    <ul class="mosaic">
+{{figures snorkelling wild-orangutan dayak-welcome tempe-canoe baliem-festival togian hornbill megalith sawai papua-warrior waterfall lake-tempe}}    </ul>
+    <p class="center"><a class="btn" href="/gallery/">Open the gallery {{icon i-arrow-right}}</a></p>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="container split">
-      <div class="brush-frame">
-        {{photo toraja-dance|(min-width: 900px) 600px, 96vw|brush-photo}}
-      </div>
-      <div class="copy">
-        <p class="eyebrow">Recommended by our guides</p>
-        <h2>Tana Toraja, Land of the Ancestors</h2>
-        <p>High in the mountains of South Sulawesi, families still honour their dead with ceremonies that last for days. Wooden statues look out from the cliffs, and carved houses rise like ships above the rice fields.</p>
-        <p>Our guides know which ceremonies take place and how to visit them with respect.</p>
-        <div class="button-row">
-          <a class="btn" href="/tours/makassar-toraja/">Toraja in 7 days {{icon i-arrow-right}}</a>
-          <a class="text-link" href="/travel-info/toraja/">Read more about Toraja</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-white">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Island combinations</p>
-        <h2>See More Than One Island</h2>
-        <p>These longer journeys join the best of several islands, also with Sumatra, Java, Bali or Flores.</p>
-      </div>
-      <ul class="cards">
-{{picked_tours best-of-east-indonesia sulawesi-flores sumatra-java-sulawesi}}      </ul>
-      <p class="center"><a class="btn" href="/island-combinations/">All island combinations {{icon i-arrow-right}}</a></p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Why travel with us</p>
-        <h2>Indonesia With People Who Live Here</h2>
-      </div>
-      {{reasons}}
-    </div>
-  </section>
-
-  <section class="section section-dark">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2>From First Message to Meeting You at the Airport</h2>
-      </div>
-      {{steps}}
-    </div>
-  </section>
-
-  <section class="section section-white">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Our gallery</p>
-        <h2>Travel Moments</h2>
-        <p>A glimpse of what waits in the eastern islands.</p>
-      </div>
-      <ul class="photo-grid">
-{{figures snorkelling orangutan dayak-welcome megalith togian baliem-festival sawai lake-tempe}}      </ul>
-      <p class="center"><a class="btn" href="/gallery/">See all photos {{icon i-arrow-right}}</a></p>
-    </div>
-  </section>
-
-  <section class="section" id="reviews">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Guest reviews</p>
-        <h2>Travellers Who Keep Coming Back</h2>
-      </div>
+<section class="section section-ivory" id="reviews">
+  <div class="container">
+    <div class="section-head"><h2>Travellers Who Keep Coming Back</h2></div>
       <div class="quotes quotes-4">
           <figure class="quote">
             <blockquote><p>I came first time to Indonesia as a student, and since then my heart stays in this beautiful country. I have visited several areas of Indonesia, always with the advice of Mr. Budin and his travel company. Highly recommended.</p></blockquote>
@@ -184,16 +147,26 @@ description: Tailor-made tours to Sulawesi, Kalimantan, the Moluccas and Papua w
             <figcaption><img src="/assets/img/wilco-112.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><span><strong class="notranslate">Wilco PM de Jong</strong> marketingmoment.com</span></figcaption>
           </figure>
       </div>
-      {{partners}}
-    </div>
-  </section>
+    {{partners}}
+  </div>
+</section>
 
-  <section class="section section-white">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Travel info</p>
-        <h2>Good to Know Before You Go</h2>
-      </div>
-      {{articles}}
-    </div>
-  </section>
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>How to Plan Your Trip</h2></div>
+    {{steps}}
+  </div>
+</section>
+
+<section class="section section-ocean">
+  {{agents}}
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Good to Know Before You Go</h2></div>
+    {{articles}}
+  </div>
+</section>
+
+{{quote_band}}

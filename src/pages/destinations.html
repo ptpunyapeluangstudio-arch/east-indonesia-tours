@@ -5,9 +5,15 @@ description: Compare our four main destinations in Indonesia: Sulawesi, Kalimant
 eyebrow: Where we go
 heading: Our Destinations
 lead: Indonesia has more than 16,700 islands, over 370 ethnic groups and hundreds of languages. We take you to the part that most visitors miss.
-photo: raja-ampat
+photo: island-beach
 
 <section class="section">
+  <div class="container">
+    <h2 class="center">Choose Your Region</h2>
+    {{island_map}}
+  </div>
+</section>
+<section class="section section-forest">
   <div class="container rows">
     <article class="row">
       {{photo rammang|(min-width: 900px) 520px, 92vw}}
@@ -51,7 +57,7 @@ photo: raja-ampat
     </article>
   </div>
 </section>
-<section class="section section-white">
+<section class="section">
   <div class="container">
     <div class="section-head">
       <h2>Cannot Choose? Combine Islands</h2>
@@ -62,3 +68,4 @@ photo: raja-ampat
     <p class="center"><a class="btn" href="/island-combinations/">All island combinations {{icon i-arrow-right}}</a></p>
   </div>
 </section>
+{{quote_band}}

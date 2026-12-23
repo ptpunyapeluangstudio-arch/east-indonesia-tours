@@ -11,6 +11,11 @@ summary: Six days on the Mahakam, three in Toraja and three on the reefs of Buna
 intro: This route goes further up the Mahakam than our other trips, to the villages of the Dayak Kenyah. Then you fly to Sulawesi for Toraja in the south and Bunaken in the north.
 highlights: Six days by houseboat; A night in a Dayak Kenyah village; Longhouse and dance in Eheng; Three days in Toraja; Silk weavers and Lake Tempe; Snorkelling or a dive course at Bunaken
 note: The river programme depends on the water level of the Mahakam.
+difficulty: Easy | Relaxed river days, short walks and one full-day walk in Toraja.
+season: May to October | Usually drier. River trips depend on the water level.
+transport: Houseboat, canoe, car, domestic flights and a private boat
+stays: Eco-lodge, air-conditioned houseboat, hotels and Bunaken Island
+faq: What is the houseboat like? | It has an open deck to watch the river and an air-conditioned sleeping room. The crew cooks and looks after you.
 ## 1 | Fly to Balikpapan | |
 Your international flight via Singapore.
 ## 2 | Samboja Lestari | | Samboja Lestari Lodge

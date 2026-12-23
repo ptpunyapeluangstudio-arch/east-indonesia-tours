@@ -9,6 +9,11 @@ pdf: 07-Days-Banda-Islands-Adventure.pdf
 summary: Nutmeg, Dutch forts and some of the clearest snorkelling water in Indonesia.
 intro: For centuries nutmeg grew only on these small islands, and European powers fought over them. Today the Bandas are quiet again. You stay in a family guesthouse by the sea, facing the Gunung Api volcano.
 highlights: Fast boat across the Banda Sea; Snorkelling at Ai Island; A nutmeg plantation and its Dutch-descended planter; Fort Hollandia and Fort Belgica; Coral reefs at Belakang Salamun
+difficulty: Easy | Village walks, snorkelling and boat trips.
+season: October and November, March and April | Usually the calmest sea between the two monsoons.
+transport: Fast boat between Ambon and Banda, and chartered local boats
+stays: Hotel in Ambon and a family-run guesthouse on Banda
+faq: How do we get to the Banda Islands? | By fast boat from Ambon in four to five hours. The timetable depends on season and weather, so we check it before we fix your dates.
 ## 1 | Arrive in Ambon | B | Hotel Pacific, Ambon
 Relax at the white beach of Latuhalat or take an optional city tour to the World Peace Gong, the war memorial and the mysterious village of Soya Atas.
 ## 2 | Ambon to Banda | B | Delfika 2 guesthouse, Banda

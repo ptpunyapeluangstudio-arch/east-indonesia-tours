@@ -11,6 +11,11 @@ summary: A month of island hopping through the clove islands, Halmahera, Morotai
 intro: Our longest journey, for travellers who like to go where tourism has hardly begun. You sail between small islands with white beaches, follow the history of the Second World War on Morotai, and end in Toraja and Bunaken.
 highlights: Highlands and markets around Manado; Island hopping around Guraici; Beaches and lagoons of Halmahera; War history on Morotai; Three days in Toraja; Three days at Bunaken
 note: Boat times in the North Moluccas depend on the weather, so the programme leaves room for changes.
+difficulty: Moderate | Mostly easy, but with many boat crossings and a full-day walk in Toraja.
+season: All year | Sea conditions in the North Moluccas change quickly, so the programme has spare days.
+transport: Domestic flights, speedboat, chartered boat and car
+stays: Hotels, an island resort on Lei-Lei and accommodation on Bunaken
+faq: What makes Morotai special? | It has white beaches, reefs and small islands, and it was an important Allied air base in the Second World War.
 ## 1 | Fly to Manado | |
 Your international flight via Singapore.
 ## 2 | Manado and the highlands | | Hotel in Manado

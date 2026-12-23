@@ -9,6 +9,11 @@ pdf: Sulawesi-Tour-26-Days.pdf
 summary: Our most complete Sulawesi journey, with a Toraja trek, the Togian Islands and the wildlife of the north.
 intro: For travellers with time. This route combines three days of trekking in Toraja with island days in the Togians, and ends with tarsiers, black macaques and the reefs of Bunaken.
 highlights: Three-day trek between Torajan villages; Boat journey across Lake Poso; Two free days on the Togian Islands; Trek and hot spring near Gorontalo; Tarsiers and macaques in Tangkoko; Snorkelling and dolphins around Bunaken
+difficulty: Moderate | Three days of village trekking in Toraja, a half-day jungle walk and some long journeys by road and boat.
+season: May to October | Usually drier, with a calmer sea around the Togian Islands.
+transport: Car or van, public lake boat and ferry, speedboat and chartered boat
+stays: Hotels in towns, two nights in Torajan village houses, a resort on the Togian Islands and cottages on Bunaken
+faq: What happens if the sea is too rough to cross to Marisa? | We return by ferry to Ampana and cross to Gorontalo on the night ferry from Pagimana. The programme has room for this.
 ## 1 | Fly to Indonesia | |
 Your international flight to Makassar.
 ## 2 | Arrive in Makassar | | Hotel in Makassar

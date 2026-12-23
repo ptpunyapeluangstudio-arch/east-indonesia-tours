@@ -9,6 +9,11 @@ pdf: Trans-Sulawesi-Overland-Tour-20-Days.pdf
 summary: The whole island by road, from the harbours of Makassar to the reefs of Bunaken.
 intro: One of the great overland journeys of Indonesia. In twenty days you cross Sulawesi from south to north and watch the landscape, food, houses and languages change along the way.
 highlights: Limestone valley of Rammang-Rammang; Three days around Toraja; Boat across Lake Poso; The old harbour town of Donggala; Volcanic lakes and gardens of Tomohon; Bunaken National Marine Park
+difficulty: Moderate | The walks are easy, but there are several travel days of six to eight hours.
+season: May to October | Usually drier in the south. Weather in the north and centre differs, so we advise you for your dates.
+transport: Car or van with driver, lake boat and a boat to Bunaken
+stays: Hotels and guesthouses on the way, chosen with you
+faq: Is this tour only driving? | No. There are free afternoons and beach time in Bira, Tomohon and Manado, plus boat trips, village walks and snorkelling. We can also replace long drives with a flight.
 ## 1 | Arrive in Makassar | LD |
 Visit Paotere harbour and Fort Rotterdam, then watch the sunset from Losari Beach.
 ## 2 | Rammang-Rammang | BLD |

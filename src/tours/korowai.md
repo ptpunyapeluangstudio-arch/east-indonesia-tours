@@ -10,6 +10,12 @@ summary: Travel by small plane and boat to the tree-house people of the southern
 intro: The Korowai live deep in the forests of southern Papua and had almost no contact with the outside world until the 1970s. They are skilled hunters and fishers, famous for their high tree houses. You visit as a guest and learn how they live.
 highlights: Flight over swamps and lowland forest; River journey to Yaniruma; High tree houses; Making sago with your hosts; Trek between forest villages
 note: You need to be fit for this trip. Boat travel depends on the river level, so the programme can change.
+difficulty: Expedition | Long boat days, hot and swampy forest and camping. You need to be fit and flexible.
+season: All year | The river level decides how far boats can go. We choose the period with you.
+transport: Small aircraft, speedboat and on foot
+stays: Hotels in Kepi and Merauke, and jungle camps
+included: Camping equipment and camp meals
+faq: How do we visit the Korowai with respect? | We travel with local guides, ask before taking photos and follow the wishes of the hosts. Your guide explains the customs on the way.
 ## 1 | Merauke to Kepi | LD | Hotel in Kepi
 Arrive early in Merauke and fly on by small aircraft for 45 minutes. In Kepi we buy the last supplies.
 ## 2 | Kepi to Yaniruma | BLD | Jungle camp

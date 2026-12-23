@@ -9,6 +9,12 @@ pdf: Selayar-Island-7-Days-Tour.pdf
 summary: Two days of forest trekking, then three nights at a secluded eco-resort on a forgotten island south of Sulawesi.
 intro: Selayar is the main island of an archipelago of 73 between Sulawesi and Flores. It was once a stop for Chinese, Indian and European traders on their way to the Moluccas. Few travellers know it today, and that is why we go.
 highlights: The stilt village of Bitombang; Forest trekking past clove and vanilla plantations; A night in a village house; Searching for tarsiers at Jammeng; White sand and coral reefs at a self-sufficient eco-resort
+difficulty: Moderate | Two days of walking on narrow forest paths with a porter, then three relaxed beach nights.
+season: April to November | Usually drier weather and a calmer sea. We check conditions for your dates.
+transport: 40-minute flight, car and motorised outrigger
+stays: Beach resort, two nights in village houses and a secluded eco-resort
+included: Porter during the forest walk
+faq: Do I need trekking experience for Selayar? | No, but you should enjoy walking for several hours in warm weather. The nights in the villages are simple.
 ## 1 | Fly to Selayar | | Beach resort
 A 40-minute flight brings you from Makassar to Selayar. After lunch, visit Bitombang, with its houses on long stilts, and walk to Gantarang Lala Bata, a village full of legends. You also see where the parang, the traditional Selayar sword, is made.
 ## 2 | Into the forest | BLD | Village house

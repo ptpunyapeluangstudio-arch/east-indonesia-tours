@@ -9,6 +9,11 @@ pdf: Moluccas-13-days-Tours-1.pdf
 summary: Spice islands in the north, birds of paradise on Halmahera and jungle nights on Seram.
 intro: North and south in one trip. You follow the clove trade on Ternate and Tidore, look for Wallace's standardwing on Halmahera, and continue to the stilt village of Sawai and the rainforest of Seram.
 highlights: Forts and clove trees of Ternate; Birdwatching in the Lolobata forest; Mountain village of Gurabunga; Guesthouse above the sea in Sawai; Longboat trip on the Salawai River; A night in a jungle hut
+difficulty: Moderate | Forest walks before dawn, a trek to a jungle hut and several boat crossings.
+season: September to April | Usually drier on Seram and Ambon, where the middle of the year is wet.
+transport: Car, chartered speedboat, fast boat, longboat and a domestic flight
+stays: Hotels, guesthouses and village houses, with one night in a jungle hut
+faq: Which birds can we hope to see? | The standardwing on Halmahera, and hornbills, cockatoos, parrots and lories on Seram. Your local guides know the best spots, but sightings depend on the day.
 ## 1 | Jakarta to Ternate | |
 An early flight to the capital of the clove islands. The day is free, with an optional trip to Sulamadaha beach.
 ## 2 | Around Ternate | |

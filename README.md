@@ -38,6 +38,16 @@ What happens on this day.
 3. In Google Search Console, add the site. Put the code of the HTML tag method in `search_console_token`, build, push and verify. Then submit `https://eastindonesiatours.com/sitemap.xml`.
 4. Create a GA4 property and put its ID (`G-...`) in `ga4_id`. Visitors are asked for permission first. Clicks on WhatsApp are counted as `whatsapp_click`, sent quote forms as `generate_lead`.
 
+## GitHub Pages
+
+The `gh-pages` branch holds a copy for https://ptpunyapeluangstudio-arch.github.io/east-indonesia-tours/. `pages.py` makes it: it adds the subfolder to every link, puts `noindex` in the pages and writes forwarding pages for the old addresses. To publish a change, run `build.py`, then:
+
+```bash
+rm -rf /tmp/pages && python3 pages.py /tmp/pages
+```
+
+Commit the contents of `/tmp/pages` to the `gh-pages` branch and push. To use the real domain here instead of on Netlify, first set `live` to `true`; the script then leaves the subfolder out and adds the `CNAME` file.
+
 ## Languages
 
 The pages are written in English. The EN/ID switch translates them with Google Translate, which is loaded only when a visitor picks Indonesian. Add the `notranslate` class to text that must stay as it is.

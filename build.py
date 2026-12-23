@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '6'  # raise after every change to the CSS, JS or icons
+VERSION = '7'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -85,10 +85,42 @@ def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
             f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"])}" {loading}></picture>')
 
 
+def figure(name, css='', sizes='(min-width: 900px) 390px, (min-width: 640px) 46vw, 92vw'):
+    css = f' class="{css}"' if css else ''
+    return f'<li{css}><figure>{photo(name, sizes)}<figcaption>{escape(PHOTOS[name]["caption"])}</figcaption></figure></li>\n'
+
+
+def best_first(names):
+    """Moves the photo that can be shown largest to the front."""
+    best = max(names, key=lambda n: (not PHOTOS[n].get('soft'), PHOTOS[n]['widths'][-1] >= 1200))
+    return [best, *(n for n in names if n != best)]
+
+
+# Blocks that each fill whole rows of the four-column gallery, by number of photos
+BLOCKS = [('big', '', '', 'wide'), ('wide', '', ''), ('', '', 'big', 'wide'), ('', 'wide', '')]
+
+
 def figures(names):
-    sizes = '(min-width: 900px) 390px, (min-width: 640px) 46vw, 92vw'
-    return ''.join(f'<li><figure>{photo(n, sizes)}<figcaption>{escape(PHOTOS[n]["caption"])}</figcaption></figure></li>\n'
-                   for n in names.split())
+    """A gallery without holes: takes blocks in turn and never leaves a single photo over."""
+    names, html, turn = names.split(), '', 0
+    while names:
+        block = BLOCKS[turn % 4]
+        if len(names) - len(block) in (1, -1, -2):
+            block = {2: ('wide', 'wide'), 3: BLOCKS[1], 4: BLOCKS[0], 5: BLOCKS[1]}[len(names)]
+        chosen, names, turn = names[:len(block)], names[len(block):], turn + 1
+        large = max(block)  # "wide" sorts after "big"
+        large = 'big' if 'big' in block else large
+        first, *rest = best_first(chosen)
+        if block[-1] == 'wide' and PHOTOS[rest[-1]]['widths'][-1] < 800:
+            rest.reverse()  # too small for the wide place
+        rest = iter(rest)
+        spot = block.index(large)
+        html += ''.join(figure(first if i == spot else next(rest), css) for i, css in enumerate(block))
+    return html
+
+
+def tour_figures(names):
+    return ''.join(figure(n, sizes='(min-width: 900px) 500px, 92vw') for n in best_first(names))
 
 
 def tour_card(tour):
@@ -136,7 +168,7 @@ COMPONENTS = {
     'articles': shared('articles'),
     'partners': shared('partners'),
     'quote_form': shared('quote-form'),
-    'quote_band': shared('quote-band'),
+    'quote_band': lambda name: expand((SRC / 'shared/quote-band.html').read_text().replace('[photo]', name)),
     'agents': shared('agents'),
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),
@@ -349,14 +381,14 @@ def tour_page(tour):
 <section class="section section-forest no-print">
   <div class="container">
     <h2 class="center">What You Will See</h2>
-    <ul class="mosaic mosaic-3">
-{figures(' '.join(tour['photos'][:3]))}    </ul>
+    <ul class="tour-photos">
+{tour_figures(tour['photos'][:3])}    </ul>
   </div>
 </section>
 <section class="section no-print">
   <div class="container">
     <h2 class="center">You May Also Like</h2>
-    <ul class="cards">
+    <ul class="cards swipe">
 {''.join(tour_card(t) for t in related(tour))}    </ul>
   </div>
 </section>

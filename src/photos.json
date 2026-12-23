@@ -69,7 +69,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "soft": true
  },
  "outrigger": {
   "caption": "Outrigger at sunset",
@@ -134,7 +135,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "toraja-highland": {
   "caption": "Village in the Toraja highlands",
@@ -309,7 +311,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "dayak-welcome": {
   "caption": "Welcome at an Iban longhouse",
@@ -419,7 +422,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "longhouse": {
   "caption": "Dayak Benuaq longhouse",
@@ -479,7 +483,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "moluccas": {
   "caption": "View over the North Moluccas",
@@ -509,7 +514,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "lory": {
   "caption": "Curious lory",
@@ -519,7 +525,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "trekking-moluccas": {
   "caption": "Into the forest of the Moluccas",
@@ -588,7 +595,8 @@
   "h": 252,
   "widths": [
    378
-  ]
+  ],
+  "soft": true
  },
  "papua": {
   "caption": "Honai houses, Baliem Valley",
@@ -678,7 +686,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "soft": true
  },
  "papua-island": {
   "caption": "Island in Raja Ampat",
@@ -727,7 +736,8 @@
   "h": 276,
   "widths": [
    400
-  ]
+  ],
+  "soft": true
  },
  "bromo": {
   "caption": "Mount Bromo, Java",
@@ -737,7 +747,8 @@
   "widths": [
    400,
    500
-  ]
+  ],
+  "soft": true
  },
  "rinjani": {
   "caption": "Forest below the volcano",
@@ -747,7 +758,8 @@
   "widths": [
    400,
    500
-  ]
+  ],
+  "soft": true
  },
  "java-temple": {
   "caption": "Ancient temple in the mist",
@@ -757,7 +769,8 @@
   "widths": [
    400,
    500
-  ]
+  ],
+  "soft": true
  },
  "rafting": {
   "caption": "Rafting in Bali",
@@ -767,7 +780,8 @@
   "widths": [
    400,
    500
-  ]
+  ],
+  "soft": true
  },
  "flores-house": {
   "caption": "Traditional house, Flores",

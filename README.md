@@ -14,7 +14,7 @@ After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visito
 - `src/pages/*.html`: one file per page
 - `src/shared/*.html`: blocks used on several pages, such as the quote form
 - `src/tours/*.md`: one file per tour
-- `src/photos.json`: caption, alt text and sizes of the photos in `public/assets/img/photos/`
+- `src/photos.json`: caption, alt text and sizes of the photos in `public/assets/img/photos/`. Photos marked `soft` are never shown at the largest size in a gallery
 - `src/places.json`: coordinates of every stop, for the route maps
 - `src/land.json`: coastlines from Natural Earth (public domain)
 - `src/redirects.txt`: addresses of the old website and where they lead now

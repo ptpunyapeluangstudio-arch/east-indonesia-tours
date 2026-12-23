@@ -203,12 +203,13 @@ g.region:not(.is-active) text { display: none; }
 .card-label span { flex: none; color: var(--text); font-weight: 400; }
 
 /* ---------- Galleries ---------- */
+.tour-photos { display: grid; gap: .6rem; }
 .mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: dense; gap: .6rem; }
-.mosaic figure { position: relative; height: 100%; overflow: hidden; border-radius: var(--radius); }
-.mosaic picture, .mosaic img { width: 100%; height: 100%; }
-.mosaic img { aspect-ratio: 3 / 2; object-fit: cover; transition: transform .5s; }
-.mosaic figure:hover img { transform: scale(1.04); }
-.mosaic figcaption { position: absolute; inset: auto 0 0; padding: 2.5rem 1rem .8rem; background: linear-gradient(transparent, rgb(13 31 26 / .88)); color: var(--ivory); font-size: .9688rem; line-height: 1.4; }
+:is(.mosaic, .tour-photos) figure { position: relative; height: 100%; overflow: hidden; border-radius: var(--radius); }
+:is(.mosaic, .tour-photos) :is(picture, img) { width: 100%; height: 100%; }
+:is(.mosaic, .tour-photos) img { aspect-ratio: 3 / 2; object-fit: cover; transition: transform .5s; }
+:is(.mosaic, .tour-photos) figure:hover img { transform: scale(1.04); }
+:is(.mosaic, .tour-photos) figcaption { position: absolute; inset: auto 0 0; padding: 2.5rem 1rem .8rem; background: linear-gradient(transparent, rgb(13 31 26 / .88)); color: var(--ivory); font-size: .9688rem; line-height: 1.4; }
 
 /* ---------- Text helpers ---------- */
 .center { text-align: center; }
@@ -276,10 +277,19 @@ p.center { margin: 2.5rem 0 0; }
 .day-facts .icon { width: 18px; height: 18px; color: var(--gold); }
 
 .route-map svg { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--ocean); }
-.route-map .land { fill: #44685a; }
-.route-map polyline { fill: none; stroke: var(--gold-light); stroke-width: 2; stroke-dasharray: 5 5; }
+.route-map .land { fill: #3f6354; stroke: #6f9080; stroke-width: 1; }
+.route-map .shore { fill: none; stroke: rgb(232 224 207 / .07); stroke-width: 22; stroke-linejoin: round; }
+.route-map .grid { fill: none; stroke: rgb(232 224 207 / .09); }
+.route-map .route { fill: none; stroke: var(--gold-light); stroke-width: 2.5; stroke-dasharray: 2 7; stroke-linecap: round; }
+.route-map .name { fill: var(--ivory); font: 600 15px var(--sans); paint-order: stroke; stroke: var(--rainforest); stroke-width: 4px; stroke-linejoin: round; }
+.route-map .scale { fill: none; stroke: var(--ivory); stroke-width: 1.5; }
+.route-map .note { fill: var(--ivory); font: 500 13px var(--sans); }
+.route-map .locator rect { fill: var(--rainforest); stroke: rgb(232 224 207 / .3); }
+.route-map .locator path { fill: #6f9080; }
+.route-map .halo { fill: rgb(196 154 85 / .4); stroke: none; }
+.route-map .spot { stroke: none; }
 .route-map circle { fill: var(--gold); stroke: var(--rainforest); stroke-width: 1.5; }
-.route-map text { fill: var(--rainforest); font: 700 16px var(--sans); text-anchor: middle; }
+.route-map .number { fill: var(--rainforest); font: 700 16px var(--sans); text-anchor: middle; }
 .route-stops { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1.1rem 0 .5rem; padding: 0; color: var(--ivory); list-style: none; counter-reset: stop; }
 .route-stops li { counter-increment: stop; }
 .route-stops li::before { content: counter(stop) " "; margin-right: .2rem; color: var(--gold-light); font-weight: 700; }
@@ -370,9 +380,30 @@ p.center { margin: 2.5rem 0 0; }
 
 @media (max-width: 639px) {
   .region text { font-size: 36px; }
+
+  /* On small screens the numbered list below the map gives the names */
+  .route-map .name, .route-map .note, .route-map .scale { display: none; }
+  .route-map .halo { r: 11px; }
+  .route-map g > circle:first-child:not(.halo) { r: 19px; }
+  .route-map .number { font-size: 23px; transform: translateY(2px); }
+
+  /* Rows of cards that you swipe sideways */
+  .swipe { display: flex; gap: .9rem; margin-inline: -1.25rem; padding: 0 1.25rem .5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 1.25rem; scrollbar-width: none; }
+  .swipe > * { flex: 0 0 80%; scroll-snap-align: start; }
+  .panels { grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .panel { min-height: 230px; }
+  .panel-body { padding: 1rem; }
+  .panel h3 { margin: 0; font-size: 1.5rem; }
+  .panel p, .panel .more { display: none; }
+  .reasons { gap: 1.6rem; }
+  .reasons li { display: grid; grid-template-columns: auto 1fr; column-gap: 1.1rem; }
+  .reasons .icon { grid-row: span 2; width: 36px; height: 36px; margin: 0; }
+  .steps { gap: 1.4rem; }
+  .steps li { display: grid; grid-template-columns: 2.5rem 1fr; }
+  .steps li::before { grid-row: span 2; margin: 0; }
 }
-@media (max-width: 899px) {
-  .mosaic li:nth-child(3n + 1) { grid-column: span 2; }
+@media (max-width: 639px) {
+  .mosaic li:nth-child(3n + 1), .mosaic li:last-child:nth-child(3n + 2) { grid-column: span 2; }
 }
 
 /* ---------- Tablet ---------- */
@@ -383,12 +414,25 @@ p.center { margin: 2.5rem 0 0; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .trust, .tour-facts { grid-template-columns: repeat(4, 1fr); }
   .quotes { grid-template-columns: 1fr 1fr; }
+  .mosaic { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 150px; }
+  .mosaic img { aspect-ratio: auto; }
+  .mosaic .big { grid-column: span 2; grid-row: span 2; }
+  .mosaic .wide { grid-column: span 2; }
+  .tour-photos { grid-template-columns: 1.45fr 1fr 1fr; height: 240px; }
+  .tour-photos:not(:has(li:nth-child(3))) { grid-template-columns: 1fr 1fr; }
+  .tour-photos img { aspect-ratio: auto; }
+}
+
+@media (min-width: 640px) and (max-width: 1099px) {
+  .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .card:last-child:nth-child(odd) img { aspect-ratio: 21 / 9; }
 }
 
 /* ---------- Desktop ---------- */
 @media (min-width: 900px) {
   .hero { align-items: center; min-height: min(640px, 86svh); padding-bottom: 3rem; }
   .hero-home { min-height: min(860px, 100svh); }
+  .hero-home h1 { max-width: 24ch; font-size: clamp(3rem, 4.6vw, 4.25rem); }
   .hero-photo { left: 36%; }
   .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .6) 26%, rgb(20 43 37 / 0) 56%), linear-gradient(rgb(13 31 26 / .55), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 78%, var(--rainforest)); }
   .hero .crumbs, .hero h1, .hero .lead { position: relative; }
@@ -402,18 +446,23 @@ p.center { margin: 2.5rem 0 0; }
   .tour { grid-template-columns: minmax(0, 1fr) 350px; gap: 4.5rem; padding-top: 4rem; }
   .tour-side { position: sticky; top: 156px; }
   .contact { grid-template-columns: 1.35fr 1fr; gap: 4.5rem; }
-  .mosaic { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 210px; }
-  .mosaic img { aspect-ratio: auto; }
-  .mosaic li:nth-child(6n + 1) { grid-column: span 2; grid-row: span 2; }
-  .mosaic li:nth-child(6n + 4) { grid-column: span 2; }
-  .mosaic-3 { grid-template-columns: 2fr 1fr; grid-auto-rows: 240px; }
-  .mosaic-3 li:nth-child(n) { grid-column: auto; grid-row: auto; }
-  .mosaic-3 li:first-child { grid-row: span 2; }
+  .mosaic { grid-auto-rows: 210px; }
+  .tour-photos { height: 340px; }
 }
 
 @media (min-width: 1100px) {
-  .cards { grid-template-columns: repeat(3, 1fr); }
-  .cards-2 { grid-template-columns: 1fr 1fr; max-width: 860px; margin-inline: auto; }
+  .cards { grid-template-columns: repeat(6, 1fr); }
+  .card { grid-column: span 2; }
+
+  /* The last row is always full: two wider cards, or one with the photo beside the text */
+  .card:nth-child(3n + 1):nth-last-child(2), .card:nth-child(3n + 2):last-child { grid-column: span 3; }
+  .card:nth-child(3n + 1):nth-last-child(2) img, .card:nth-child(3n + 2):last-child img { aspect-ratio: 16 / 9; }
+  .card:nth-child(3n + 1):last-child { flex-direction: row; grid-column: 1 / -1; }
+  .card:nth-child(3n + 1):last-child > picture { flex: 0 0 50%; }
+  .card:nth-child(3n + 1):last-child img { height: 100%; min-height: 320px; aspect-ratio: 16 / 9; }
+  .card:nth-child(3n + 1):last-child .card-body { flex: 1; align-self: center; padding: 2rem 2.75rem; }
+  .card:nth-child(3n + 1):last-child h3 { font-size: 2.1rem; }
+  .cards-2 { max-width: 860px; margin-inline: auto; }
   .panels { grid-template-columns: repeat(4, 1fr); }
   .panel { min-height: 540px; }
   .reasons, .highlights, .quotes-4 { grid-template-columns: repeat(4, 1fr); }

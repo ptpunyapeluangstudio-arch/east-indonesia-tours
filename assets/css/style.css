@@ -87,14 +87,22 @@ strong { color: var(--ivory); }
 .brand img { width: 52px; height: 52px; padding: 2px; border-radius: 50%; background: var(--ivory); }
 .brand small { display: block; margin-top: .3rem; font: 600 .75rem/1 var(--sans); }
 
-/* The code (EN, NL...) is what you see; the real menu lies invisibly on top of it */
-.lang { position: relative; flex: none; margin-left: auto; border-radius: 99px; background: rgb(13 31 26 / .55); color: var(--ivory); }
-.lang-code { display: flex; align-items: center; justify-content: center; gap: .5rem; min-width: 68px; height: 44px; padding: 0 .9rem; font: 700 .875rem var(--sans); }
-.lang-code::after { width: 7px; height: 7px; margin-top: -4px; border: solid; border-width: 0 2px 2px 0; transform: rotate(45deg); content: ""; }
-.lang select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font: 500 1rem var(--sans); cursor: pointer; }
-.lang option { background: var(--rainforest); color: var(--ivory); }
-.lang:hover { background: var(--forest); }
-.lang:focus-within { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.lang { position: relative; flex: none; margin-left: auto; }
+.lang button { display: flex; align-items: center; border: 0; color: var(--ivory); cursor: pointer; }
+.lang-toggle { gap: .45rem; height: 44px; padding: 0 .8rem; border-radius: 99px; background: rgb(13 31 26 / .55); font: 700 .875rem var(--sans); }
+.lang-toggle:hover { background: var(--forest); }
+.lang-toggle::after { width: 7px; height: 7px; margin: -4px 0 0 .15rem; border: solid; border-width: 0 2px 2px 0; transform: rotate(45deg); content: ""; }
+.lang-list { position: absolute; top: calc(100% + .5rem); right: 0; z-index: 5; min-width: 180px; margin: 0; padding: .4rem; border: 1px solid rgb(232 224 207 / .2); border-radius: var(--radius); background: var(--rainforest); box-shadow: 0 12px 32px rgb(0 0 0 / .45); list-style: none; }
+.lang-list button { gap: .75rem; width: 100%; min-height: 44px; padding: 0 .75rem; border-radius: 4px; background: none; font: 500 1rem var(--sans); }
+.lang-list button:hover, .lang-list button[aria-current="true"] { background: var(--forest); }
+
+/* Flags: stripes drawn with gradients, so there are no files to load */
+.flag { flex: none; width: 21px; height: 14px; border-radius: 2px; background: linear-gradient(var(--way, 180deg), var(--a) 33.3%, var(--b) 33.3% 66.6%, var(--c) 66.6%); box-shadow: 0 0 0 1px rgb(255 255 255 / .25); }
+.flag-nl { --a: #ae1c28; --b: #fff; --c: #21468b; }
+.flag-de { --a: #000; --b: #d00; --c: #ffce00; }
+.flag-fr { --way: 90deg; --a: #0055a4; --b: #fff; --c: #ef4135; }
+.flag-ru { --a: #fff; --b: #0039a6; --c: #d52b1e; }
+.flag-en { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath fill='%23012169' d='M0 0h60v40H0z'/%3E%3Cpath stroke='%23fff' stroke-width='8' d='m0 0 60 40m0-40L0 40'/%3E%3Cpath stroke='%23c8102e' stroke-width='3' d='m0 0 60 40m0-40L0 40'/%3E%3Cpath stroke='%23fff' stroke-width='13' d='M30 0v40M0 20h60'/%3E%3Cpath stroke='%23c8102e' stroke-width='8' d='M30 0v40M0 20h60'/%3E%3C/svg%3E") center / cover; }
 
 /* Translated text is often longer than the English */
 .translated-ltr :is(main, .site-footer) { overflow-wrap: break-word; hyphens: auto; }
@@ -404,6 +412,8 @@ p.center { margin: 2.5rem 0 0; }
 }
 @media (max-width: 359px) {
   .brand { gap: .5rem; font-size: .9375rem; }
+  .lang-toggle { gap: .35rem; padding: 0 .7rem; }
+  .lang-code { display: none; }
   .brand img { width: 42px; height: 42px; }
   .header-bar { gap: .5rem; }
 }
@@ -522,10 +532,12 @@ p.center { margin: 2.5rem 0 0; }
   .site-nav li a { padding: .5rem 0; border-bottom: 2px solid transparent; font-size: 1rem; }
   .site-nav li a:hover, .site-nav a[aria-current] { border-color: var(--gold); }
   .site-nav .btn { width: auto; margin: 0; }
-  .translated-ltr .site-nav { gap: 1rem; }
-  .translated-ltr .site-nav ul { gap: .9rem; }
+  .translated-ltr .header-bar { gap: .9rem; }
+  .translated-ltr .site-nav { gap: .8rem; }
+  .translated-ltr .site-nav ul { gap: .7rem; }
+  .translated-ltr .lang-toggle { padding: 0 .6rem; }
   .translated-ltr .site-nav li a { font-size: .875rem; white-space: nowrap; }
-  .translated-ltr .site-nav .btn { max-width: 10.5rem; padding: .3rem .9rem; font-size: .8125rem; line-height: 1.2; text-align: center; white-space: normal; }
+  .translated-ltr .site-nav .btn { flex: none; max-width: 10.5rem; padding: .3rem .8rem; font-size: .8125rem; line-height: 1.2; text-align: center; white-space: normal; }
 }
 
 @media (min-width: 1600px) {

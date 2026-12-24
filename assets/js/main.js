@@ -101,8 +101,15 @@ if (quoteForm) {
 // Google's script is only loaded once a visitor chooses another language; the
 // choice is kept in the "googtrans" cookie that Google's script reads.
 const langBox = document.querySelector('.lang');
-const langMenu = langBox.querySelector('select');
-const languages = [...langMenu.options].map((option) => option.value);
+const langToggle = langBox.querySelector('.lang-toggle');
+const langList = langBox.querySelector('.lang-list');
+const langButtons = [...langList.querySelectorAll('button')];
+const languages = langButtons.map((button) => button.value);
+
+const openLanguages = (open) => {
+  langList.hidden = !open;
+  langToggle.setAttribute('aria-expanded', String(open));
+};
 
 const savedLanguage = () => {
   const code = document.cookie.match(/(?:^|; )googtrans=\/en\/([a-z]+)/)?.[1];
@@ -110,8 +117,11 @@ const savedLanguage = () => {
 };
 
 const showLanguage = (code) => {
-  langMenu.value = code;
-  langBox.querySelector('.lang-code').textContent = code.toUpperCase();
+  langButtons.forEach((button) => button.setAttribute('aria-current', String(button.value === code)));
+  const current = langButtons.find((button) => button.value === code);
+  langToggle.querySelector('.flag').className = `flag flag-${code}`;
+  langToggle.querySelector('.lang-code').textContent = code.toUpperCase();
+  langToggle.setAttribute('aria-label', `Language: ${current.textContent}`);
 };
 
 const loadTranslator = () => {
@@ -136,9 +146,25 @@ const clearTranslateCookie = () => {
   }
 };
 
-langMenu.addEventListener('change', () => {
+langToggle.addEventListener('click', () => openLanguages(langList.hidden));
+document.addEventListener('click', (event) => {
+  if (!langBox.contains(event.target)) openLanguages(false);
+});
+langBox.addEventListener('focusout', (event) => {
+  if (event.relatedTarget && !langBox.contains(event.relatedTarget)) openLanguages(false);
+});
+langBox.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || langList.hidden) return;
+  openLanguages(false);
+  langToggle.focus();
+});
+
+langList.addEventListener('click', (event) => {
+  const code = event.target.closest('button')?.value;
+  if (!code) return;
+  openLanguages(false);
+  langToggle.focus();
   const before = savedLanguage();
-  const code = langMenu.value;
   if (code === before) return;
   clearTranslateCookie();
   if (code !== 'en') document.cookie = `googtrans=/en/${code}; path=/; max-age=31536000; samesite=lax`;

@@ -84,7 +84,7 @@ strong { color: var(--ivory); }
 .site-header.is-stuck { background: var(--rainforest); box-shadow: 0 1px 0 var(--line); }
 .header-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
 .brand { display: inline-flex; align-items: center; gap: .75rem; color: var(--ivory); font: 400 1.35rem/1.05 var(--serif); text-decoration: none; text-shadow: 0 1px 8px rgb(13 31 26 / .9), 0 0 2px rgb(13 31 26 / .7); white-space: nowrap; }
-.brand img { width: 52px; height: 52px; padding: 5px; border-radius: 50%; background: var(--ivory); }
+.brand img { width: 52px; height: 52px; padding: 2px; border-radius: 50%; background: var(--ivory); }
 .brand small { display: block; margin-top: .3rem; font: 600 .8125rem/1 var(--sans); }
 
 .lang { display: flex; flex: none; margin-left: auto; padding: 3px; border-radius: 99px; background: rgb(232 224 207 / .18); }

@@ -222,11 +222,13 @@
  "selayar-beach": {
   "caption": "A beach on Selayar Island",
   "alt": "White beach and blue bay below dry hills on Selayar Island",
-  "w": 800,
-  "h": 533,
+  "w": 1600,
+  "h": 1035,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "tangkoko": {

@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '7'  # raise after every change to the CSS, JS or icons
+VERSION = '8'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -156,6 +156,24 @@ def article_card(url, name, title, text):
 '''
 
 
+def expedition(title, length, route, name):
+    """A route without a page of its own yet: the card opens the quote form with the title filled in."""
+    wish = quote(f'{title} ({length})')
+    return f'''<li class="card">
+  {photo(name, '(min-width: 1100px) 300px, (min-width: 640px) 46vw, 80vw')}
+  <p class="card-days">{length}</p>
+  <div class="card-body">
+    <h3><a href="/request-a-quote/?tour={wish}">{escape(title)}</a></h3>
+    <p>{escape(route)}</p>
+    <p class="more">Request this itinerary {icon("i-arrow-right")}</p>
+  </div>
+</li>'''
+
+
+def quote_band(name, text='Share your dates and wishes. Get a custom route and honest quotation built by people who call these islands home.'):
+    return expand((SRC / 'shared/quote-band.html').read_text().replace('[photo]', name).replace('[text]', text))
+
+
 def shared(name):
     """A block of HTML used on more than one page."""
     return lambda _: expand((SRC / 'shared' / f'{name}.html').read_text())
@@ -168,7 +186,8 @@ COMPONENTS = {
     'articles': shared('articles'),
     'partners': shared('partners'),
     'quote_form': shared('quote-form'),
-    'quote_band': lambda name: expand((SRC / 'shared/quote-band.html').read_text().replace('[photo]', name)),
+    'quote_band': lambda arg: quote_band(*arg.split('|')),
+    'expedition': lambda arg: expedition(*arg.split('|')),
     'agents': shared('agents'),
     'icon': icon,
     'photo': lambda arg: photo(*arg.split('|')),

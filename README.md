@@ -31,6 +31,10 @@ What happens on this day.
 
 `BLD` stands for breakfast, lunch and dinner. Every stop in `route` needs coordinates in `src/places.json`. The tour shows up in all lists by itself.
 
+## Featured expeditions on the homepage
+
+The four cards are `{{expedition title|length|route|photo}}` lines in `src/pages/home.html`. They open the quote form, because these routes have no itinerary yet. Once a tour has its own file in `src/tours/`, link the card to that page.
+
 ## Launch on eastindonesiatours.com
 
 1. Add the domain in Netlify (Domain management) and change the DNS records at the domain provider. Leave the MX and other email records as they are, or email will stop working.

@@ -866,5 +866,168 @@
    1200,
    1600
   ]
+ },
+ "mosque-makassar": {
+  "caption": "99 Domes Mosque, Makassar",
+  "alt": "Orange and white mosque with many small domes reflected in the calm water of Makassar",
+  "w": 1600,
+  "h": 976,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trucks-stream": {
+  "caption": "Driving up a shallow stream",
+  "alt": "Two white pickup trucks with travellers in the back driving through a shallow forest stream",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "forest-road": {
+  "caption": "On a forest road",
+  "alt": "Travellers in the back of a white pickup truck on a gravel road through dense forest",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "jungle-lunch": {
+  "caption": "Lunch beside the river",
+  "alt": "Travellers having lunch at a wooden table covered with palm leaves beside a jungle river",
+  "w": 1200,
+  "h": 797,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "jungle-dinner": {
+  "caption": "Dinner in the forest",
+  "alt": "Travellers having dinner in the forest at a long table covered with palm leaves",
+  "w": 1200,
+  "h": 797,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "palm-island": {
+  "caption": "Small island in a blue lagoon",
+  "alt": "Small green island with a white beach in a calm blue lagoon, with a palm tree in front",
+  "w": 1408,
+  "h": 879,
+  "widths": [
+   400,
+   800,
+   1200,
+   1408
+  ]
+ },
+ "proboscis-monkey": {
+  "caption": "Proboscis monkey, Kalimantan",
+  "alt": "Young proboscis monkey with a long tail sitting on a branch among green leaves",
+  "w": 1600,
+  "h": 1029,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bamboo-bridge": {
+  "caption": "Crossing a river by bamboo bridge",
+  "alt": "Hikers waiting to cross a wild river on a narrow bamboo bridge",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-boat": {
+  "caption": "Longboats above the coral",
+  "alt": "Yellow longboat with travellers in clear water above a coral reef, beside a jetty",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "makassar-harbour": {
+  "caption": "A tour group in Makassar",
+  "alt": "Tour group in matching shirts on the waterfront of Makassar with wooden ships and a mosque behind them",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "buffalo-market": {
+  "caption": "Buffalo market, Toraja",
+  "alt": "Travellers looking at a water buffalo with a white face at a market in Toraja",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "wedding": {
+  "caption": "Guests at a local wedding, Sulawesi",
+  "alt": "Travellers on stage with a bride and groom in traditional dress at a wedding in Sulawesi",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "dayak-healer": {
+  "caption": "Dayak man in ceremonial dress",
+  "alt": "Smiling Dayak man with a headscarf and a necklace of small carved figures",
+  "w": 1170,
+  "h": 780,
+  "widths": [
+   400,
+   800,
+   1170
+  ]
+ },
+ "megalith-meeting": {
+  "caption": "Face to face with a megalith, Bada Valley",
+  "alt": "Traveller sitting in the grass opposite a small carved megalith with round eyes",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

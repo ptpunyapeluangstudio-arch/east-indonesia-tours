@@ -4,7 +4,7 @@ nights: 6
 region: sulawesi
 route: Makassar, Pare-Pare, Bambapuang, Rantepao
 photo: tongkonan
-photos: tau-tau, toraja-ceremony, erotic-mountain
+photos: buffalo-market, toraja-ceremony, tau-tau
 pdf: Tour-Makassar-Toraja-7-Days.pdf
 summary: Three unhurried days in Toraja with comfortable hotels, all meals and evenings out in Makassar.
 intro: Our recommended first tour of Sulawesi. You get three full days in Toraja instead of two, so there is time for whatever is happening locally, and you stay in four-star hotels on the way.

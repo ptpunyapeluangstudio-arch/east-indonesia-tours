@@ -4,7 +4,7 @@ nights: 20
 region: kalimantan
 route: Balikpapan, Samboja, Mahakam, Kutai, Wahau, Lesan, Derawan
 photo: samboja
-photos: black-orchid, longhouse, derawan
+photos: proboscis-monkey, longhouse, derawan
 pdf: Best-of-Kalimantan-23-Days.pdf
 summary: River cruise, two rainforest parks, Dayak villages and the Derawan Islands in one trip.
 intro: A route that few foreign visitors have travelled. It combines four days on the Mahakam with trekking in Kutai and Lesan, and ends on the islands off the coast.

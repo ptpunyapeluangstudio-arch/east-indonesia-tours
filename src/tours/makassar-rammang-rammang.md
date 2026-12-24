@@ -4,7 +4,7 @@ nights: 2
 region: sulawesi
 route: Makassar, Maros, Pute River
 photo: rammang
-photos: ricefields, erotic-mountain, boatbuilding
+photos: ricefields, mosque-makassar, boatbuilding
 pdf: Makassar-Tours-3-Days-2.pdf
 summary: A short break with city sights, a river trip between limestone towers and prehistoric caves.
 intro: Ideal as a stopover or a first taste of Sulawesi. You see the harbour and the Dutch fort in Makassar, then spend a full day in one of the most photogenic karst landscapes in Indonesia.

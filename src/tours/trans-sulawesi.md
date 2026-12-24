@@ -4,7 +4,7 @@ nights: 19
 region: sulawesi
 route: Makassar, Bira, Toraja, Lake Poso, Palu, Gorontalo, Manado
 photo: trekking
-photos: lake-tempe, togian, megalith
+photos: lake-tempe, togian, buffalo-market
 pdf: Trans-Sulawesi-Overland-Tour-20-Days.pdf
 summary: The whole island by road, from the harbours of Makassar to the reefs of Bunaken.
 intro: One of the great overland journeys of Indonesia. In twenty days you cross Sulawesi from south to north and watch the landscape, food, houses and languages change along the way.

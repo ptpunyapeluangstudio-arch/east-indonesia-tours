@@ -4,7 +4,7 @@ nights: 13
 region: kalimantan
 route: Banjarmasin, Loksado, Palangkaraya, Sampit, Pangkalan Bun
 photo: bamboo-raft
-photos: diamond-mining, orangutan-island, tanjung-puting
+photos: diamond-mining, proboscis-monkey, tanjung-puting
 pdf: Best-of-South-Central-kalimantan-14-Days.pdf
 summary: Diamond mines, floating markets and bamboo rafts, ending with orangutans on a klotok.
 intro: A varied route for independent spirits. You travel through the Meratus Mountains and the swamps of South Kalimantan, cross the province by public bus, and end on a houseboat in Tanjung Puting.

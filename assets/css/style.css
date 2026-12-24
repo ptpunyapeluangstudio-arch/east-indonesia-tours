@@ -59,6 +59,7 @@ strong { color: var(--ivory); }
 .section-head { max-width: 42rem; margin: 0 auto 2.75rem; text-align: center; }
 .section-head h2 { margin-bottom: .9rem; }
 .section-head p:last-child { margin: 0; }
+.section-head-next { margin-top: clamp(3.5rem, 7vw, 6rem); }
 .section-head .eyebrow { margin-bottom: .75rem; }
 .eyebrow { margin-bottom: .9rem; color: var(--gold-light); font-weight: 600; line-height: 1.4; }
 

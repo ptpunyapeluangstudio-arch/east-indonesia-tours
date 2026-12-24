@@ -134,6 +134,7 @@ font { background: none !important; box-shadow: none !important; }
 .split > * { min-width: 0; }
 .copy h2 { margin-bottom: 1.25rem; }
 .framed img { width: 100%; aspect-ratio: 3 / 2; border-radius: var(--radius); object-fit: cover; }
+.framed-full img { aspect-ratio: auto; }
 .button-row + .framed { margin-top: 2.5rem; }
 .photo-caption { margin: .6rem 0 0; font-size: .9375rem; }
 

@@ -5,7 +5,7 @@ region: combination
 islands: Sulawesi, Papua
 route: Makassar, Toraja, Bada Valley, Manado, Tangkoko, Wamena
 photo: megalith
-photos: baliem-festival, tongkonan, tangkoko
+photos: baliem-festival, leang-leang, tarsier
 pdf: Sulawesi-Baliem-Tour-20-Days.pdf
 summary: From prehistoric Sulawesi to the highland villages of Papua.
 intro: A journey for travellers who love culture. You see cave art, Toraja and the mysterious statues of Bada Valley, then fly to Papua to trek among the Dani.

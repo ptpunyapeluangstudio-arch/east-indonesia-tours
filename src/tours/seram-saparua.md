@@ -4,7 +4,7 @@ nights: 6
 region: moluccas
 route: Ambon, Sawai, Salawai River, Saparua
 photo: sawai
-photos: seram-beach, dutch-fort, sawai-village
+photos: sago-baker, dutch-fort, sawai-village
 pdf: 7-DAYS-SERAM-SAPARUA-EXPERIENCE-TOURS.pdf
 summary: Snorkelling and a jungle river on Seram, then forts, pottery and village life on Saparua.
 intro: A relaxed week on two islands near Ambon. Seram gives you reefs and forest, and Saparua gives you history and friendly villages.

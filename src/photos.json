@@ -266,11 +266,13 @@
  "megalith": {
   "caption": "Megalith, Bada Valley",
   "alt": "Travellers beside a tall leaning megalith in Bada Valley",
-  "w": 800,
-  "h": 533,
+  "w": 1600,
+  "h": 1066,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "erotic-mountain": {
@@ -452,11 +454,12 @@
  "wild-orangutan": {
   "caption": "Wild orangutan",
   "alt": "Wild orangutan stretching between branches",
-  "w": 800,
-  "h": 533,
+  "w": 1150,
+  "h": 767,
   "widths": [
    400,
-   800
+   800,
+   1150
   ]
  },
  "derawan": {
@@ -522,13 +525,14 @@
   "soft": true
  },
  "lory": {
-  "caption": "Curious lory",
-  "alt": "Red lory looking out of a hole in a tree",
-  "w": 800,
-  "h": 533,
+  "caption": "Red parrot in its nest hole",
+  "alt": "Parrot with a bright red head looking out of a nest hole in a tree in the Moluccas",
+  "w": 1200,
+  "h": 797,
   "widths": [
    400,
-   800
+   800,
+   1200
   ],
   "soft": true
  },
@@ -628,11 +632,13 @@
  "wamena-market": {
   "caption": "Wamena market",
   "alt": "Women selling vegetables at the market in Wamena",
-  "w": 800,
-  "h": 533,
+  "w": 1600,
+  "h": 1066,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "trekking-papua": {
@@ -1336,6 +1342,705 @@
  "sunset-hands": {
   "caption": "Farewell to the day",
   "alt": "Outlines of three people with raised hands against an orange sunset over the sea",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "strangler-fig": {
+  "caption": "Roots of a strangler fig",
+  "alt": "Web of strangler fig roots around a giant tree in dense green rainforest",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "poso-boat": {
+  "caption": "By boat across Lake Poso",
+  "alt": "Travellers waving from the roof of a wooden outrigger boat on a calm lake in Sulawesi",
+  "w": 1380,
+  "h": 919,
+  "widths": [
+   400,
+   800,
+   1200,
+   1380
+  ]
+ },
+ "village-lunch": {
+  "caption": "Rice cakes and coffee in the village",
+  "alt": "Travellers sitting in a circle on carpets with rice cakes and coffee in a wooden village house",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   400,
+   800,
+   1152
+  ]
+ },
+ "bamboo-cooking": {
+  "caption": "Cooking in bamboo",
+  "alt": "Traveller filling a green bamboo tube with food beside a local cook",
+  "w": 736,
+  "h": 491,
+  "widths": [
+   400,
+   736
+  ],
+  "soft": true
+ },
+ "poso-boarding": {
+  "caption": "Stepping on board, Lake Poso",
+  "alt": "Travellers with backpacks walking up a plank onto a green and red wooden boat",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-circle": {
+  "caption": "Singing in a circle, Toraja",
+  "alt": "Men in purple shirts and brown hats standing in a circle in front of tongkonan in Toraja",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "langurs": {
+  "caption": "Langurs in the evening light",
+  "alt": "Dark long-tailed langurs sitting in a bare tree in golden evening light",
+  "w": 1550,
+  "h": 1033,
+  "widths": [
+   400,
+   800,
+   1200,
+   1550
+  ]
+ },
+ "pinisi-harbour": {
+  "caption": "Pinisi ships in Makassar",
+  "alt": "Wooden pinisi sailing ships in the harbour of Makassar with the 99 Domes Mosque behind them",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "sago-baker": {
+  "caption": "Baking sago, Moluccas",
+  "alt": "Baker filling a hot clay mould with sago flour and palm sugar",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "proboscis-male": {
+  "caption": "Proboscis monkey at rest",
+  "alt": "Proboscis monkey with a large nose sitting between branches",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "gibbon": {
+  "caption": "Gibbon, Kalimantan",
+  "alt": "Dark gibbon with a white beard holding on to the branches",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "orangutan-lookout": {
+  "caption": "Orangutan on the lookout",
+  "alt": "Large orangutan sitting on top of wooden poles above the green forest",
+  "w": 1150,
+  "h": 767,
+  "widths": [
+   400,
+   800,
+   1150
+  ]
+ },
+ "orangutan-mother": {
+  "caption": "Orangutan mother and baby",
+  "alt": "Orangutan mother holding a branch with her baby clinging to her side",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "orangutan-young": {
+  "caption": "Young orangutan in the trees",
+  "alt": "Young orangutan with bright red hair sitting in the fork of a tree",
+  "w": 1150,
+  "h": 767,
+  "widths": [
+   400,
+   800,
+   1150
+  ]
+ },
+ "orangutan-platform": {
+  "caption": "Feeding time for the orangutans",
+  "alt": "Orangutan walking over a wooden feeding platform with bananas",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "orangutan-banana": {
+  "caption": "Snack time",
+  "alt": "Young orangutan on a platform holding a banana to its mouth",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "orangutan-ferns": {
+  "caption": "A male among the ferns",
+  "alt": "Large male orangutan with wide cheek pads reaching out among bright green ferns",
+  "w": 1150,
+  "h": 767,
+  "widths": [
+   400,
+   800,
+   1150
+  ]
+ },
+ "orangutan-rain": {
+  "caption": "Waiting out the rain",
+  "alt": "Orangutan sitting on a branch in light rain in front of tall grass",
+  "w": 1150,
+  "h": 767,
+  "widths": [
+   400,
+   800,
+   1150
+  ]
+ },
+ "orangutan-family": {
+  "caption": "Mother on the move with her baby",
+  "alt": "Orangutan mother walking over the forest floor with her baby under her arm",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "orangutan-taste": {
+  "caption": "A careful taste",
+  "alt": "Close-up of a young orangutan bringing a piece of fruit to its lips",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "orangutan-lunch": {
+  "caption": "Lunch in the forest",
+  "alt": "Orangutan with a mouth full of banana looking at the camera",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "orangutan-male": {
+  "caption": "Face to face with a male",
+  "alt": "Male orangutan with wide cheek pads sitting among green leaves",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-table": {
+  "caption": "Table coral",
+  "alt": "Large round coral with hundreds of brown fingers and white tips",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-golden": {
+  "caption": "Coral in the shallows",
+  "alt": "Golden branching coral between rounded corals in shallow water",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-purple": {
+  "caption": "Purple coral on the reef",
+  "alt": "Purple table coral on a reef in clear water",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "giant-clams": {
+  "caption": "Giant clams",
+  "alt": "Two giant clams with wavy blue and green edges between corals",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-green": {
+  "caption": "Green coral",
+  "alt": "Green and yellow branching coral on a reef",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "reef-fish": {
+  "caption": "Fish above the coral",
+  "alt": "Striped and dark fish swimming over branching coral",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "reef-bay": {
+  "caption": "A bay with its own reef",
+  "alt": "Clear green water over a coral reef in front of beach cottages and forested hills",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "reef-cottages": {
+  "caption": "Cottages beside the reef",
+  "alt": "Wooden cottages between palm trees behind a shallow coral reef",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "reef-jetty": {
+  "caption": "Clear water by the jetty",
+  "alt": "Wooden jetty and white beach behind crystal clear water with corals",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-blue": {
+  "caption": "Corals in blue and beige",
+  "alt": "Beige table coral beside a violet-blue coral on the sea floor",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coral-garden": {
+  "caption": "Coral garden",
+  "alt": "Long slender cornetfish swimming over a garden of many corals",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "clams-rock": {
+  "caption": "Clams in the rock",
+  "alt": "Four clams with wavy edges growing in pale reef rock",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fish-school": {
+  "caption": "At the edge of the reef",
+  "alt": "Large school of dark fish where the reef drops into deep blue water",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fish-reef": {
+  "caption": "Snorkelling among the fish",
+  "alt": "Dozens of dark fish and a butterflyfish above a shallow coral reef",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fish-blue": {
+  "caption": "Where the reef meets the blue",
+  "alt": "Dark and yellow fish swimming along a reef wall in bright blue water",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "pinisi-sunset": {
+  "caption": "Pinisi at sunset",
+  "alt": "White pinisi sailing ship with lit decks on a calm sea under a pink sunset sky",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "pinisi-evening": {
+  "caption": "Pinisi in the evening, Makassar",
+  "alt": "Wooden pinisi ship with strings of lights and an Indonesian flag in front of the harbour",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "pinisi-island": {
+  "caption": "Pinisi at anchor",
+  "alt": "Wooden pinisi ship on dark blue water beside a turquoise reef",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "python": {
+  "caption": "Python in the treetops",
+  "alt": "Large patterned python curled up around a branch among green leaves",
+  "w": 1500,
+  "h": 1000,
+  "widths": [
+   400,
+   800,
+   1200,
+   1500
+  ]
+ },
+ "lemo-cliff": {
+  "caption": "Cliff graves, Lemo",
+  "alt": "Cliff with graves cut into the rock and rows of wooden tau-tau statues in Toraja",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "waterfall-visitor": {
+  "caption": "Terraced waterfall, Sulawesi",
+  "alt": "Traveller with a backpack looking up at a wide terraced waterfall in the forest",
+  "w": 1024,
+  "h": 683,
+  "widths": [
+   400,
+   800,
+   1024
+  ]
+ },
+ "palm-beach": {
+  "caption": "A quiet beach under the palms",
+  "alt": "White beach with tall coconut palms beside a clear green bay",
+  "w": 800,
+  "h": 530,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "bunaken-snorkel": {
+  "caption": "Snorkelling near Bunaken",
+  "alt": "Snorkellers in orange life jackets with the volcanic island of Manado Tua behind them",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bunaken-boat": {
+  "caption": "Boat trip near Bunaken",
+  "alt": "Blue boat and snorkellers on the sea near the cone of Manado Tua",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "open-water": {
+  "caption": "A swim in open water",
+  "alt": "Snorkellers in orange life jackets swimming away over deep blue water",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "leang-leang": {
+  "caption": "Stone garden, Leang-Leang",
+  "alt": "Two travellers walking between dark limestone rocks and green karst hills",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bunaken-sunset": {
+  "caption": "Sunset with Manado Tua",
+  "alt": "Golden sunset over the sea with mangroves and the volcano Manado Tua",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "tarsier": {
+  "caption": "Tarsier, Sulawesi",
+  "alt": "Tiny brown tarsier with big round eyes holding on to the roots of a fig tree",
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "tarsier-fig": {
+  "caption": "Tarsier in a strangler fig",
+  "alt": "Tarsier with a long tail between the roots of a strangler fig at night",
+  "w": 768,
+  "h": 512,
+  "widths": [
+   400,
+   768
+  ],
+  "soft": true
+ },
+ "tarsier-pair": {
+  "caption": "Two tarsiers after dark",
+  "alt": "Two tarsiers climbing on the trunk of a large tree",
+  "w": 1024,
+  "h": 683,
+  "widths": [
+   400,
+   800,
+   1024
+  ]
+ },
+ "tau-tau-gallery": {
+  "caption": "Balcony of the ancestors, Lemo",
+  "alt": "Wooden tau-tau statues standing on balconies cut into a rock wall in Toraja",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fresh-fish": {
+  "caption": "Fresh fish for lunch",
+  "alt": "Traveller on a white beach holding up freshly caught fish",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "rammang-house": {
+  "caption": "Village house, Rammang-Rammang",
+  "alt": "Wooden house and palm trees reflected in a pond below limestone cliffs",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "rammang-pond": {
+  "caption": "Under the cliffs, Rammang-Rammang",
+  "alt": "Old wooden house beside a pond with steep karst hills behind it",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-walk": {
+  "caption": "Walking through the terraces, Toraja",
+  "alt": "Two hikers in wide green rice terraces with red-roofed tongkonan on the hillside",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "toraja-hikers": {
+  "caption": "Single file through the fields, Toraja",
+  "alt": "Hikers walking on a narrow path between flooded rice fields and forest",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "toraja-clouds": {
+  "caption": "Low clouds over the rice terraces, Toraja",
+  "alt": "Green rice terraces and a pond with boulders below a mountain ridge in the clouds",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-valley": {
+  "caption": "Harvest colours, Toraja",
+  "alt": "Yellow and green rice terraces with tongkonan roofs between the trees",
   "w": 1600,
   "h": 1066,
   "widths": [

@@ -5,7 +5,7 @@ region: combination
 islands: Kalimantan, Sulawesi
 route: Samboja, Mahakam, Makassar, Toraja, Sengkang, Bunaken
 photo: longhouse
-photos: mahakam-boat, tau-tau, lake-tempe
+photos: mahakam-boat, tau-tau, bunaken-sunset
 pdf: BEST-OF-MAHAKAM-RIVER-SOUTH-NORTH-SULAWESI.pdf
 summary: Six days on the Mahakam, three in Toraja and three on the reefs of Bunaken.
 intro: This route goes further up the Mahakam than our other trips, to the villages of the Dayak Kenyah. Then you fly to Sulawesi for Toraja in the south and Bunaken in the north.

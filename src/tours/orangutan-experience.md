@@ -4,7 +4,7 @@ nights: 3
 region: kalimantan
 route: Pangkalan Bun, Kumai, Tanjung Harapan, Camp Leakey
 photo: orangutan
-photos: tanjung-puting, wild-orangutan, trekking-kalimantan
+photos: orangutan-mother, tanjung-puting, wild-orangutan
 pdf: BEST-ORANGUTAN-EXPERIENCE-4-DAYS.pdf
 summary: Three nights on a private klotok houseboat to see the orangutans of Tanjung Puting.
 intro: The most comfortable way to meet orangutans. You live on a traditional klotok with a boatman, a cook and an English-speaking guide, and step ashore at the feeding stations and Camp Leakey.

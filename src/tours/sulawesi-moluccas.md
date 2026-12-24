@@ -5,7 +5,7 @@ region: combination
 islands: Sulawesi, Moluccas
 route: Manado, Ternate, Halmahera, Morotai, Toraja, Bunaken
 photo: zum-island
-photos: moluccas, toraja-ceremony, dutch-fort
+photos: moluccas, toraja-ceremony, bunaken-boat
 pdf: Sulawesi-Moluccas-Best-Combination-30-Days.pdf
 summary: A month of island hopping through the clove islands, Halmahera, Morotai and Sulawesi.
 intro: Our longest journey, for travellers who like to go where tourism has hardly begun. You sail between small islands with white beaches, follow the history of the Second World War on Morotai, and end in Toraja and Bunaken.

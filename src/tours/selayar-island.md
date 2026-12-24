@@ -4,7 +4,7 @@ nights: 6
 region: sulawesi
 route: Makassar, Selayar, Bitombang, Jammeng
 photo: selayar-beach
-photos: snorkelling, togian, tangkoko
+photos: snorkelling, tarsier-fig, togian
 pdf: Selayar-Island-7-Days-Tour.pdf
 summary: Two days of forest trekking, then three nights at a secluded eco-resort on an island south of Sulawesi.
 intro: Selayar is the main island of an archipelago of 73 between Sulawesi and Flores. It was once a stop for Chinese, Indian and European traders on their way to the Moluccas. Few travellers know it today, and that is why we go.

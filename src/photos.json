@@ -830,5 +830,17 @@
    800,
    1200
   ]
+ },
+ "bada-group": {
+  "caption": "Our guests in Bada Valley, Sulawesi",
+  "alt": "Group of smiling travellers and their guide around a carved megalith in Bada Valley",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

@@ -854,5 +854,17 @@
    1200,
    1439
   ]
+ },
+ "lookout-pair": {
+  "caption": "Looking out over Toraja",
+  "alt": "Two travellers seen from behind on a rock, looking out over rice fields and traditional Torajan roofs under a wide cloudy sky",
+  "w": 1600,
+  "h": 1205,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

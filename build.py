@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '12'  # raise after every change to the CSS, JS or icons
+VERSION = '13'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -217,10 +217,11 @@ def quote_url(tour):
 
 
 def hero(page, trail, actions=''):
-    """Large photo behind the page title. Photos of 1200px and up fill the full width."""
+    """Large photo behind the page title. Photos of 1200px and up fill the full width.
+    "hero: people" in a page keeps people in the photo clear of the menu and the text."""
     wide = PHOTOS[page['photo']]['widths'][-1] >= 1200
     sizes = '100vw' if wide else '(min-width: 900px) 62vw, 100vw'
-    return f'''<section class="hero{' hero-wide' if wide else ''}">
+    return f'''<section class="hero{' hero-wide' if wide else ''}{' hero-people' if page.get('hero') == 'people' else ''}">
   {photo(page['photo'], sizes, 'hero-photo', eager=True)}
   <div class="container hero-copy">
     {breadcrumbs(trail)}

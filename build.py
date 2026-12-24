@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '19'  # raise after every change to the CSS, JS or icons
+VERSION = '20'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -439,7 +439,7 @@ WRITTEN = []
 
 
 def write(url, title, description, body, data=(), photo_name='boat-sunset', filename='index.html'):
-    if 'East Indonesia Tours' not in title and len(title) < 45:
+    if 'East Indonesia Tours' not in title and len(title) <= 38:
         title += ' | East Indonesia Tours'
     graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1) if data else ''
     values = {

@@ -121,7 +121,7 @@ const showLanguage = (code) => {
   const current = langButtons.find((button) => button.value === code);
   langToggle.querySelector('.flag').className = `flag flag-${code}`;
   langToggle.querySelector('.lang-code').textContent = code.toUpperCase();
-  langToggle.setAttribute('aria-label', `Language: ${current.textContent}`);
+  langToggle.setAttribute('aria-label', `${code.toUpperCase()}, language: ${current.textContent}`);
 };
 
 const loadTranslator = () => {

@@ -819,5 +819,16 @@
    1200,
    1600
   ]
+ },
+ "jungle-trucks": {
+  "caption": "By 4WD through the rainforest",
+  "alt": "Travellers riding in the back of two white pickup trucks through a stream in the rainforest",
+  "w": 1200,
+  "h": 799,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
  }
 }

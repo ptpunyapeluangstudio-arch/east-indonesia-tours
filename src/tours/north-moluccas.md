@@ -4,7 +4,7 @@ nights: 5
 region: moluccas
 route: Ternate, Tidore, Kie Matubu
 photo: moluccas
-photos: ternate-guards, clove-tree, dutch-fort
+photos: ternate-guards, clove-tree, fort-toloko
 pdf: 6-Days-Best-of-North-Moluccas.pdf
 summary: The original clove islands of Ternate and Tidore, with their forts, sultans and volcanoes.
 intro: Two small volcanic islands once supplied the world with cloves. You visit the forts that Portuguese, Spanish and Dutch traders left behind, and spend a night with a family on the slopes of Tidore.

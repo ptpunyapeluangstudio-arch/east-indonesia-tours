@@ -4,7 +4,7 @@ nights: 25
 region: sulawesi
 route: Makassar, Toraja, Tentena, Togian, Gorontalo, Tangkoko, Bunaken
 photo: togian
-photos: tangkoko, lake-tempe, toraja
+photos: tangkoko, tempe-boat, tongkonan-row
 pdf: Sulawesi-Tour-26-Days.pdf
 summary: Our most complete Sulawesi journey, with a Toraja trek, the Togian Islands and the wildlife of the north.
 intro: For travellers with time. This route combines three days of trekking in Toraja with island days in the Togians, and ends with tarsiers, black macaques and the reefs of Bunaken.

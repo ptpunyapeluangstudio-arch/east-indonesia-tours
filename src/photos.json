@@ -141,11 +141,13 @@
  "toraja-highland": {
   "caption": "Village in the Toraja highlands",
   "alt": "Village on a forested mountainside in the Toraja highlands",
-  "w": 800,
-  "h": 533,
+  "w": 1600,
+  "h": 1066,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "toraja-grave": {
@@ -543,11 +545,12 @@
  "dutch-fort": {
   "caption": "Old Dutch fort",
   "alt": "Stairs leading to the gate of an old Dutch fort in the Moluccas",
-  "w": 800,
-  "h": 533,
+  "w": 1200,
+  "h": 797,
   "widths": [
    400,
-   800
+   800,
+   1200
   ]
  },
  "zum-island": {
@@ -563,11 +566,13 @@
  "ideal-island": {
   "caption": "Island life in the Moluccas",
   "alt": "Small island with palm trees and a white beach in calm water",
-  "w": 800,
-  "h": 533,
+  "w": 1600,
+  "h": 1066,
   "widths": [
    400,
-   800
+   800,
+   1200,
+   1600
   ]
  },
  "seram-beach": {
@@ -1021,6 +1026,316 @@
  "megalith-meeting": {
   "caption": "Face to face with a megalith, Bada Valley",
   "alt": "Traveller sitting in the grass opposite a small carved megalith with round eyes",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "mosque-evening": {
+  "caption": "Evening at the 99 Domes Mosque, Makassar",
+  "alt": "Orange domes and tall minaret of the 99 Domes Mosque in Makassar across the water at dusk",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "tempe-sunset": {
+  "caption": "Floating houses at sunset, Lake Tempe",
+  "alt": "Dark outlines of floating houses on Lake Tempe under a golden evening sky",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "forest-palms": {
+  "caption": "Rainforest as far as you can see",
+  "alt": "Unbroken rainforest and green mountains framed by palm leaves",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "forest-mountain": {
+  "caption": "A mountain covered in forest",
+  "alt": "Forest-covered mountain rising above a valley of tall rainforest trees",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "samboja-tower": {
+  "caption": "Lookout tower, Samboja",
+  "alt": "Round thatched lookout tower rising above the forest at Samboja in Kalimantan",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "jungle-walk": {
+  "caption": "Walking through the jungle",
+  "alt": "Travellers seen from behind, walking in single file through dense jungle",
+  "w": 1150,
+  "h": 767,
+  "widths": [
+   400,
+   800,
+   1150
+  ]
+ },
+ "fort-toloko": {
+  "caption": "Fort Toloko, Ternate",
+  "alt": "Steps and flower pots leading up to the round stone walls of Fort Toloko on Ternate",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fort-otanaha": {
+  "caption": "Fort Otanaha, Gorontalo",
+  "alt": "Old round stone fort on a hill above green fields near Gorontalo",
+  "w": 1024,
+  "h": 683,
+  "widths": [
+   400,
+   800,
+   1024
+  ]
+ },
+ "village-coffee": {
+  "caption": "Coffee with a local family",
+  "alt": "Smiling guide waving in a wooden village house while travellers drink coffee on the floor",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "village-hosts": {
+  "caption": "Welcomed into a village home",
+  "alt": "Two smiling hosts and a group of travellers sitting on carpets around coffee and rice cakes",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "istiqlal": {
+  "caption": "Visiting the Istiqlal Mosque, Jakarta",
+  "alt": "Tour group, some in red headscarves, in front of the Istiqlal Mosque in Jakarta",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-procession": {
+  "caption": "Procession at a ceremony, Toraja",
+  "alt": "Long line of people in black walking past a row of tongkonan at a Torajan ceremony",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-laugh": {
+  "caption": "A good laugh at a ceremony, Toraja",
+  "alt": "Two laughing people in dark clothes sitting together on the platform of a Torajan rice barn",
+  "w": 1500,
+  "h": 1000,
+  "widths": [
+   400,
+   800,
+   1200,
+   1500
+  ]
+ },
+ "sun-bear-logs": {
+  "caption": "Sun bear on the logs, Samboja",
+  "alt": "Black sun bear with a pale snout walking over logs at Samboja",
+  "w": 1500,
+  "h": 1000,
+  "widths": [
+   400,
+   800,
+   1200,
+   1500
+  ]
+ },
+ "sun-bear": {
+  "caption": "Sun bear, Samboja",
+  "alt": "Sun bear climbing on a wooden frame in front of green forest at Samboja",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "tempe-boat": {
+  "caption": "Early morning on Lake Tempe",
+  "alt": "Three travellers in orange life jackets in a fast wooden boat on Lake Tempe",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "sawai-village": {
+  "caption": "Houses above the sea, Sawai",
+  "alt": "Houses on stilts above clear water below a steep green cliff at Sawai on Seram",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "shell-beach": {
+  "caption": "Shells on a white beach",
+  "alt": "White beach with shells and clear shallow water curving towards a small green point",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-ricefields": {
+  "caption": "Tongkonan among the rice fields, Toraja",
+  "alt": "Red and thatched tongkonan roofs between bamboo and bright green rice fields in Toraja",
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-church": {
+  "caption": "Church and tongkonan above the valley, Toraja",
+  "alt": "Small church and tongkonan houses between flooded rice terraces high above a valley in Toraja",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "tongkonan-row": {
+  "caption": "A row of rice barns, Toraja",
+  "alt": "Row of carved Torajan rice barns with high curved roofs beside tall bamboo",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "toraja-village": {
+  "caption": "Village below the cliffs, Toraja",
+  "alt": "Torajan village with curved roofs below a forested cliff, reflected in a flooded rice field",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "coconut-crab": {
+  "caption": "Coconut crab",
+  "alt": "Large purple and brown coconut crab on white coral stones",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "forest-trail": {
+  "caption": "On a forest trail",
+  "alt": "Hikers with backpacks seen from behind on a dark rainforest trail between palms",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "giant-tree": {
+  "caption": "Passing a giant of the forest",
+  "alt": "Hikers walking past the huge buttress roots of an old rainforest tree",
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "sunset-hands": {
+  "caption": "Farewell to the day",
+  "alt": "Outlines of three people with raised hands against an orange sunset over the sea",
   "w": 1600,
   "h": 1066,
   "widths": [

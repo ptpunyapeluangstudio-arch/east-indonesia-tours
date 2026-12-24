@@ -5,7 +5,7 @@ region: combination
 islands: Kalimantan, Sulawesi, Bali
 route: Balikpapan, Mahakam, Makassar, Toraja, Bira, Ubud
 photo: dayak-dance
-photos: mahakam-boat, trekking, selayar-beach
+photos: sun-bear, trekking, selayar-beach
 pdf: Kalimantan-Sulawesi-Bali-Best-Option-25-Days.pdf
 summary: Volunteering, river cruising, trekking, snorkelling and cycling, with time to rest.
 intro: A balanced holiday on three islands. Active days alternate with free time, and the last days in Ubud are a gentle way to finish.

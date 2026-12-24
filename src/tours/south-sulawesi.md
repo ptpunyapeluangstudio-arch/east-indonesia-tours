@@ -4,7 +4,7 @@ nights: 7
 region: sulawesi
 route: Makassar, Bira, Sengkang, Palopo, Toraja
 photo: boatbuilding
-photos: lake-tempe, tongkonan, selayar-beach
+photos: tempe-sunset, tongkonan, selayar-beach
 pdf: South-Sulawesi-Tour-8-Days.pdf
 summary: Beaches, boat builders, a floating village and Toraja in one loop from Makassar.
 intro: This loop shows how varied the south is. Start on the white sand of Bira, continue through the old Bugis kingdom, and finish in the Toraja highlands.

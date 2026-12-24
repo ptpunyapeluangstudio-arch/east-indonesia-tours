@@ -4,7 +4,7 @@ nights: 3
 region: sulawesi
 route: Makassar, Pare-Pare, Rantepao, Lemo, Londa, Batutumonga
 photo: toraja
-photos: buffalo-market, toraja-highland, tau-tau
+photos: toraja-ricefields, toraja-highland, tau-tau
 pdf: Toraja-4-Days-3-Nights.pdf
 summary: Cliff graves, tongkonan houses and mountain views in the Toraja highlands, by road from Makassar.
 intro: The classic short trip to the land of the ancestors. In four days you drive through Bugis country to the highlands, see the most important burial sites and villages, and walk through the rice fields with a local guide.

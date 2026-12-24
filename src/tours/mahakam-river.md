@@ -4,7 +4,7 @@ nights: 6
 region: kalimantan
 route: Balikpapan, Samboja Lestari, Muara Muntai, Melak, Tenggarong
 photo: mahakam-boat
-photos: longhouse, samboja, dayak-dance
+photos: longhouse, sun-bear, dayak-dance
 pdf: 7-DAYS-MAHAKAM-RIVER-TOUR.pdf
 summary: Visit an orangutan rehabilitation forest, then travel upriver by houseboat to Dayak country.
 intro: Two sides of East Kalimantan in one week. First you stay in the regrown forest of Samboja Lestari, home to orangutans and sun bears. Then you board your houseboat for the Mahakam, its lakes and its Dayak villages.

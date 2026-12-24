@@ -97,26 +97,32 @@ if (quoteForm) {
   });
 }
 
-// Language switch, powered by Google Translate.
-// Google's script is only loaded once a visitor chooses Indonesian; the choice
-// is kept in the "googtrans" cookie that Google's script reads.
-const langButtons = document.querySelectorAll('.lang button');
-const isIndonesian = () => /(^|; )googtrans=\/en\/id/.test(document.cookie);
+// Language menu, powered by Google Translate.
+// Google's script is only loaded once a visitor chooses another language; the
+// choice is kept in the "googtrans" cookie that Google's script reads.
+const langBox = document.querySelector('.lang');
+const langMenu = langBox.querySelector('select');
+const languages = [...langMenu.options].map((option) => option.value);
 
-const markLanguage = (lang) => langButtons.forEach((button) => {
-  button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
-});
+const savedLanguage = () => {
+  const code = document.cookie.match(/(?:^|; )googtrans=\/en\/([a-z]+)/)?.[1];
+  return languages.includes(code) ? code : 'en';
+};
+
+const showLanguage = (code) => {
+  langMenu.value = code;
+  langBox.querySelector('.lang-code').textContent = code.toUpperCase();
+};
 
 const loadTranslator = () => {
   window.initTranslate = () => new google.translate.TranslateElement(
-    { pageLanguage: 'en', includedLanguages: 'id', autoDisplay: false },
+    { pageLanguage: 'en', includedLanguages: languages.join(), autoDisplay: false },
     'google-translate',
   );
   const script = document.createElement('script');
   script.src = 'https://translate.google.com/translate_a/element.js?cb=initTranslate';
-  script.onerror = () => markLanguage('en');
+  script.onerror = () => showLanguage('en');
   document.head.append(script);
-  markLanguage('id');
 };
 
 const clearTranslateCookie = () => {
@@ -130,16 +136,20 @@ const clearTranslateCookie = () => {
   }
 };
 
-document.querySelector('.lang').addEventListener('click', (event) => {
-  const lang = event.target.dataset.lang;
-  if (!lang || (lang === 'id') === isIndonesian()) return;
-  if (lang === 'id') {
-    document.cookie = 'googtrans=/en/id; path=/; max-age=31536000; samesite=lax';
+langMenu.addEventListener('change', () => {
+  const before = savedLanguage();
+  const code = langMenu.value;
+  if (code === before) return;
+  clearTranslateCookie();
+  if (code !== 'en') document.cookie = `googtrans=/en/${code}; path=/; max-age=31536000; samesite=lax`;
+  track('language_change', { language: code });
+  if (before === 'en') {
+    showLanguage(code);
     loadTranslator();
   } else {
-    clearTranslateCookie();
     location.reload();
   }
 });
 
-if (isIndonesian()) loadTranslator();
+showLanguage(savedLanguage());
+if (savedLanguage() !== 'en') loadTranslator();

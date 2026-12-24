@@ -87,9 +87,19 @@ strong { color: var(--ivory); }
 .brand img { width: 52px; height: 52px; padding: 2px; border-radius: 50%; background: var(--ivory); }
 .brand small { display: block; margin-top: .3rem; font: 600 .75rem/1 var(--sans); }
 
-.lang { display: flex; flex: none; margin-left: auto; padding: 3px; border-radius: 99px; background: rgb(232 224 207 / .18); }
-.lang button { min-width: 38px; height: 38px; padding: 0; border: 0; border-radius: 99px; background: none; color: var(--ivory); font: 700 .875rem var(--sans); cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--ivory); color: var(--rainforest); }
+/* The code (EN, NL...) is what you see; the real menu lies invisibly on top of it */
+.lang { position: relative; flex: none; margin-left: auto; border-radius: 99px; background: rgb(13 31 26 / .55); color: var(--ivory); }
+.lang-code { display: flex; align-items: center; justify-content: center; gap: .5rem; min-width: 68px; height: 44px; padding: 0 .9rem; font: 700 .875rem var(--sans); }
+.lang-code::after { width: 7px; height: 7px; margin-top: -4px; border: solid; border-width: 0 2px 2px 0; transform: rotate(45deg); content: ""; }
+.lang select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font: 500 1rem var(--sans); cursor: pointer; }
+.lang option { background: var(--rainforest); color: var(--ivory); }
+.lang:hover { background: var(--forest); }
+.lang:focus-within { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+
+/* Translated text is often longer than the English */
+.translated-ltr :is(main, .site-footer) { overflow-wrap: break-word; hyphens: auto; }
+.translated-ltr :is(h1, h2, .btn) { hyphens: manual; }
+.translated-ltr .contact-bar a { text-align: center; }
 
 /* Google Translate: hide its toolbar and hover popups, keep our own switch */
 body { top: 0 !important; }
@@ -129,7 +139,7 @@ font { background: none !important; box-shadow: none !important; }
 .hero-people .hero-photo img { object-position: 100% 0; }
 .hero-people .hero-photo::after { background: linear-gradient(var(--rainforest), rgb(20 43 37 / 0) 16%, rgb(20 43 37 / 0) 45%, rgb(20 43 37 / .8) 72%, var(--rainforest) 98%); }
 
-.trust { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; margin: 0; padding-block: 2rem; }
+.trust { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.25rem; margin: 0; padding-block: 2rem; }
 .trust div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 1rem; border-left: 2px solid var(--gold); }
 .trust dd { margin: 0; color: var(--ivory); font: 400 clamp(1.5rem, 2.6vw, 2.2rem)/1.1 var(--serif); }
 .trust dt { margin-top: .35rem; line-height: 1.4; }
@@ -365,7 +375,7 @@ p.center { margin: 2.5rem 0 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { padding-block: 1rem 6.5rem; background: var(--night); }
-.footer-main { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 1.5rem; padding-block: 3rem 2.25rem; }
+.footer-main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 1.5rem; padding-block: 3rem 2.25rem; }
 .footer-main > :first-child, .footer-main > :last-child { grid-column: 1 / -1; }
 .social { display: flex; gap: .6rem; margin-top: 1.25rem; }
 .social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; color: var(--ivory); }
@@ -388,11 +398,8 @@ p.center { margin: 2.5rem 0 0; }
 
 /* ---------- Phones ---------- */
 @media (max-width: 479px) {
-  /* Only offer the other language, so the logo keeps its space */
   .brand { font-size: 1rem; white-space: normal; }
   .brand > span { max-width: 7.5rem; }
-  .lang button { min-width: 42px; height: 42px; }
-  .lang button[aria-pressed="true"] { display: none; }
   .button-row .btn { width: 100%; }
 }
 @media (max-width: 359px) {
@@ -515,6 +522,10 @@ p.center { margin: 2.5rem 0 0; }
   .site-nav li a { padding: .5rem 0; border-bottom: 2px solid transparent; font-size: 1rem; }
   .site-nav li a:hover, .site-nav a[aria-current] { border-color: var(--gold); }
   .site-nav .btn { width: auto; margin: 0; }
+  .translated-ltr .site-nav { gap: 1rem; }
+  .translated-ltr .site-nav ul { gap: .9rem; }
+  .translated-ltr .site-nav li a { font-size: .875rem; white-space: nowrap; }
+  .translated-ltr .site-nav .btn { max-width: 10.5rem; padding: .3rem .9rem; font-size: .8125rem; line-height: 1.2; text-align: center; white-space: normal; }
 }
 
 @media (min-width: 1600px) {

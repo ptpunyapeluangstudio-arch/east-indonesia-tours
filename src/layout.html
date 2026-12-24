@@ -35,14 +35,14 @@
       <span>PT Indonesia Timur Wisata <small>Tours &amp; Travel</small></span>
     </a>
     <div class="lang notranslate">
-      <span class="lang-code" aria-hidden="true">EN</span>
-      <select aria-label="Language" autocomplete="off">
-        <option value="en">English</option>
-        <option value="nl">Nederlands</option>
-        <option value="de">Deutsch</option>
-        <option value="fr">Français</option>
-        <option value="ru">Русский</option>
-      </select>
+      <button class="lang-toggle" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Language: English"><span class="flag flag-en"></span><span class="lang-code">EN</span></button>
+      <ul class="lang-list" id="lang-list" hidden>
+        <li><button type="button" value="en" lang="en"><span class="flag flag-en"></span>English</button></li>
+        <li><button type="button" value="nl" lang="nl"><span class="flag flag-nl"></span>Nederlands</button></li>
+        <li><button type="button" value="de" lang="de"><span class="flag flag-de"></span>Deutsch</button></li>
+        <li><button type="button" value="fr" lang="fr"><span class="flag flag-fr"></span>Français</button></li>
+        <li><button type="button" value="ru" lang="ru"><span class="flag flag-ru"></span>Русский</button></li>
+      </ul>
     </div>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">{{icon i-menu}}</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">

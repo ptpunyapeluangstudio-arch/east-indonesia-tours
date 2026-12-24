@@ -54,7 +54,7 @@ Commit the contents of `/tmp/pages` to the `gh-pages` branch and push. To use th
 
 ## Languages
 
-The pages are written in English. The language menu (Dutch, German, French, Russian) translates them with Google Translate, which is loaded only when a visitor picks another language. To add or remove a language, edit the `<option>` list in `src/layout.html`. Add the `notranslate` class to text that must stay as it is.
+The pages are written in English. The language menu (Dutch, German, French, Russian) translates them with Google Translate, which is loaded only when a visitor picks another language. To add or remove a language, edit the `lang-list` in `src/layout.html` and add a `.flag-xx` colour rule in `style.css`. Add the `notranslate` class to text that must stay as it is.
 
 ## Preview locally
 

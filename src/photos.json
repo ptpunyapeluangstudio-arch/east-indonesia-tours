@@ -2061,5 +2061,38 @@
    1200,
    1600
   ]
+ },
+ "selayar-waterfall": {
+  "caption": "Forest waterfall, Selayar",
+  "alt": "Tall waterfall in dense green forest behind coconut palms",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   400,
+   800,
+   1152
+  ]
+ },
+ "selayar-house": {
+  "caption": "Traditional stilt house, Selayar",
+  "alt": "Old wooden house on tall crooked stilts behind a bamboo fence",
+  "w": 1120,
+  "h": 747,
+  "widths": [
+   400,
+   800,
+   1120
+  ]
+ },
+ "selayar-village": {
+  "caption": "Village on the water, Selayar",
+  "alt": "Row of wooden houses along the shore below a green hill, seen from the sea",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   400,
+   800,
+   1152
+  ]
  }
 }

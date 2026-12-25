@@ -134,7 +134,7 @@ font { background: none !important; box-shadow: none !important; }
 /* Phones and tablets: the trucks stay visible above the text */
 .hero-home { min-height: 0; padding-top: max(300px, 47vw); }
 .hero-home .hero-photo { bottom: auto; height: max(430px, 68vw); }
-.hero-home .hero-photo img { object-position: 39% 50%; }
+.hero-home .hero-photo img { object-position: 50% 50%; }
 .hero-home h1 { max-width: 23ch; font-size: clamp(1.7rem, .55rem + 6.2vw, 3.5rem); }
 .hero-home .hero-photo::after { background: linear-gradient(rgb(13 31 26 / .6), rgb(13 31 26 / 0) 30%, rgb(20 43 37 / 0) 48%, rgb(20 43 37 / .8) 72%, var(--rainforest) 98%); }
 .nowrap { white-space: nowrap; }
@@ -478,7 +478,7 @@ p.center { margin: 2.5rem 0 0; }
   .hero-wide .hero-photo { left: 16%; }
   .hero-wide .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 26%, rgb(20 43 37 / .35) 46%, rgb(20 43 37 / 0) 68%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .hero-home .hero-photo { bottom: 0; left: 27%; height: auto; }
-  .hero-home .hero-photo img { object-position: 0 50%; }
+  .hero-home .hero-photo img { object-position: 40% 50%; }
   .hero-home .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 22%, rgb(20 43 37 / .3) 42%, rgb(20 43 37 / 0) 58%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .hero-people { min-height: clamp(720px, 56vw, 900px); padding-top: calc(var(--header) + 1.5rem); }
   .hero-people .lead { max-width: 25rem; }

@@ -2049,5 +2049,17 @@
    1200,
    1600
   ]
+ },
+ "jetty-walk": {
+  "caption": "On the jetty",
+  "alt": "Travellers walking along a wooden jetty above clear turquoise water and coral",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

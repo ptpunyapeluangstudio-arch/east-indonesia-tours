@@ -3,8 +3,9 @@ days: 7
 nights: 6
 region: moluccas
 route: Ambon, Banda Neira, Ai Island, Banda Besar
-photo: ideal-island
-photos: nutmeg, dutch-fort, snorkelling
+photo: fish-school
+hero: scene
+photos: nutmeg, dutch-fort, ideal-island
 pdf: 07-Days-Banda-Islands-Adventure.pdf
 summary: Nutmeg, Dutch forts and some of the clearest snorkelling water in Indonesia.
 intro: For centuries nutmeg grew only on these small islands, and European powers fought over them. Today the Bandas are quiet again. You stay in a family guesthouse by the sea, facing the Gunung Api volcano.

@@ -2210,5 +2210,16 @@
    800,
    1200
   ]
+ },
+ "turtle-night": {
+  "caption": "Green turtle on the beach at night",
+  "alt": "Large sea turtle crawling over a sandy beach at night",
+  "w": 1120,
+  "h": 746,
+  "widths": [
+   400,
+   800,
+   1120
+  ]
  }
 }

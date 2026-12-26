@@ -3,8 +3,9 @@ days: 4
 nights: 3
 region: kalimantan
 route: Berau, Derawan, Sangalaki, Kakaban, Maratua
-photo: derawan
-photos: snorkelling, zum-island, mahakam-boat
+photo: turtle-night
+hero: scene
+photos: snorkelling, derawan, mahakam-boat
 pdf: 4-Days-Derawan-island.pdf
 summary: Turtles, manta rays and a lake of stingless jellyfish off the coast of East Kalimantan.
 intro: A short island trip for anyone who loves the sea. You stay on Derawan and explore the neighbouring islands by speedboat.

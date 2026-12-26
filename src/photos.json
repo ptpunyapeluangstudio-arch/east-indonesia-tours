@@ -2291,5 +2291,17 @@
    800,
    1200
   ]
+ },
+ "whale-shark": {
+  "caption": "Swimming with a whale shark",
+  "alt": "Snorkeller swimming beside a large whale shark in clear blue water below an outrigger boat",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

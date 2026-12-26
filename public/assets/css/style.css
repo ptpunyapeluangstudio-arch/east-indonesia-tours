@@ -132,11 +132,11 @@ font { background: none !important; box-shadow: none !important; }
 .hero .eyebrow { margin-bottom: .75rem; }
 .lead { max-width: 36rem; margin-bottom: 0; color: var(--ivory); font-size: 1.1875rem; line-height: 1.6; }
 /* Phones and tablets: the trucks stay visible above the text */
-.hero-home { min-height: 0; padding-top: max(300px, 47vw); }
+.hero-home { min-height: 0; padding-top: max(345px, 54vw); }
 .hero-home .hero-photo { bottom: auto; height: max(430px, 68vw); }
-.hero-home .hero-photo img { object-position: 50% 50%; }
+.hero-home .hero-photo img { object-position: 46% 50%; }
 .hero-home h1 { max-width: 23ch; font-size: clamp(1.7rem, .55rem + 6.2vw, 3.5rem); }
-.hero-home .hero-photo::after { background: linear-gradient(rgb(13 31 26 / .6), rgb(13 31 26 / 0) 30%, rgb(20 43 37 / 0) 48%, rgb(20 43 37 / .8) 72%, var(--rainforest) 98%); }
+.hero-home .hero-photo::after { background: linear-gradient(rgb(13 31 26 / .6), rgb(13 31 26 / 0) 30%, rgb(20 43 37 / 0) 66%, rgb(20 43 37 / .8) 84%, var(--rainforest) 99%); }
 .nowrap { white-space: nowrap; }
 .crumbs { display: flex; flex-wrap: wrap; margin: 0 0 1.25rem; padding: 0; font-size: .9375rem; list-style: none; }
 .crumbs li + li::before { content: "/"; margin-inline: .5rem; opacity: .6; }
@@ -479,7 +479,7 @@ p.center { margin: 2.5rem 0 0; }
 /* ---------- Desktop ---------- */
 @media (min-width: 900px) {
   .hero { align-items: center; min-height: min(640px, 86svh); padding-bottom: 3rem; }
-  .hero-home { min-height: min(860px, 100svh); }
+  .hero-home { min-height: min(860px, 100svh, 60vw); }
   .hero-home { padding-top: calc(var(--header) + 1.5rem); }
   .hero-home h1 { max-width: 23ch; font-size: clamp(3rem, 4.6vw, 4.25rem); }
   .hero-photo { left: 36%; }
@@ -494,7 +494,7 @@ p.center { margin: 2.5rem 0 0; }
   .hero-wide .hero-photo { left: 16%; }
   .hero-wide .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 26%, rgb(20 43 37 / .35) 46%, rgb(20 43 37 / 0) 68%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .hero-home .hero-photo { bottom: 0; left: 27%; height: auto; }
-  .hero-home .hero-photo img { object-position: 40% 50%; }
+  .hero-home .hero-photo img { object-position: 27% 50%; }
   .hero-home .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 22%, rgb(20 43 37 / .3) 42%, rgb(20 43 37 / 0) 58%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .hero-people { min-height: clamp(720px, 56vw, 900px); padding-top: calc(var(--header) + 1.5rem); }
   .hero-people .lead { max-width: 25rem; }

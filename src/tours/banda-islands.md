@@ -3,7 +3,7 @@ days: 7
 nights: 6
 region: moluccas
 route: Ambon, Banda Neira, Ai Island, Banda Besar
-photo: fish-school
+photo: fort-belgica
 hero: scene
 photos: nutmeg, dutch-fort, ideal-island
 pdf: 07-Days-Banda-Islands-Adventure.pdf

@@ -2245,5 +2245,17 @@
    1200,
    1493
   ]
+ },
+ "fort-belgica": {
+  "caption": "Fort Belgica and Gunung Api, Banda",
+  "alt": "Fort Belgica with its round towers above Banda Neira, with the Gunung Api volcano across the water",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

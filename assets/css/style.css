@@ -161,6 +161,8 @@ font { background: none !important; box-shadow: none !important; }
 .copy h2 { margin-bottom: 1.25rem; }
 .framed img { width: 100%; aspect-ratio: 3 / 2; border-radius: var(--radius); object-fit: cover; }
 .framed-full img { aspect-ratio: auto; }
+.split-top { gap: .5rem; }
+.photo-pair { display: grid; gap: 1.75rem; margin-top: 2rem; }
 .button-row + .framed { margin-top: 2.5rem; }
 .photo-caption { margin: .6rem 0 0; font-size: .9375rem; }
 
@@ -491,6 +493,8 @@ p.center { margin: 2.5rem 0 0; }
   .hero-scene .hero-photo { bottom: 0; left: 27%; height: auto; }
   .hero-scene .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 22%, rgb(20 43 37 / .3) 42%, rgb(20 43 37 / 0) 58%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .split { grid-template-columns: 1.1fr 1fr; gap: clamp(3rem, 6vw, 5.5rem); }
+  .split-top { grid-template-columns: 1fr 1.6fr; gap: 3rem; align-items: start; }
+  .photo-pair { grid-template-columns: 1.2fr 1.86fr; margin-top: 3rem; } /* the two photo ratios, for equal heights */
   .row { grid-template-columns: 1.15fr 1fr; gap: 4rem; }
   .row:nth-child(even) { grid-template-columns: 1fr 1.15fr; }
   .row:nth-child(even) picture { order: 1; }

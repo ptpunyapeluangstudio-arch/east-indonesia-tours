@@ -460,6 +460,7 @@ p.center { margin: 2.5rem 0 0; }
   .mosaic img { aspect-ratio: auto; }
   .mosaic .big { grid-column: span 2; grid-row: span 2; }
   .mosaic .wide { grid-column: span 2; }
+  .mosaic .wide.face-high img { object-position: 50% 18%; } /* keeps the head in the low, wide place */
   .tour-photos { grid-template-columns: 1.45fr 1fr 1fr; height: 240px; }
   .tour-photos:not(:has(li:nth-child(3))) { grid-template-columns: 1fr 1fr; }
   .tour-photos img { aspect-ratio: auto; }

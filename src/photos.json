@@ -2257,5 +2257,39 @@
    1200,
    1493
   ]
+ },
+ "banda-schooner": {
+  "caption": "Sailing ship at anchor, Banda",
+  "alt": "White two-masted sailing ship moored along a green shore with red-roofed houses",
+  "w": 1451,
+  "h": 967,
+  "widths": [
+   400,
+   800,
+   1200,
+   1451
+  ]
+ },
+ "gunung-api": {
+  "caption": "Gunung Api seen from Banda Neira",
+  "alt": "Green volcano rising from the sea opposite a small harbour town with a large passenger ship at the quay",
+  "w": 1200,
+  "h": 675,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ },
+ "banda-house": {
+  "caption": "Colonial house, Banda Neira",
+  "alt": "White colonial house with a wide columned veranda and green shutters among palm trees",
+  "w": 1200,
+  "h": 675,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
  }
 }

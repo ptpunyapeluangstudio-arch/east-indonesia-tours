@@ -2199,5 +2199,16 @@
    1200,
    1600
   ]
+ },
+ "east-collage": {
+  "caption": "Collage of East Indonesia",
+  "alt": "Collage of East Indonesia: Dayak elder in a beaded hat, Toraja houses, an orangutan, tropical fruit and a wooden jetty over clear water",
+  "w": 1200,
+  "h": 675,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
  }
 }

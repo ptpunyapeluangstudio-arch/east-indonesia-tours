@@ -2105,5 +2105,17 @@
    800,
    960
   ]
+ },
+ "sunset-jetty": {
+  "caption": "Sunset over the jetty",
+  "alt": "Sandy beach and a long wooden jetty with thatched pavilions at sunset over a calm sea",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

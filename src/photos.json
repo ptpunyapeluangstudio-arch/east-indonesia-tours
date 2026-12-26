@@ -2325,5 +2325,29 @@
    800,
    1143
   ]
+ },
+ "tempe-aerial": {
+  "caption": "Floating village from above, Lake Tempe",
+  "alt": "Floating wooden houses and a longboat on a wide lake at sunset, seen from above",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
+ },
+ "mosque-aerial": {
+  "caption": "99 Domes Mosque from above, Makassar",
+  "alt": "Orange and white mosque with many domes on the waterfront of Makassar at sunset, seen from above",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

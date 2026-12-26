@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '43'  # raise after every change to the CSS, JS or icons
+VERSION = '44'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -85,7 +85,11 @@ def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
             f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"])}" {loading}></picture>')
 
 
-def figure(name, css='', sizes='(min-width: 900px) 390px, (min-width: 640px) 46vw, 92vw'):
+def figure(name, css='', sizes=''):
+    if not sizes:  # width at which the photo fills its place in the gallery, also when it is cropped
+        width, height = (620, 430) if css == 'big' else (620, 210) if css == 'wide' else (300, 210)
+        width = max(width, round(height * PHOTOS[name]['w'] / PHOTOS[name]['h']))
+        sizes = f'(min-width: 900px) {width}px, (min-width: 640px) 46vw, 92vw'
     if css == 'wide' and PHOTOS[name].get('face_high'):
         css = 'wide face-high'
     css = f' class="{css}"' if css else ''

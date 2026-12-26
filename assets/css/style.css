@@ -560,6 +560,11 @@ p.center { margin: 2.5rem 0 0; }
   *, *::before { animation: none !important; transition: none !important; }
 }
 
+@media (min-width: 900px) and (max-width: 1299px) { /* less room: keep the text beside the subject of the photo */
+  .hero-scene .hero-photo { left: 40%; }
+  .hero-scene .lead { max-width: 25rem; }
+}
+
 @media print {
   .site-header, .site-footer, .no-print, .contact-bar, .consent, .hero-photo, .hero .button-row, .tour-side, .crumbs, .skip-link { display: none !important; }
   * { background: none !important; color: #000 !important; }

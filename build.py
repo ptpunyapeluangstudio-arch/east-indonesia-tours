@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '33'  # raise after every change to the CSS, JS or icons
+VERSION = '34'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -86,6 +86,8 @@ def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
 
 
 def figure(name, css='', sizes='(min-width: 900px) 390px, (min-width: 640px) 46vw, 92vw'):
+    if css == 'wide' and PHOTOS[name].get('face_high'):
+        css = 'wide face-high'
     css = f' class="{css}"' if css else ''
     return f'<li{css}><figure>{photo(name, sizes)}<figcaption>{escape(PHOTOS[name]["caption"])}</figcaption></figure></li>\n'
 

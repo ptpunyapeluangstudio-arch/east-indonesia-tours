@@ -328,7 +328,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "face_high": true
  },
  "sentarum": {
   "caption": "Floating village, Lake Sentarum",
@@ -368,7 +369,8 @@
   "widths": [
    400,
    800
-  ]
+  ],
+  "face_high": true
  },
  "samboja": {
   "caption": "Orangutan forest, Samboja",
@@ -1157,7 +1159,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "istiqlal": {
   "caption": "Visiting the Istiqlal Mosque, Jakarta",
@@ -1454,7 +1457,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "proboscis-male": {
   "caption": "Proboscis monkey at rest",
@@ -1498,7 +1502,8 @@
    400,
    800,
    1200
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-young": {
   "caption": "Young orangutan in the trees",
@@ -1509,7 +1514,8 @@
    400,
    800,
    1150
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-platform": {
   "caption": "Feeding time for the orangutans",
@@ -1521,7 +1527,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-banana": {
   "caption": "Snack time",
@@ -1554,7 +1561,8 @@
    400,
    800,
    1150
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-family": {
   "caption": "Mother on the move with her baby",
@@ -1566,7 +1574,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-taste": {
   "caption": "A careful taste",
@@ -1578,7 +1587,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-lunch": {
   "caption": "Lunch in the forest",
@@ -1590,7 +1600,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "orangutan-male": {
   "caption": "Face to face with a male",
@@ -1602,7 +1613,8 @@
    800,
    1200,
    1600
-  ]
+  ],
+  "face_high": true
  },
  "coral-table": {
   "caption": "Table coral",
@@ -2109,6 +2121,76 @@
  "sunset-jetty": {
   "caption": "Sunset over the jetty",
   "alt": "Sandy beach and a long wooden jetty with thatched pavilions at sunset over a calm sea",
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "fruit-market": {
+  "caption": "Fruit seller at the market",
+  "alt": "Smiling market seller sitting behind bananas, papaya and mangoes",
+  "w": 768,
+  "h": 512,
+  "widths": [
+   400,
+   768
+  ],
+  "soft": true,
+  "face_high": true
+ },
+ "beach-walk": {
+  "caption": "A quiet walk along the beach",
+  "alt": "Traveller walking barefoot along a white beach beside clear turquoise water",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   400,
+   800,
+   1152
+  ]
+ },
+ "orangutan-waterside": {
+  "caption": "Orangutan at the waterside",
+  "alt": "Orangutan standing at the edge of the water, holding on to a branch",
+  "w": 950,
+  "h": 633,
+  "widths": [
+   400,
+   800,
+   950
+  ]
+ },
+ "dayak-elder": {
+  "caption": "Dayak elder in a beaded hat",
+  "alt": "Elderly Dayak person with a colourful beaded hat, bead necklaces and long earlobes",
+  "w": 1024,
+  "h": 682,
+  "widths": [
+   400,
+   800,
+   1024
+  ],
+  "face_high": true
+ },
+ "dayak-smile": {
+  "caption": "A warm smile in a Dayak village",
+  "alt": "Laughing elderly Dayak person with a beaded hat and long earlobes",
+  "w": 1024,
+  "h": 682,
+  "widths": [
+   400,
+   800,
+   1024
+  ],
+  "face_high": true
+ },
+ "clear-bay": {
+  "caption": "Clear water in a quiet bay",
+  "alt": "Green hills, palm trees and a small beach along a bay with clear water and coral",
   "w": 1600,
   "h": 900,
   "widths": [

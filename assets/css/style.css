@@ -146,9 +146,9 @@ font { background: none !important; box-shadow: none !important; }
 .hero-people .hero-photo { top: 64px; bottom: auto; height: max(410px, 62vw); }
 .hero-people .hero-photo img { object-position: 100% 0; }
 .hero-people .hero-photo::after { background: linear-gradient(var(--rainforest), rgb(20 43 37 / 0) 16%, rgb(20 43 37 / 0) 45%, rgb(20 43 37 / .8) 72%, var(--rainforest) 98%); }
-.hero-scene { padding-top: max(290px, 45vw); }
+.hero-scene { padding-top: max(325px, 51vw); }
 .hero-scene .hero-photo { bottom: auto; height: max(400px, 62vw); }
-.hero-scene .hero-photo::after { background: linear-gradient(rgb(13 31 26 / .6), rgb(13 31 26 / 0) 30%, rgb(20 43 37 / 0) 58%, rgb(20 43 37 / .8) 80%, var(--rainforest) 98%); }
+.hero-scene .hero-photo::after { background: linear-gradient(rgb(13 31 26 / .6), rgb(13 31 26 / 0) 30%, rgb(20 43 37 / 0) 68%, rgb(20 43 37 / .8) 86%, var(--rainforest) 99%); }
 
 .trust { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.25rem; margin: 0; padding-block: 2rem; }
 .trust div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-left: 1rem; border-left: 2px solid var(--gold); }

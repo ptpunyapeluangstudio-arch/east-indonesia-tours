@@ -2221,5 +2221,17 @@
    800,
    1120
   ]
+ },
+ "valley-drive": {
+  "caption": "By 4WD through the grasslands",
+  "alt": "Travellers standing in the back of a white 4WD on a track through tall grass, with green mountains behind",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

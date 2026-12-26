@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '36'  # raise after every change to the CSS, JS or icons
+VERSION = '37'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -224,6 +224,8 @@ def hero(page, trail, actions=''):
     "hero: scene" does the same for something in the middle of the photo, such as a ship."""
     wide = PHOTOS[page['photo']]['widths'][-1] >= 1200
     sizes = '100vw' if wide else '(min-width: 900px) 62vw, 100vw'
+    if page.get('hero') == 'scene':  # taller than wide on a phone, so the photo is scaled up
+        sizes = '(min-width: 900px) 73vw, 170vw'
     return f'''<section class="hero{' hero-wide' if wide else ''}{' hero-' + page['hero'] if page.get('hero') else ''}">
   {photo(page['photo'], sizes, 'hero-photo', eager=True)}
   <div class="container hero-copy">

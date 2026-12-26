@@ -171,6 +171,11 @@ font { background: none !important; box-shadow: none !important; }
 .band .hero-photo::after { background: linear-gradient(rgb(20 43 37 / .1) 20%, rgb(13 31 26 / .92) 88%); }
 .band h2 { max-width: 34ch; margin-bottom: 1rem; }
 .band .lead { max-width: 40rem; }
+/* The boat stays in view: above the text on a phone, beside it on a wide screen */
+.band-outrigger-sunset { padding-top: max(335px, 48vw); background: var(--rainforest); }
+.band-outrigger-sunset .hero-photo { bottom: auto; height: max(400px, 56vw); }
+.band-outrigger-sunset .hero-photo img { object-position: 64% 50%; }
+.band-outrigger-sunset .hero-photo::after { background: linear-gradient(rgb(20 43 37 / 0) 66%, rgb(20 43 37 / .8) 86%, var(--rainforest) 99%); }
 
 /* ---------- Destinations ---------- */
 .panels { display: grid; gap: .75rem; }
@@ -481,6 +486,11 @@ p.center { margin: 2.5rem 0 0; }
   .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .6) 26%, rgb(20 43 37 / 0) 56%), linear-gradient(rgb(13 31 26 / .55), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 78%, var(--rainforest)); }
   .hero .crumbs, .hero h1, .hero .lead { position: relative; }
   .band .hero-photo { left: 0; }
+  .band-outrigger-sunset { align-items: center; padding-top: 3rem; }
+  .band-outrigger-sunset .hero-photo { bottom: 0; left: 24%; height: auto; }
+  .band-outrigger-sunset .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .7) 20%, rgb(20 43 37 / 0) 48%); }
+  .band-outrigger-sunset h2 { max-width: 20ch; }
+  .band-outrigger-sunset .lead { max-width: 27rem; }
   .hero-wide .hero-photo { left: 16%; }
   .hero-wide .hero-photo::after { background: linear-gradient(90deg, var(--rainforest), rgb(20 43 37 / .72) 26%, rgb(20 43 37 / .35) 46%, rgb(20 43 37 / 0) 68%), linear-gradient(rgb(13 31 26 / .5), rgb(13 31 26 / 0) 22%, rgb(20 43 37 / 0) 76%, var(--rainforest)); }
   .hero-home .hero-photo { bottom: 0; left: 27%; height: auto; }

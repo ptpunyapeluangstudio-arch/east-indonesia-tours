@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '37'  # raise after every change to the CSS, JS or icons
+VERSION = '38'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -443,7 +443,7 @@ LAYOUT = (SRC / 'layout.html').read_text()
 WRITTEN = []
 
 
-def write(url, title, description, body, data=(), photo_name='boat-sunset', filename='index.html'):
+def write(url, title, description, body, data=(), photo_name='outrigger-sunset', filename='index.html'):
     if 'East Indonesia Tours' not in title and len(title) <= 38:
         title += ' | East Indonesia Tours'
     graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1) if data else ''
@@ -484,7 +484,7 @@ def content_page(path):
         data.append({'@type': 'Article', 'headline': page['title'], 'datePublished': page['published'],
                      'url': SITE + url, 'image': f"{SITE}/assets/img/og/{page['photo']}.jpg", 'author': {'@id': f'{SITE}/#organization'}, 'publisher': {'@id': f'{SITE}/#organization'}})
     write(url, page.get('seo_title', page['title']), page['description'], body, data,
-          page.get('photo', 'boat-sunset'), page.get('filename', 'index.html'))
+          page.get('photo', 'outrigger-sunset'), page.get('filename', 'index.html'))
 
 
 def main():

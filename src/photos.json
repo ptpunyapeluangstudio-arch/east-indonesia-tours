@@ -2233,5 +2233,17 @@
    1200,
    1493
   ]
+ },
+ "outrigger-sunset": {
+  "caption": "Outrigger boat at sunset",
+  "alt": "Outrigger boat crossing a calm sea at sunset, with a forested headland behind",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

@@ -3,7 +3,8 @@ days: 4
 nights: 3
 region: papua
 route: Nabire, Sowa, Cenderawasih Bay
-photo: papua-island
+photo: whale-sharks-swim
+hero: scene
 photos: papua-guesthouse, papua-rainforest, snorkelling
 pdf: Nabire-Tour-4-Days-3-Nights.pdf
 summary: Swim with gentle giants in Cenderawasih Bay and stay with a Papuan family.

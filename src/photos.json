@@ -2314,5 +2314,16 @@
    800,
    1200
   ]
+ },
+ "whale-sharks-swim": {
+  "caption": "Snorkelling among whale sharks",
+  "alt": "Snorkeller under water beside three whale sharks and small striped fish in clear blue water",
+  "w": 1143,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1143
+  ]
  }
 }

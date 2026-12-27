@@ -1,0 +1,93 @@
+# Written by hostinger.py. Do not edit here.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Never show repository files
+RewriteRule ^\.git - [R=404,L]
+
+# Addresses of the previous WordPress site
+RewriteRule ^home/?$ https://eastindonesiatours.com/ [R=301,L]
+RewriteRule ^island\-destinations/?$ https://eastindonesiatours.com/destinations/ [R=301,L]
+RewriteRule ^island\-destination/?$ https://eastindonesiatours.com/destinations/ [R=301,L]
+RewriteRule ^island\-combination/?$ https://eastindonesiatours.com/island-combinations/ [R=301,L]
+RewriteRule ^know\-us\-more/?$ https://eastindonesiatours.com/about/ [R=301,L]
+RewriteRule ^contact\-us\-now/?$ https://eastindonesiatours.com/contact/ [R=301,L]
+RewriteRule ^breaking\-news/?$ https://eastindonesiatours.com/travel-info/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Selayar\-Island\-7\-Days\-Tour\-1\.pdf/?$ https://eastindonesiatours.com/tours/selayar-island/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/SUMATRA\-JAWA\-SULAWESI\-TOURS\-1\.pdf/?$ https://eastindonesiatours.com/tours/sumatra-java-sulawesi/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/07\-Days\-Banda\-Islands\-Adventure\.pdf/?$ https://eastindonesiatours.com/tours/banda-islands/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/15\-Days\-Borneo\-Muller\-Expedition\.pdf/?$ https://eastindonesiatours.com/tours/muller-expedition/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/4\-Days\-Derawan\-island\.pdf/?$ https://eastindonesiatours.com/tours/derawan-archipelago/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/6\-Days\-Best\-of\-North\-Moluccas\.pdf/?$ https://eastindonesiatours.com/tours/north-moluccas/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/6\-Days\-Manusela\-Rainforest\-Expedition\.pdf/?$ https://eastindonesiatours.com/tours/manusela-expedition/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/7\-DAYS\-MAHAKAM\-RIVER\-TOUR\.pdf/?$ https://eastindonesiatours.com/tours/mahakam-river/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/7\-DAYS\-SERAM\-SAPARUA\-EXPERIENCE\-TOURS\.pdf/?$ https://eastindonesiatours.com/tours/seram-saparua/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/BEST\-ORANGUTAN\-EXPERIENCE\-4\-DAYS\.pdf/?$ https://eastindonesiatours.com/tours/orangutan-experience/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Best\-of\-Kalimantan\-23\-Days\.pdf/?$ https://eastindonesiatours.com/tours/best-of-kalimantan/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Best\-of\-South\-Central\-kalimantan\-14\-Days\.pdf/?$ https://eastindonesiatours.com/tours/south-central-kalimantan/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Makassar\-Tours\-3\-Days\-2\.pdf/?$ https://eastindonesiatours.com/tours/makassar-rammang-rammang/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Moluccas\-13\-days\-Tours\-1\.pdf/?$ https://eastindonesiatours.com/tours/moluccas-experience/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Moluccas\-Tour\-25\-Days\-1\.pdf/?$ https://eastindonesiatours.com/tours/moluccas-complete/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Selayar\-Island\-7\-Days\-Tour\.pdf/?$ https://eastindonesiatours.com/tours/selayar-island/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/South\-Sulawesi\-Tour\-8\-Days\.pdf/?$ https://eastindonesiatours.com/tours/south-sulawesi/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Sulawesi\-Tour\-26\-Days\.pdf/?$ https://eastindonesiatours.com/tours/best-of-sulawesi/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Toraja\-4\-Days\-3\-Nights\.pdf/?$ https://eastindonesiatours.com/tours/toraja-tour/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2020/06/Trans\-Sulawesi\-Overland\-Tour\-20\-Days\.pdf/?$ https://eastindonesiatours.com/tours/trans-sulawesi/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/23\-Days\-Best\-of\-east\-Indonesia\.pdf/?$ https://eastindonesiatours.com/tours/kalimantan-sulawesi-moluccas/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/BEST\-OF\-MAHAKAM\-RIVER\-SOUTH\-NORTH\-SULAWESI\.pdf/?$ https://eastindonesiatours.com/tours/mahakam-sulawesi/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/BEST\-OF\-RAJA\-AMPAT\-5\-DAYS\.pdf/?$ https://eastindonesiatours.com/tours/raja-ampat/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Baliem\-Valley\-trekking\-6\-Days\.pdf/?$ https://eastindonesiatours.com/tours/baliem-valley/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Best\-of\-Bali\-Java\-Tours\-25\-Days\.pdf/?$ https://eastindonesiatours.com/tours/bali-java/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Best\-of\-East\-Indonesia\-Tours\-23\-Days\.pdf/?$ https://eastindonesiatours.com/tours/best-of-east-indonesia/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Kalimantan\-Sulawesi\-Bali\-Best\-Option\-25\-Days\.pdf/?$ https://eastindonesiatours.com/tours/kalimantan-sulawesi-bali/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Monokwari\-Arfak\-Trekking\.pdf/?$ https://eastindonesiatours.com/tours/arfak-mountains/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Nabire\-Tour\-4\-Days\-3\-Nights\.pdf/?$ https://eastindonesiatours.com/tours/nabire-whale-sharks/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Papua\-Korowai\-Tribe\.pdf/?$ https://eastindonesiatours.com/tours/korowai/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Sorong\-Rainforest\-bird\-watching\.pdf/?$ https://eastindonesiatours.com/tours/sorong-birdwatching/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Sulawesi\-Baliem\-Tour\-20\-Days\.pdf/?$ https://eastindonesiatours.com/tours/sulawesi-baliem/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Sulawesi\-Flores\-23\-days\.pdf/?$ https://eastindonesiatours.com/tours/sulawesi-flores/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Sulawesi\-Moluccas\-Best\-Combination\-30\-Days\.pdf/?$ https://eastindonesiatours.com/tours/sulawesi-moluccas/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/Tour\-Makassar\-Toraja\-7\-Days\.pdf/?$ https://eastindonesiatours.com/tours/makassar-toraja/ [R=301,L]
+RewriteRule ^wp\-content/uploads/2022/08/SUMATRA\-JAWA\-SULAWESI\-TOURS\.pdf/?$ https://eastindonesiatours.com/tours/sumatra-java-sulawesi/ [R=301,L]
+
+# Page addresses end with a slash
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*[^/])$ https://eastindonesiatours.com/$1/ [R=301,L,NE]
+
+# One address for the site: https, without www
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://eastindonesiatours.com/$1 [R=301,L,NE]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://eastindonesiatours.com/$1 [R=301,L,NE]
+</IfModule>
+
+AddType image/avif .avif
+AddType image/webp .webp
+AddType font/woff2 .woff2
+AddDefaultCharset utf-8
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+
+# Pages are checked on every visit, so updates show up straight away.
+# CSS and JavaScript have a version number in their address and can stay for a year.
+<IfModule mod_headers.c>
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+<FilesMatch "\.(html|xml|txt)$">
+Header set Cache-Control "public, max-age=0, must-revalidate"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=31536000"
+</FilesMatch>
+<FilesMatch "\.(avif|webp|jpg|png|svg|ico|woff2)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+</IfModule>

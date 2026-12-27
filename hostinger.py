@@ -14,7 +14,7 @@ ROOT = Path(__file__).parent
 DOMAIN = 'eastindonesiatours.com'
 
 HTACCESS = r'''# Written by hostinger.py. Do not edit here.
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
 Options -Indexes
 
@@ -38,6 +38,15 @@ RewriteCond %{{HTTPS}} !=on
 RewriteCond %{{HTTP:X-Forwarded-Proto}} !=https
 RewriteCond %{{REQUEST_URI}} !^/\.well-known/
 RewriteRule ^(.*)$ https://{domain}/$1 [R=301,L,NE]
+
+# The inner files of the dashboard are not for visitors
+RewriteRule ^admin/(lib|views|data|config\.example\.php)(/|$) - [F,L]
+
+# Pages that the dashboard can change. admin/page.php gives the finished page, with the changes in it
+RewriteRule ^((travel-info|gallery)/|sitemap\.xml)?$ admin/page.php [L]
+RewriteCond %{{REQUEST_FILENAME}} !-d
+RewriteRule ^travel-info/[a-z0-9-]+/$ admin/page.php [L]
+RewriteRule ^media/[a-z0-9-]+\.(avif|webp|jpg)$ admin/media.php [L]
 </IfModule>
 
 AddType image/avif .avif
@@ -68,6 +77,7 @@ Header set Cache-Control "public, max-age=2592000"
 
 out = Path(sys.argv[1])
 shutil.copytree(ROOT / 'public', out, dirs_exist_ok=True, ignore=shutil.ignore_patterns('_headers', '_redirects'))
+shutil.copytree(ROOT / 'admin', out / 'admin', dirs_exist_ok=True)
 
 rules = []
 for line in (ROOT / 'public/_redirects').read_text().splitlines():

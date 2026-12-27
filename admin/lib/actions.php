@@ -10,7 +10,7 @@ function article(int $id): ?array
 
 function photo_json(array $photo): array
 {
-    return ['id' => (int) $photo['id'], 'name' => $photo['name'], 'title' => $photo['title'], 'alt' => $photo['alt'],
+    return ['id' => (int) $photo['id'], 'ref' => "up:{$photo['name']}", 'title' => $photo['title'], 'alt' => $photo['alt'],
         'w' => (int) $photo['w'], 'h' => (int) $photo['h'], 'thumb' => thumb($photo)];
 }
 
@@ -84,6 +84,25 @@ function run_action(string $action, array $in): array
             q('DELETE FROM eit_gallery WHERE id = ? AND photo_id IS NOT NULL', [$id]);
             site_changed();
             return ['saved' => true];
+
+        case 'site-photos':
+            return ['photos' => array_map(fn($name, $p) => ['id' => $name, 'ref' => (string) $name, 'title' => $p['caption'], 'alt' => $p['alt'], 'w' => $p['w'],
+                'thumb' => "/assets/img/photos/$name-{$p['widths'][0]}.webp"], array_keys(site_data('photos')), array_values(site_data('photos')))];
+
+        case 'item-save':
+            return save_item($in, $user['name']);
+
+        case 'item-discard':
+            return discard_draft($in);
+
+        case 'tour-hide':
+            return hide_tour($in);
+
+        case 'tour-delete':
+            return delete_tour($in);
+
+        case 'logo-add':
+            return ['logo' => add_logo($_FILES['photo'] ?? [])];
 
         case 'password':
             check_attempts("user:{$user['id']}");

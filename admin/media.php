@@ -4,9 +4,9 @@ declare(strict_types=1);
 require __DIR__ . '/lib/core.php';
 
 $name = basename(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '');
-$types = ['webp' => 'image/webp', 'avif' => 'image/avif', 'jpg' => 'image/jpeg'];
+$types = ['png' => 'image/png', 'webp' => 'image/webp', 'avif' => 'image/avif', 'jpg' => 'image/jpeg'];
 $file = private_dir() . "/eit-data/photos/$name";
-if (!preg_match('/^[a-z0-9-]+\.(webp|avif|jpg)$/', $name, $m) || !is_file($file)) {
+if (!preg_match('/^[a-z0-9-]+\.(webp|avif|jpg|png)$/', $name, $m) || !is_file($file)) {
     http_response_code(404);
     exit;
 }

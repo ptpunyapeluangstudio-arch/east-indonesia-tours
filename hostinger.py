@@ -15,7 +15,7 @@ DOMAIN = 'eastindonesiatours.com'
 
 HTACCESS = r'''# Written by hostinger.py. Do not edit here.
 DirectoryIndex index.html index.php
-ErrorDocument 404 /404.html
+ErrorDocument 404 /admin/page.php
 Options -Indexes
 
 <IfModule mod_rewrite.c>
@@ -42,11 +42,10 @@ RewriteRule ^(.*)$ https://{domain}/$1 [R=301,L,NE]
 # The inner files of the dashboard are not for visitors
 RewriteRule ^admin/(lib|views|data|config\.example\.php)(/|$) - [F,L]
 
-# Pages that the dashboard can change. admin/page.php gives the finished page, with the changes in it
-RewriteRule ^((travel-info|gallery)/|sitemap\.xml)?$ admin/page.php [L]
-RewriteCond %{{REQUEST_FILENAME}} !-d
-RewriteRule ^travel-info/[a-z0-9-]+/$ admin/page.php [L]
-RewriteRule ^media/[a-z0-9-]+\.(avif|webp|jpg)$ admin/media.php [L]
+# admin/page.php gives the finished pages, with the changes of the dashboard in them
+RewriteRule ^(({pages})/|(tours|travel-info)/[a-z0-9-]+/|sitemap\.xml)?$ admin/page.php [L]
+RewriteRule ^((tours|travel-info)/[a-z0-9-]+)$ https://{domain}/$1/ [R=301,L]
+RewriteRule ^media/[a-z0-9-]+\.(avif|webp|jpg|png)$ admin/media.php [L]
 </IfModule>
 
 AddType image/avif .avif
@@ -84,5 +83,7 @@ for line in (ROOT / 'public/_redirects').read_text().splitlines():
     if line.startswith('/') and '*' not in line:
         old, target = line.split()[:2]
         rules.append(f"RewriteRule ^{re.escape(old.strip('/'))}/?$ https://{DOMAIN}{target} [R=301,L]")
-(out / '.htaccess').write_text(HTACCESS.format(domain=DOMAIN, redirects='\n'.join(rules)))
+# Every page, except the tours and articles, which have a rule of their own
+pages = sorted(str(p.parent.relative_to(ROOT / 'public')) for p in (ROOT / 'public').rglob('index.html') if p.parent.parent.name not in ('tours', 'travel-info') and p.parent != ROOT / 'public')
+(out / '.htaccess').write_text(HTACCESS.format(domain=DOMAIN, redirects='\n'.join(rules), pages='|'.join(pages)))
 print(f'{len(rules)} old addresses forwarded')

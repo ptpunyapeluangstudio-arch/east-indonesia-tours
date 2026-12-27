@@ -22,7 +22,7 @@ After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visito
 
 ## Dashboard
 
-`admin/` is a small PHP and MySQL dashboard at https://eastindonesiatours.com/admin/ for articles, photos and the gallery. It is part of the Hostinger version only, not of the GitHub Pages demo. There is no build step and nothing to install besides PHP 8.1.
+`admin/` is a small PHP and MySQL dashboard at https://eastindonesiatours.com/admin/ for tours, articles, photos, the gallery, the logo and the contact details. It is part of the Hostinger version only, not of the GitHub Pages demo. There is no build step and nothing to install besides PHP 8.1.
 
 Set up once in hPanel:
 
@@ -32,10 +32,12 @@ Set up once in hPanel:
 
 How it works:
 
-- Articles and gallery order are in the database, uploaded photos in `eit-data/` next to `public_html`, so a new deploy does not touch them. Back up both
-- `.htaccess` sends home, travel info, gallery, sitemap, articles and `/media/` through `admin/page.php` and `admin/media.php`. These fill in the `<!--articles 3-->` and `<!--gallery name-->` marks of the built pages and keep the result in `eit-data/cache/`. Without settings or database visitors get the page as built
-- `build.py` writes `admin/data/`: the article page and the list of gallery photos. A photo added to `src/pages/gallery.html` appears in the dashboard by itself
-- `picture()`, `mosaic()` and `card()` in `admin/lib/site.php` write the same HTML as `build.py`. Change both together
+- Everything that is changed is in the database, uploaded photos in `eit-data/` next to `public_html`, so a new deploy does not touch them. Back up both
+- `.htaccess` sends every page through `admin/page.php`, which fills in the marks of the built pages (`<!--articles 3-->`, `<!--gallery name-->`, `<!--tours region-->`, `<!--picked ...-->`, `<!--count-->`) and keeps the result in `eit-data/cache/`. Without settings or database visitors get the page as built
+- Tours: a tour that was changed in the dashboard replaces the one in `src/tours/`. The others still come from there. "Versi asli website" in the dashboard brings a tour back to the version in `src/tours/`
+- Settings: the standard name, logo and contact details in the built pages are swapped for the new ones, see `admin/lib/settings.php`. When you change them in `src/`, change `DEFAULT_SETTINGS` too
+- `build.py` writes `admin/data/`: the pages around articles and tours, and the lists of tours, photos and places
+- `admin/lib/site.php`, `tours.php` and `maps.php` write the same HTML as `build.py` and `maps.py`. Change both together and run `python3 build.py && php check.php`, which compares all tours
 - The guides on Toraja and adventure travel are designed pages in `src/pages/` and are not in the dashboard
 
 ## Add a tour

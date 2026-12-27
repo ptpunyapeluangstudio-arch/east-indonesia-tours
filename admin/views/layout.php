@@ -21,7 +21,7 @@ $icon = fn($name) => '<svg class="icon" aria-hidden="true"><use href="/admin/ico
   <a class="brand" href="/admin/"><img src="/assets/img/logo-bird.webp" width="44" height="44" alt=""><span>East Indonesia Tours <small>Dashboard</small></span></a>
   <nav aria-label="Menu utama">
     <?php foreach ($pages as $key => $name): ?>
-    <a href="/admin/<?= $key === 'home' ? '' : "?p=$key" ?>"<?= $page === $key || ($page === 'article' && $key === 'articles') ? ' aria-current="page"' : '' ?>><?= $icon($key) ?> <?= h($name) ?></a>
+    <a href="/admin/<?= $key === 'home' ? '' : "?p=$key" ?>"<?= $page === $key || $page . 's' === $key ? ' aria-current="page"' : '' ?>><?= $icon($key) ?> <?= h($name) ?></a>
     <?php endforeach ?>
   </nav>
   <div class="side-end">

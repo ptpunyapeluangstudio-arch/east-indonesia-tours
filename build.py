@@ -144,12 +144,13 @@ def tour_card(tour):
 '''
 
 
+# The comments show the dashboard where the tours are, see fill_page() in admin/lib/site.php
 def region_tours(region):
-    return ''.join(tour_card(t) for t in TOURS if t['region'] == region)
+    return f'<!--tours {region}-->\n' + ''.join(tour_card(t) for t in TOURS if t['region'] == region) + '<!--/tours-->'
 
 
 def picked_tours(slugs):
-    return ''.join(tour_card(TOUR[s]) for s in slugs.split())
+    return f'<!--picked {slugs}-->\n' + ''.join(tour_card(TOUR[s]) for s in slugs.split()) + '<!--/picked-->'
 
 
 def article_card(url, name, title, text):
@@ -204,7 +205,7 @@ COMPONENTS = {
     'picked_tours': picked_tours,
     'island_map': maps.island_map,
     'region_map': maps.region_map,
-    'tour_count': lambda _: str(len(TOURS)),
+    'tour_count': lambda _: f'<!--count-->{len(TOURS)}<!--/count-->',
     'whatsapp': lambda text: WHATSAPP + (f'?text={quote(text)}' if text else ''),
 }
 
@@ -508,16 +509,32 @@ def gallery_data():
     menu = dict(re.findall(r'<a href="#(\w+)">(.*?)</a>', page))
     sections = {key: {'title': menu[key], 'photos': names.split()}
                 for key, names in re.findall(r'<!--gallery (\w+)-->\s*\{\{figures ([^}]*)\}\}', page)}
-    used = sorted({name for section in sections.values() for name in section['photos']})
-    (ADMIN / 'gallery.json').write_text(json.dumps({'sections': sections, 'photos': {n: PHOTOS[n] for n in used}}, ensure_ascii=False, indent=1))
+    save_data('gallery', {'sections': sections})
+
+
+def save_data(name, data):
+    (ADMIN / f'{name}.json').write_text(json.dumps(data, ensure_ascii=False, indent=None if name == 'land' else 1))
+
+
+def tour_data():
+    """All tours, with the page around a tour, for the dashboard."""
+    keys = ('title', 'region', 'islands', 'route', 'photo', 'photos', 'summary', 'intro', 'highlights', 'transport', 'stays', 'included', 'itinerary', 'difficulty', 'season')
+    save_data('tours', {t['slug']: {**{key: t[key] for key in keys}, 'days': int(t['days']), 'nights': int(t['nights']),
+                                    'note': t.get('note', ''), 'hero': t.get('hero', ''), 'faq': [t['faq']]} for t in TOURS})
+    for name, data in (('places', maps.PLACES), ('land', maps.LAND), ('photos', PHOTOS), ('site', {'version': VERSION, 'tour_count': len(TOURS)})):
+        save_data(name, data)
+    write('/tours/eit-slug/', 'EIT-SEO-TITLE', 'EIT-SUMMARY', 'EIT-BODY', ['EIT-DATA'], 'eit-photo', '../admin/data/shell.html')
+    shell = ADMIN / 'shell.html'
+    shell.write_text(re.sub(r'(<script type="application/ld\+json">\n).*?(\n</script>)', r'\1EIT-DATA\2', shell.read_text(), flags=re.S))
 
 
 def main():
     for path in sorted((SRC / 'pages').glob('*.html')):
         content_page(*read_fields(path.read_text()))
     ADMIN.mkdir(exist_ok=True)
-    article_template()
     gallery_data()
+    tour_data()
+    article_template()
     for tour in TOURS:
         tour_page(tour)
 

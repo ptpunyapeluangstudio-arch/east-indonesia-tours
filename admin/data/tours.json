@@ -1,0 +1,4720 @@
+{
+ "makassar-rammang-rammang": {
+  "title": "Makassar & Rammang-Rammang",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Maros",
+   "Pute River"
+  ],
+  "photo": "rammang",
+  "photos": [
+   "rammang-house",
+   "pinisi-harbour",
+   "ricefields"
+  ],
+  "summary": "A short break with city sights, a river trip between limestone towers and prehistoric caves.",
+  "intro": "Ideal as a stopover or a first taste of Sulawesi. You see the harbour and the Dutch fort in Makassar, then spend a full day in one of the most photogenic karst landscapes in Indonesia.",
+  "highlights": [
+   "Traditional ships at Paotere harbour",
+   "Sunset at Losari Beach",
+   "Boat trip on the Pute River",
+   "Prehistoric cave paintings",
+   "Lunch cooked by villagers"
+  ],
+  "transport": "Car with driver and a small wooden boat on the Pute River",
+  "stays": "Hotel of your choice in Makassar",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Makassar city tour",
+    "meals": "LD",
+    "stay": "Hotel of your choice",
+    "text": "From the airport we go to Paotere harbour, home of the Bugis-Makassarese sailors. After lunch, visit Fort Rotterdam and watch the sunset from the boulevard of Losari Beach. Dinner is at a seafood restaurant."
+   },
+   {
+    "day": "2",
+    "title": "Rammang-Rammang",
+    "meals": "BLD",
+    "stay": "Hotel of your choice",
+    "text": "Drive about 90 minutes to the limestone valley of Rammang-Rammang in Maros. Travel up the Pute River in a small wooden boat, looking out for birds and monkeys. Walk to a cave with prehistoric paintings, have a simple local lunch, and stroll through the Stone Garden before driving back."
+   },
+   {
+    "day": "3",
+    "title": "Shopping and departure",
+    "meals": "BL",
+    "stay": "",
+    "text": "Shop for souvenirs and gold on Jalan Somba Opu, have lunch and transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Short walks to a cave and through the Stone Garden."
+  ],
+  "season": [
+   "May to August",
+   "The rice fields between the limestone towers look their best."
+  ],
+  "days": 3,
+  "nights": 2,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Can we do Rammang-Rammang as a day trip?",
+    "Yes. The valley is about 90 minutes from Makassar, and we can arrange it as a single day."
+   ]
+  ]
+ },
+ "derawan-archipelago": {
+  "title": "Derawan Archipelago",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Berau",
+   "Derawan",
+   "Sangalaki",
+   "Kakaban",
+   "Maratua"
+  ],
+  "photo": "turtle-night",
+  "photos": [
+   "snorkelling",
+   "derawan",
+   "mahakam-boat"
+  ],
+  "summary": "Turtles, manta rays and a lake of stingless jellyfish off the coast of East Kalimantan.",
+  "intro": "A short island trip for anyone who loves the sea. You stay on Derawan and explore the neighbouring islands by speedboat.",
+  "highlights": [
+   "Green turtles nesting on the beach",
+   "Snorkelling with manta rays",
+   "The turtle hatchery on Sangalaki",
+   "Stingless jellyfish on Kakaban",
+   "Reefs around Maratua"
+  ],
+  "transport": "Van and speedboat",
+  "stays": "Three nights on Derawan Island",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Berau to Derawan",
+    "meals": "",
+    "stay": "Derawan Island",
+    "text": "We meet you at Berau airport, drive to Tanjung Batu and continue by fast boat to Derawan. In the evening, see green turtles come ashore to lay their eggs."
+   },
+   {
+    "day": "2",
+    "title": "Island hopping",
+    "meals": "B",
+    "stay": "Derawan Island",
+    "text": "Snorkel at Manta Point, then visit the turtle hatchery on Sangalaki. On Kakaban, swim among stingless jellyfish in an inland saltwater lake. Finish on the reefs near Maratua."
+   },
+   {
+    "day": "3",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Derawan Island",
+    "text": "Choose more snorkelling with your boatman. On moonless nights you may join an optional trip, about two hours by speedboat, to look for whales."
+   },
+   {
+    "day": "4",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Speedboat to Tanjung Batu and transfer by private van to Berau airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Island hopping and snorkelling. You should be comfortable in the water."
+  ],
+  "season": [
+   "March to October",
+   "Usually calmer sea and good visibility. Turtles come ashore throughout the year."
+  ],
+  "days": 4,
+  "nights": 3,
+  "note": "",
+  "hero": "scene",
+  "faq": [
+   [
+    "Can non-divers enjoy Derawan?",
+    "Yes. Turtles, stingless jellyfish and many reefs can be seen with just a mask and snorkel."
+   ]
+  ]
+ },
+ "nabire-whale-sharks": {
+  "title": "Nabire Whale Sharks",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Nabire",
+   "Sowa",
+   "Cenderawasih Bay"
+  ],
+  "photo": "whale-sharks-swim",
+  "photos": [
+   "papua-guesthouse",
+   "papua-rainforest",
+   "snorkelling"
+  ],
+  "summary": "Swim with gentle giants in Cenderawasih Bay and stay with a Papuan family.",
+  "intro": "Whale sharks can grow to 12 metres, and in Cenderawasih Bay they gather around the traditional fishing platforms, attracted by fish from the nets. You stay with a local family, so the visit benefits the community as well.",
+  "highlights": [
+   "Two trips to see the whale sharks",
+   "Traditional bagan fishing platforms",
+   "Fish barbecue on a small island",
+   "Homestay with a Papuan family",
+   "Nabire market and its noken bags"
+  ],
+  "transport": "Car, partly on a rough road, and boat",
+  "stays": "Hotel in Nabire and one night in a homestay",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Nabire",
+    "meals": "",
+    "stay": "",
+    "text": "After check-in, discover this small, friendly town. See the market where Papuan women sell their harvest and handmade noken bags, and join the locals at their favourite sunset spot."
+   },
+   {
+    "day": "2",
+    "title": "First whale shark trip",
+    "meals": "BLD",
+    "stay": "Homestay",
+    "text": "Drive three hours to Sowa, the last part on a bumpy road, and continue by boat. Approach quietly. Sometimes four sharks are seen at once. After a fish barbecue on a small island, stay with a family. Facilities are basic, with mattresses on the floor."
+   },
+   {
+    "day": "3",
+    "title": "Second trip and return",
+    "meals": "BL",
+    "stay": "Hotel in Nabire",
+    "text": "Visit the whale sharks again in the morning. Have lunch with your hosts and drive back to Nabire."
+   },
+   {
+    "day": "4",
+    "title": "Departure",
+    "meals": "",
+    "stay": "",
+    "text": "Transfer to Nabire airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "No trekking. You need to swim well and accept one night with basic facilities."
+  ],
+  "season": [
+   "June to October",
+   "Best around new moon. We plan your dates with the lunar calendar."
+  ],
+  "days": 4,
+  "nights": 3,
+  "note": "The best time is around new moon, from June to October. Whale sharks are a protected species, and we watch closely that every visit is safe and respectful.",
+  "hero": "scene",
+  "faq": [
+   [
+    "Is it safe to swim with whale sharks?",
+    "They feed on plankton and small fish and are calm around people. Your guide explains the rules: approach quietly, keep your distance and never touch them."
+   ]
+  ]
+ },
+ "orangutan-experience": {
+  "title": "Orangutan Experience",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Pangkalan Bun",
+   "Kumai",
+   "Tanjung Harapan",
+   "Camp Leakey"
+  ],
+  "photo": "orangutan",
+  "photos": [
+   "orangutan-mother",
+   "tanjung-puting",
+   "wild-orangutan"
+  ],
+  "summary": "Three nights on a private klotok houseboat to see the orangutans of Tanjung Puting.",
+  "intro": "The most comfortable way to meet orangutans. You live on a traditional klotok with a boatman, a cook and an English-speaking guide, and step ashore at the feeding stations and Camp Leakey.",
+  "highlights": [
+   "Private houseboat with shower and western toilet",
+   "Feeding times at three stations",
+   "Forest walk at Camp Leakey",
+   "Proboscis monkeys along the river",
+   "Nights on the water with the sounds of the jungle"
+  ],
+  "transport": "Houseboat (klotok) with crew, and car transfers",
+  "stays": "Three nights on board your klotok",
+  "included": [
+   "Boatman, cook and guide on board",
+   "Forest walk with a park ranger"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Pangkalan Bun to Tanjung Harapan",
+    "meals": "LD",
+    "stay": "On board",
+    "text": "We pick you up at the airport and drive to Kumai, where your klotok is waiting. Watch the afternoon feeding at Tanjung Harapan, then drift slowly along the river looking for monkeys."
+   },
+   {
+    "day": "2",
+    "title": "Pondok Tanggui and Camp Leakey",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Wake to birdsong and, with luck, the long call of a male orangutan. After breakfast, visit Pondok Tanggui, then follow a side creek to Camp Leakey. Walk in the forest with your guide and a park ranger, have lunch on board and see the rehabilitated orangutans at the feeding station."
+   },
+   {
+    "day": "3",
+    "title": "A second look",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Return to Pondok Tanggui and Tanjung Harapan for more time with the orangutans, and visit the riverside village at the edge of the national park."
+   },
+   {
+    "day": "4",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Cruise back to Kumai and transfer to Pangkalan Bun airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "You live on a boat and make short forest walks to the feeding stations."
+  ],
+  "season": [
+   "June to October",
+   "Usually drier, with easier forest paths. You can visit all year."
+  ],
+  "days": 4,
+  "nights": 3,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "How close do we get to the orangutans?",
+    "You watch them from the feeding stations and the boat, together with your guide and a park ranger. Seeing them is very likely but never guaranteed."
+   ]
+  ]
+ },
+ "sorong-birdwatching": {
+  "title": "Sorong Birdwatching",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Sorong",
+   "Klasow Valley"
+  ],
+  "photo": "papua-rainforest",
+  "photos": [
+   "trekking-papua",
+   "baliem-route",
+   "papua-guesthouse"
+  ],
+  "summary": "Three birds of paradise, hornbills and perhaps a cassowary in the lowland forest near Sorong.",
+  "intro": "The rainforest behind Sorong is easy to reach and full of life. From a small forest village you walk to the display trees of the birds of paradise with a local guide.",
+  "highlights": [
+   "Lesser bird of paradise",
+   "King bird of paradise",
+   "Twelve-wired bird of paradise",
+   "A chance to see a cassowary",
+   "Medicinal plants explained by your guide"
+  ],
+  "transport": "Four-wheel drive and walking",
+  "stays": "Two nights in a forest cabin and one in a hotel in Sorong",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Into the Klasow Valley",
+    "meals": "D",
+    "stay": "Forest cabin",
+    "text": "Drive 1.5 hours by four-wheel drive on a rough road, then walk another 1.5 hours over mostly flat ground. Listen for kingfishers, cockatoos and hornbills. In the afternoon, explore the forest and look for the cassowary."
+   },
+   {
+    "day": "2",
+    "title": "Birds of paradise",
+    "meals": "BLD",
+    "stay": "Forest cabin",
+    "text": "Before sunrise, climb for about an hour to the display tree of the lesser bird of paradise. Your guide points out plants used for medicine, hunting gear and houses. The king bird of paradise can be seen close to camp."
+   },
+   {
+    "day": "3",
+    "title": "Twelve-wired bird of paradise",
+    "meals": "BL",
+    "stay": "Hotel in Sorong",
+    "text": "Go deeper into the forest, where insects, reptiles and marsupials live too. After lunch, walk back to the road and enjoy a comfortable hotel in Sorong."
+   },
+   {
+    "day": "4",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Challenging",
+   "Walks of one to two hours in humid forest, with muddy paths and leeches after rain."
+  ],
+  "season": [
+   "June to October",
+   "Often the best months for displaying birds of paradise. We advise you for your dates."
+  ],
+  "days": 4,
+  "nights": 3,
+  "note": "You need to be fit. Paths can be muddy, with leeches after rain. Bring high waterproof boots and your own binoculars.",
+  "hero": "",
+  "faq": [
+   [
+    "Which birds of paradise live here?",
+    "The lesser, the king and the twelve-wired bird of paradise. You visit their display trees before sunrise with a local guide."
+   ]
+  ]
+ },
+ "toraja-tour": {
+  "title": "Toraja Tour",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Pare-Pare",
+   "Rantepao",
+   "Lemo",
+   "Londa",
+   "Batutumonga"
+  ],
+  "photo": "toraja",
+  "photos": [
+   "toraja-clouds",
+   "toraja-circle",
+   "tau-tau-gallery"
+  ],
+  "summary": "Cliff graves, tongkonan houses and mountain views in the Toraja highlands, by road from Makassar.",
+  "intro": "The classic short trip to the land of the ancestors. In four days you drive through Bugis country to the highlands, see the most important burial sites and villages, and walk through the rice fields with a local guide.",
+  "highlights": [
+   "Tau-tau statues and hanging graves at Lemo",
+   "The ancient cave grave of Londa",
+   "Kete Kesu, one of the oldest Torajan villages",
+   "Views over Rantepao from Batutumonga",
+   "A two-hour walk through rice fields and villages"
+  ],
+  "transport": "Car or van with driver, about eight hours each way",
+  "stays": "Hotel in the Rantepao area",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Makassar to Toraja",
+    "meals": "",
+    "stay": "",
+    "text": "We meet you at Makassar airport for the scenic eight-hour drive north through Bugis country. Lunch is in the harbour city of Pare-Pare. After photo stops and a break at Puncak Lakawan, facing the \"Erotic Mountain\", you reach Rantepao in the late afternoon."
+   },
+   {
+    "day": "2",
+    "title": "Lemo, Suaya, Londa and Kete Kesu",
+    "meals": "",
+    "stay": "",
+    "text": "A full day among Toraja's best-known sites. See the rows of tau-tau statues and hanging graves at Lemo, and learn the story of the baby tree at Suaya. After lunch, visit the cave grave of Londa and the tongkonan houses, rice barns and colourful woodcarving of Kete Kesu."
+   },
+   {
+    "day": "3",
+    "title": "Batutumonga walk and Bori",
+    "meals": "",
+    "stay": "",
+    "text": "Drive up to Batutumonga for wide views over Rantepao and the valleys. After lunch, walk for about two hours past rice fields and through villages, then visit the megaliths of Bori, raised for the great funeral ceremonies of the past."
+   },
+   {
+    "day": "4",
+    "title": "Toraja to Makassar airport",
+    "meals": "",
+    "stay": "",
+    "text": "Drive back with stops at Puncak Lakawan and Pare-Pare for lunch. You arrive at the airport in the late afternoon for your onward flight."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Long scenic drives and one two-hour walk on village paths."
+  ],
+  "season": [
+   "May to October",
+   "Usually the drier months in South Sulawesi. Many funeral ceremonies in Toraja take place in July and August."
+  ],
+  "days": 4,
+  "nights": 3,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Can I fly to Toraja instead of driving?",
+    "There have been direct flights between Makassar and Toraja. Ask us whether they operate on your dates, and we adapt the programme."
+   ]
+  ]
+ },
+ "raja-ampat": {
+  "title": "Best of Raja Ampat",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Sorong",
+   "Waisai",
+   "Pianemo",
+   "Arborek",
+   "Mansuar"
+  ],
+  "photo": "raja-ampat",
+  "photos": [
+   "snorkelling",
+   "papua-guesthouse",
+   "papua-island"
+  ],
+  "summary": "Island views, coral walls and birds of paradise in the richest reefs on earth.",
+  "intro": "Five days at a dive resort, with full-day boat trips to the best viewpoints and snorkelling spots. You do not need to be a diver to enjoy it.",
+  "highlights": [
+   "The viewpoint of Pianemo",
+   "Giant clams and shoals at Arborek",
+   "Red bird of paradise on Gam",
+   "Wilson's bird of paradise at dawn",
+   "The coral wall of Friwen"
+  ],
+  "transport": "Public ferry and private boat trips",
+  "stays": "Raja Ampat Dive Resort, four nights",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Sorong to Raja Ampat",
+    "meals": "LD",
+    "stay": "Raja Ampat Dive Resort",
+    "text": "We meet you at Sorong airport for lunch. The 2 pm ferry reaches Waisai in two hours, and your resort is 20 minutes further by boat."
+   },
+   {
+    "day": "2",
+    "title": "Pianemo and Arborek",
+    "meals": "BLD",
+    "stay": "Raja Ampat Dive Resort",
+    "text": "Climb about 320 steps for the famous view over the karst islands, then see the star-shaped lagoon of Telaga Bintang. After lunch in the village, snorkel at Arborek with giant clams and shoals of fish. At Sawinggrai on Gam, feed the fish and look for the red bird of paradise."
+   },
+   {
+    "day": "3",
+    "title": "Birds and coral walls",
+    "meals": "BLD",
+    "stay": "Raja Ampat Dive Resort",
+    "text": "At 4 am, leave for Saporkren and walk about two hours to a display tree of Wilson's bird of paradise. Sightings are never guaranteed. After breakfast, snorkel at Yenbuba, relax on a sandbank that appears at low tide, and explore the soft corals of Friwen Wall."
+   },
+   {
+    "day": "4",
+    "title": "Free day",
+    "meals": "BLD",
+    "stay": "Raja Ampat Dive Resort",
+    "text": "Sunbathe, snorkel by the resort or plan another trip with your guide."
+   },
+   {
+    "day": "5",
+    "title": "Departure",
+    "meals": "BL",
+    "stay": "",
+    "text": "The 9 am fast boat to Sorong, then lunch and transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Boat trips and snorkelling, about 320 steps to a viewpoint and one two-hour walk before dawn."
+  ],
+  "season": [
+   "October to April",
+   "Usually the calmest sea and the best visibility."
+  ],
+  "days": 5,
+  "nights": 4,
+  "note": "Morning fast boats from Waisai run on Monday, Wednesday and Friday only, so the day of departure matters.",
+  "hero": "",
+  "faq": [
+   [
+    "Do I need to be a diver to enjoy Raja Ampat?",
+    "Not at all. This programme is made for snorkelling, viewpoints and birds. Divers can add dives at the resort."
+   ]
+  ]
+ },
+ "baliem-valley": {
+  "title": "Baliem Valley Trekking",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Wamena",
+   "Hitugi",
+   "Syokosimo",
+   "Ibiroma",
+   "Kurima"
+  ],
+  "photo": "baliem-valley",
+  "photos": [
+   "papua",
+   "baliem-festival",
+   "wamena-market"
+  ],
+  "summary": "Trek between Dani villages over hanging bridges, timed to end at the Baliem Festival.",
+  "intro": "In the highlands of Papua the Dani people still farm the steep slopes as their ancestors did. You walk with a guide, porters and a cook, sleep in the villages, and finish with a full day at the festival.",
+  "highlights": [
+   "Hanging bridges over the Baliem River",
+   "Nights in Dani villages",
+   "Sweet potato gardens on steep hills",
+   "Views over the Baliem Gorge",
+   "A full day at the Baliem Festival"
+  ],
+  "transport": "Domestic flight to Wamena, then car and walking",
+  "stays": "Village houses and traditional guesthouses, then a hotel in Wamena",
+  "included": [
+   "Trekking guide, cook and porters"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Wamena to Hitugi",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "Your team meets you at Wamena airport with a briefing. Drive to Sogokmo, cross the suspension bridge and hike five hours past Dani gardens to Hitugi."
+   },
+   {
+    "day": "2",
+    "title": "Hitugi to Syokosimo",
+    "meals": "BLD",
+    "stay": "Teacher's house",
+    "text": "Walk down to the Mugi River, cross a rope bridge near a small waterfall and reach Syokosimo. After lunch, climb to two Dani compounds to see daily life."
+   },
+   {
+    "day": "3",
+    "title": "Syokosimo to Ibiroma",
+    "meals": "BLD",
+    "stay": "Traditional guesthouse",
+    "text": "The path is steep and can be slippery, but the views are spectacular. Cross the Mugi, then a 40-metre traditional bridge over the Baliem, and climb 2.5 hours to Ibiroma."
+   },
+   {
+    "day": "4",
+    "title": "Ibiroma to Kurima",
+    "meals": "B",
+    "stay": "Hotel in Wamena",
+    "text": "Hike 2.5 hours past traditional villages to Kurima and drive back to Wamena. The afternoon is free."
+   },
+   {
+    "day": "5",
+    "title": "Baliem Festival",
+    "meals": "B",
+    "stay": "Hotel in Wamena",
+    "text": "A driver takes you to the festival and stays with you all day, so you can return whenever you like."
+   },
+   {
+    "day": "6",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to Wamena airport."
+   }
+  ],
+  "difficulty": [
+   "Challenging",
+   "Three to four days on foot, with steep and slippery paths and hanging bridges."
+  ],
+  "season": [
+   "May to September",
+   "Usually drier in the highlands. The Baliem Festival is held once a year, normally in August."
+  ],
+  "days": 6,
+  "nights": 5,
+  "note": "The Baliem Festival takes place once a year. Outside that period we adapt the last days of the programme.",
+  "hero": "",
+  "faq": [
+   [
+    "Is a permit needed for the Baliem Valley?",
+    "Foreign visitors may need a travel permit for parts of Papua. We tell you the current rules and arrange what is needed."
+   ]
+  ]
+ },
+ "north-moluccas": {
+  "title": "Best of North Moluccas",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ternate",
+   "Tidore",
+   "Kie Matubu"
+  ],
+  "photo": "moluccas",
+  "photos": [
+   "ternate-guards",
+   "clove-tree",
+   "fort-toloko"
+  ],
+  "summary": "The original clove islands of Ternate and Tidore, with their forts, sultans and volcanoes.",
+  "intro": "Two small volcanic islands once supplied the world with cloves. You visit the forts that Portuguese, Spanish and Dutch traders left behind, and spend a night with a family on the slopes of Tidore.",
+  "highlights": [
+   "The centuries-old Afo clove tree",
+   "Forts Toloko, Kalamata, Kastela and Oranje",
+   "Tolire crater lake",
+   "Sultanate museum of Tidore",
+   "A night in a mountain village"
+  ],
+  "transport": "Car and fast boat",
+  "stays": "Boutique hotel on Ternate and one night in a village house on Tidore",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Ternate",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Your boutique hotel stands in a garden of clove and nutmeg trees, with views of Tidore. Relax by the pool or snorkel at Sulamadaha beach."
+   },
+   {
+    "day": "2",
+    "title": "Around Ternate",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "See the Afo tree, more than 350 years old and called the mother of all clove trees. Visit four forts from the spice wars and Lake Tolire, below the Gamalama volcano."
+   },
+   {
+    "day": "3",
+    "title": "Tidore",
+    "meals": "BD",
+    "stay": "Village house",
+    "text": "Cross by fast boat to visit the Sultanate museum, the Portuguese Fort Tore and the Spanish Fort Tahula. After lunch, drive up to a village on the slopes of Kie Matubu."
+   },
+   {
+    "day": "4",
+    "title": "Village walk",
+    "meals": "BL",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Walk to nearby villages such as Lada Ake. Keen hikers can climb Kie Matubu in about four hours. Return to Ternate in the afternoon."
+   },
+   {
+    "day": "5",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Relax, or take an optional longboat trip to Moti and Makian for beaches, snorkelling and dolphins."
+   },
+   {
+    "day": "6",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Free time until your transfer to Ternate airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Sightseeing and village walks. The climb of Kie Matubu is optional."
+  ],
+  "season": [
+   "All year",
+   "Rain falls throughout the year. We advise you on sea conditions for your dates."
+  ],
+  "days": 6,
+  "nights": 5,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Can we climb the volcano on Tidore?",
+    "Yes. Keen hikers can climb Kie Matubu in about four hours from the village where you stay."
+   ]
+  ]
+ },
+ "arfak-mountains": {
+  "title": "Manokwari & Arfak Trekking",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Manokwari",
+   "Mansinam Island",
+   "Mupi",
+   "Arfak Mountains"
+  ],
+  "photo": "baliem-route",
+  "photos": [
+   "trekking-papua",
+   "papua-rainforest",
+   "papua-warrior"
+  ],
+  "summary": "A demanding trek into roadless mountains, home to birds of paradise and tree kangaroos.",
+  "intro": "No road leads to this part of the Arfak Mountains, and only one small village lies high up in the forest. For fit, adventurous travellers it is a rare chance to see Papua's wildlife where Alfred Russel Wallace once explored.",
+  "highlights": [
+   "Birds of paradise and tree kangaroos",
+   "Mansinam, the \"holy island\"",
+   "Trek over Mupi Mountain",
+   "A base camp deep in the forest",
+   "Porters and guides from the area"
+  ],
+  "transport": "Car along the coast, then on foot",
+  "stays": "Hotel in Manokwari and forest camps",
+  "included": [
+   "Local guides and porters"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Manokwari and Mansinam Island",
+    "meals": "",
+    "stay": "Hotel in Manokwari",
+    "text": "We pick you up at the airport. Buy any last supplies in town, then visit Mansinam, where two German missionaries landed in 1855. Wallace met them on his voyage in 1858. From the hill there is a fine view of the mountains."
+   },
+   {
+    "day": "2",
+    "title": "Trek over Mupi Mountain",
+    "meals": "BLD",
+    "stay": "Forest camp",
+    "text": "Leave at 4.30 am and drive an hour along the coast to Mupi, where you meet your porters. The walk starts flat, then climbs steeply for 1.5 hours. Continue over easier ground to the Mupi River, where you can cool off before going on."
+   },
+   {
+    "day": "3-6",
+    "title": "Arfak forest and return",
+    "meals": "",
+    "stay": "",
+    "text": "Explore the forest from your base camp with local guides, then trek back to Manokwari for your onward flight."
+   }
+  ],
+  "difficulty": [
+   "Challenging",
+   "A steep climb of 1.5 hours on the first trekking day, then rough forest trails. Good condition required."
+  ],
+  "season": [
+   "May to October",
+   "Usually drier for trekking. Ask us about your dates."
+  ],
+  "days": 6,
+  "nights": 5,
+  "note": "You need to be in good physical condition. We send you the detailed programme for days 3 to 6 on request.",
+  "hero": "",
+  "faq": [
+   [
+    "Can we see the rest of the programme?",
+    "Yes. Days 3 to 6 depend on your interests and fitness, such as birdwatching or trekking. We send you the detailed plan on request."
+   ]
+  ]
+ },
+ "manusela-expedition": {
+  "title": "Manusela Rainforest Expedition",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ambon",
+   "Masohi",
+   "Sawai",
+   "Manusela National Park"
+  ],
+  "photo": "trekking-moluccas",
+  "photos": [
+   "sawai",
+   "hornbill",
+   "lory"
+  ],
+  "summary": "A compact jungle trip on Seram, camping by a river and searching for parrots and hornbills.",
+  "intro": "Seram has some of the richest rainforest in the Moluccas. You stay in a fishing village on the edge of the national park, then camp in the forest with a guide who grew up there.",
+  "highlights": [
+   "Sawai, a village half built over the sea",
+   "Sago making in the forest",
+   "A night in a riverside camp",
+   "Hornbills, cockatoos and lories",
+   "Bird rescue centre near Masihulang"
+  ],
+  "transport": "Air-conditioned fast boat and car",
+  "stays": "Resort near Ambon, guesthouse above the sea in Sawai and one night camping",
+  "included": [
+   "Tent and camp meals",
+   "Local forest guide"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Ambon",
+    "meals": "",
+    "stay": "The Natsepa Resort, Ambon",
+    "text": "City tour of Ambon, then free time at your resort on the bay."
+   },
+   {
+    "day": "2",
+    "title": "Ambon to Sawai",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Two hours by air-conditioned fast boat to Amahai, a seafood lunch in Masohi, and a long drive through primary forest. Your guesthouse stands above clear water full of fish and coral."
+   },
+   {
+    "day": "3",
+    "title": "Into the jungle",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "After checking supplies, drive to the start of the trail with a stop to see sago making. Walk with your guide, camp beside a river and explore the forest or a waterfall. Dinner is cooked at the camp."
+   },
+   {
+    "day": "4",
+    "title": "Birdwatching",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Wake to the sounds of the forest and walk deep into Manusela, looking for hornbills, Moluccan cockatoos, eclectus parrots and lories. After about 3.5 hours you reach the road and Masihulang, where rescued birds are prepared for release."
+   },
+   {
+    "day": "5",
+    "title": "Back to Ambon",
+    "meals": "BL",
+    "stay": "The Natsepa Resort, Ambon",
+    "text": "Drive to Masohi for lunch and take the fast ferry to Ambon."
+   },
+   {
+    "day": "6",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Free time until your transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Challenging",
+   "Rainforest walks of several hours with a night in a tent."
+  ],
+  "season": [
+   "September to April",
+   "Usually drier on Seram, where the middle of the year is wet."
+  ],
+  "days": 6,
+  "nights": 5,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "What do we need for the night in the forest?",
+    "Good shoes, light long clothes, insect repellent and a dry bag. We bring the tent and cook dinner at the camp."
+   ]
+  ]
+ },
+ "banda-islands": {
+  "title": "Banda Islands Adventure",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ambon",
+   "Banda Neira",
+   "Ai Island",
+   "Banda Besar"
+  ],
+  "photo": "fort-belgica",
+  "photos": [
+   "gunung-api",
+   "banda-schooner",
+   "banda-house"
+  ],
+  "summary": "Nutmeg, Dutch forts and some of the clearest snorkelling water in Indonesia.",
+  "intro": "For centuries nutmeg grew only on these small islands, and European powers fought over them. Today the Bandas are quiet again. You stay in a family guesthouse by the sea, facing the Gunung Api volcano.",
+  "highlights": [
+   "Fast boat across the Banda Sea",
+   "Snorkelling at Ai Island",
+   "A nutmeg plantation and its Dutch-descended planter",
+   "Fort Hollandia and Fort Belgica",
+   "Coral reefs at Belakang Salamun"
+  ],
+  "transport": "Fast boat between Ambon and Banda, and chartered local boats",
+  "stays": "Hotel in Ambon and a family-run guesthouse on Banda",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Relax at the white beach of Latuhalat or take an optional city tour to the World Peace Gong, the war memorial and the mysterious village of Soya Atas."
+   },
+   {
+    "day": "2",
+    "title": "Ambon to Banda",
+    "meals": "B",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "The fast boat takes four to five hours. Your guesthouse is run by a Banda family and stands at the water's edge, opposite the Gunung Api volcano."
+   },
+   {
+    "day": "3",
+    "title": "Snorkelling at Ai Island",
+    "meals": "BL",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "A chartered boat takes you in about an hour to Ai, considered the best island in the Bandas for beaches and snorkelling. Spend the full day there."
+   },
+   {
+    "day": "4",
+    "title": "Banda Besar",
+    "meals": "BL",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "Walk through the villages of Lonthor Island, see the remains of Fort Hollandia and meet a descendant of the Dutch nutmeg planters. Snorkel at Belakang Salamun on the way back."
+   },
+   {
+    "day": "5",
+    "title": "Free day on Banda",
+    "meals": "B",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "Visit Fort Belgica, or charter a boat to snorkel at Hatta Island."
+   },
+   {
+    "day": "6",
+    "title": "Banda to Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Return by fast boat and check in at your hotel in the centre."
+   },
+   {
+    "day": "7",
+    "title": "Departure",
+    "meals": "",
+    "stay": "",
+    "text": "Free time in Ambon, perhaps for a last swim at Latuhalat, until your transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Village walks, snorkelling and boat trips."
+  ],
+  "season": [
+   "October and November, March and April",
+   "Usually the calmest sea between the two monsoons."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "",
+  "hero": "scene",
+  "faq": [
+   [
+    "How do we get to the Banda Islands?",
+    "By fast boat from Ambon in four to five hours. The timetable depends on season and weather, so we check it before we fix your dates."
+   ]
+  ]
+ },
+ "korowai": {
+  "title": "Korowai Tribe",
+  "region": "papua",
+  "islands": [],
+  "route": [
+   "Merauke",
+   "Kepi",
+   "Senggo",
+   "Basman",
+   "Yaniruma"
+  ],
+  "photo": "papua-warrior",
+  "photos": [
+   "papua-rainforest",
+   "trekking-papua",
+   "papua-chief"
+  ],
+  "summary": "Travel by small plane and boat to the tree-house people of the southern lowlands.",
+  "intro": "The Korowai live deep in the forests of southern Papua and had almost no contact with the outside world until the 1970s. They are skilled hunters and fishers, famous for their high tree houses. You visit as a guest and learn how they live.",
+  "highlights": [
+   "Flight over swamps and lowland forest",
+   "River journey to Yaniruma",
+   "High tree houses",
+   "Making sago with your hosts",
+   "Trek between forest villages"
+  ],
+  "transport": "Small aircraft, speedboat and on foot",
+  "stays": "Hotels in Kepi and Merauke, and jungle camps",
+  "included": [
+   "Camping equipment and camp meals"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Merauke to Kepi",
+    "meals": "LD",
+    "stay": "Hotel in Kepi",
+    "text": "Arrive early in Merauke and fly on by small aircraft for 45 minutes. In Kepi we buy the last supplies."
+   },
+   {
+    "day": "2",
+    "title": "Kepi to Yaniruma",
+    "meals": "BLD",
+    "stay": "Jungle camp",
+    "text": "A long but rewarding day by speedboat through swamps and rivers, via Senggo and Basman. You see fishermen at work and arrive among the first tree houses. At low water we stay in Basman and continue the next day."
+   },
+   {
+    "day": "3",
+    "title": "To the tree houses",
+    "meals": "BLD",
+    "stay": "Jungle camp",
+    "text": "Return to Basman and trek about three hours through lowland forest and swamp. Visit a village and camp near the Korowai tree houses."
+   },
+   {
+    "day": "4",
+    "title": "A day with the Korowai",
+    "meals": "BLD",
+    "stay": "Jungle camp",
+    "text": "Join your hosts in the forest and see how the sago palm is cut and turned into food."
+   },
+   {
+    "day": "5",
+    "title": "Back to Kepi",
+    "meals": "BLD",
+    "stay": "Hotel in Kepi",
+    "text": "Trek to Basman and return by boat."
+   },
+   {
+    "day": "6",
+    "title": "Fly to Merauke",
+    "meals": "B",
+    "stay": "Hotel in Merauke",
+    "text": "A short flight brings you back to a comfortable hotel."
+   },
+   {
+    "day": "7",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Expedition",
+   "Long boat days, hot and swampy forest and camping. You need to be fit and flexible."
+  ],
+  "season": [
+   "All year",
+   "The river level decides how far boats can go. We choose the period with you."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "You need to be fit for this trip. Boat travel depends on the river level, so the programme can change.",
+  "hero": "",
+  "faq": [
+   [
+    "How do we visit the Korowai with respect?",
+    "We travel with local guides, ask before taking photos and follow the wishes of the hosts. Your guide explains the customs on the way."
+   ]
+  ]
+ },
+ "mahakam-river": {
+  "title": "Mahakam River & Samboja",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Balikpapan",
+   "Samboja Lestari",
+   "Muara Muntai",
+   "Melak",
+   "Tenggarong"
+  ],
+  "photo": "mahakam-boat",
+  "photos": [
+   "longhouse",
+   "sun-bear",
+   "dayak-dance"
+  ],
+  "summary": "Visit an orangutan rehabilitation forest, then travel upriver by houseboat to Dayak country.",
+  "intro": "Two sides of East Kalimantan in one week. First you stay in the regrown forest of Samboja Lestari, home to orangutans and sun bears. Then you board your houseboat for the Mahakam, its lakes and its Dayak villages.",
+  "highlights": [
+   "Two nights at Samboja Lestari Lodge",
+   "Your own houseboat with crew and meals",
+   "Lake Jempang and the Ohong creek",
+   "Dayak Benuaq welcome dance",
+   "A chance to see Irrawaddy dolphins",
+   "Black orchids near Melak"
+  ],
+  "transport": "Houseboat, motorised canoe and car",
+  "stays": "Two nights at Samboja Lestari Lodge and three nights on board",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Balikpapan to Samboja Lestari",
+    "meals": "LD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "An hour from the airport lies a 2,000-hectare area that was once destroyed by logging and fire. The BOS Foundation has replanted it with native trees and cares for rescued orangutans and sun bears here. Your stay helps to fund the project."
+   },
+   {
+    "day": "2",
+    "title": "Samboja Lestari",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Follow the nature trails with a local guide, learn how a rainforest is brought back, and see the work of the orangutan and sun bear centres."
+   },
+   {
+    "day": "3",
+    "title": "Board your houseboat",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Drive two hours to Loa Janan and move into your floating hotel. Near Samarinda, tugboats pull huge barges. Further upstream the river turns rural, with children, canoes and villages on the banks."
+   },
+   {
+    "day": "4",
+    "title": "Muara Muntai and Mancong",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Explore Muara Muntai, a river town with streets of wood. Cross Lake Jempang by motorised canoe and enter the Ohong creek to look for proboscis monkeys and birds. The Dayak Benuaq of Mancong welcome you to their longhouse with a dance."
+   },
+   {
+    "day": "5",
+    "title": "River dolphins",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Cruise upstream and look for the rare Irrawaddy dolphin, monitored here every day by a foundation. Stop at Dayak villages where the river narrows."
+   },
+   {
+    "day": "6",
+    "title": "Melak and Eheng",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Travel overland to the old longhouse of Eheng, swim below a waterfall and visit the reserve where the black orchid grows. Then sail for Tenggarong."
+   },
+   {
+    "day": "7",
+    "title": "Tenggarong and departure",
+    "meals": "BL",
+    "stay": "",
+    "text": "See the heirlooms, ceramics and Dayak art in the museum of the Kutai sultanate, then drive to Balikpapan airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Relaxed days on board with short walks and canoe trips."
+  ],
+  "season": [
+   "All year",
+   "The water level matters more than the month. Ask us what to expect on your dates."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "The programme depends on the water level of the Mahakam. Some nights may be in a village instead of on board, and some places may be out of reach.",
+  "hero": "",
+  "faq": [
+   [
+    "Will we see river dolphins?",
+    "With luck. The Irrawaddy dolphin is rare. We cruise the stretch of river where they are monitored, but no sighting can be promised."
+   ]
+  ]
+ },
+ "makassar-toraja": {
+  "title": "Makassar & Toraja",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Pare-Pare",
+   "Bambapuang",
+   "Rantepao"
+  ],
+  "photo": "tongkonan",
+  "photos": [
+   "buffalo-market",
+   "toraja-procession",
+   "tau-tau"
+  ],
+  "summary": "Three unhurried days in Toraja with comfortable hotels, all meals and evenings out in Makassar.",
+  "intro": "Our recommended first tour of Sulawesi. You get three full days in Toraja instead of two, so there is time for whatever is happening locally, and you stay in four-star hotels on the way.",
+  "highlights": [
+   "Fort Rotterdam and Paotere harbour in Makassar",
+   "South Toraja: Lemo, Suaya and the baby grave",
+   "North and east Toraja: Kete Kesu, Bori and Pallawa",
+   "A flexible day for a funeral or house ceremony",
+   "Local restaurants chosen by your guide"
+  ],
+  "transport": "Car or van with driver, with several stops on the way",
+  "stays": "Aston Makassar and Misiliana Hotel in Rantepao, or similar",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Makassar",
+    "meals": "LD",
+    "stay": "Aston Makassar or similar",
+    "text": "Your guide meets you at the airport for a short city tour of Fort Rotterdam and Paotere harbour, with lunch at a seafood restaurant. In the evening you go out for dinner at another local favourite."
+   },
+   {
+    "day": "2",
+    "title": "Makassar to Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Travel overland through Bugis villages with photo stops on the way. Seafood lunch in Pare-Pare, coffee at Bambapuang, and arrival at your hotel in the late afternoon."
+   },
+   {
+    "day": "3",
+    "title": "South Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Explore Lemo, Suaya, the baby grave and other sites in the south, with a lunch of traditional Torajan dishes."
+   },
+   {
+    "day": "4",
+    "title": "North and east Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Visit Kete Kesu, the megaliths of Bori and the traditional houses of Pallawa, with lunch at a local restaurant."
+   },
+   {
+    "day": "5",
+    "title": "Ceremonies or mountain villages",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Your guide knows what is on today. It may be a funeral or a house ceremony. If not, head up to the mountain village of Batutumonga for its beautiful panorama."
+   },
+   {
+    "day": "6",
+    "title": "Toraja to Makassar",
+    "meals": "BLD",
+    "stay": "Aston Makassar or similar",
+    "text": "Travel back to the coast with several stops, including a seafood lunch in Pare-Pare. Dinner tonight is at a local restaurant in Makassar."
+   },
+   {
+    "day": "7",
+    "title": "Departure",
+    "meals": "BL",
+    "stay": "",
+    "text": "A free morning, then lunch in town before we take you to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Sightseeing with short walks. Two long but scenic travel days."
+  ],
+  "season": [
+   "May to October",
+   "Usually the drier months in South Sulawesi. Many funeral ceremonies in Toraja take place in July and August."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Which meals are part of the programme?",
+    "All meals from lunch on day 1 to lunch on day 7, with seafood on the coast and Torajan dishes in the highlands."
+   ]
+  ]
+ },
+ "selayar-island": {
+  "title": "Selayar Island",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Selayar",
+   "Bitombang",
+   "Jammeng"
+  ],
+  "photo": "selayar-beach",
+  "photos": [
+   "selayar-waterfall",
+   "selayar-house",
+   "selayar-village"
+  ],
+  "summary": "Two days of forest trekking, then three nights at a secluded eco-resort on an island south of Sulawesi.",
+  "intro": "Selayar is the main island of an archipelago of 73 between Sulawesi and Flores. It was once a stop for Chinese, Indian and European traders on their way to the Moluccas. Few travellers know it today, and that is why we go.",
+  "highlights": [
+   "The stilt village of Bitombang",
+   "Forest trekking past clove and vanilla plantations",
+   "A night in a village house",
+   "Searching for tarsiers at Jammeng",
+   "White sand and coral reefs at a self-sufficient eco-resort"
+  ],
+  "transport": "40-minute flight, car and motorised outrigger",
+  "stays": "Beach resort, two nights in village houses and a secluded eco-resort",
+  "included": [
+   "Porter during the forest walk"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Selayar",
+    "meals": "",
+    "stay": "Beach resort",
+    "text": "A 40-minute flight brings you from Makassar to Selayar. After lunch, visit Bitombang, with its houses on long stilts, and walk to Gantarang Lala Bata, a village full of legends. You also see where the parang, the traditional Selayar sword, is made."
+   },
+   {
+    "day": "2",
+    "title": "Into the forest",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "Meet your porter in Lopi-Lopi and walk through mountain forest, clove and vanilla plantations and small creeks. Look out for junglefowl, wild boar and large lizards. Lunch is by the river, and you sleep in a small village in the east of the island."
+   },
+   {
+    "day": "3",
+    "title": "Waterfall and tarsiers",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "Follow a narrow forest path to a waterfall with views over trees and sea. By midday you reach the hamlet of Jammeng. After a rest, search the forest for the tarsier, a tiny primate found on Sulawesi."
+   },
+   {
+    "day": "4",
+    "title": "To the beach",
+    "meals": "BLD",
+    "stay": "Eco-resort",
+    "text": "Drive 1.5 hours to a small harbour and continue by motorised outrigger for less than an hour. Your eco-resort has no village around it, only white sand and a reef full of fish."
+   },
+   {
+    "day": "5-6",
+    "title": "Beach days",
+    "meals": "BLD",
+    "stay": "Eco-resort",
+    "text": "Two days to relax on the beach, snorkel over the reef or explore the forest behind the resort."
+   },
+   {
+    "day": "7",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Return by outrigger and air-conditioned car to Selayar airport for your onward flight."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Two days of walking on narrow forest paths with a porter, then three relaxed beach nights."
+  ],
+  "season": [
+   "April to November",
+   "Usually drier weather and a calmer sea. We check conditions for your dates."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Do I need trekking experience for Selayar?",
+    "No, but you should enjoy walking for several hours in warm weather. The nights in the villages are simple."
+   ]
+  ]
+ },
+ "seram-saparua": {
+  "title": "Seram & Saparua Islands",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ambon",
+   "Sawai",
+   "Salawai River",
+   "Saparua"
+  ],
+  "photo": "sawai",
+  "photos": [
+   "sago-baker",
+   "dutch-fort",
+   "sawai-village"
+  ],
+  "summary": "Snorkelling and a jungle river on Seram, then forts, pottery and village life on Saparua.",
+  "intro": "A relaxed week on two islands near Ambon. Seram gives you reefs and forest, and Saparua gives you history and friendly villages.",
+  "highlights": [
+   "Longboat arrival in Sawai",
+   "Snorkelling at Tanjung Batu",
+   "Salawai River and sago makers",
+   "Fort Duurstede",
+   "The pottery village of Ouw"
+  ],
+  "transport": "Fast boat, longboat, chartered speedboat and car",
+  "stays": "Hotels in Ambon and Saparua, and a guesthouse above the sea in Sawai",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Ambon",
+    "meals": "B",
+    "stay": "Hotel in Ambon",
+    "text": "A free day. Optional visits include Soya Atas, the Allied war memorial, the museum or Namalatu beach."
+   },
+   {
+    "day": "2",
+    "title": "Ambon to Sawai",
+    "meals": "BD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Fast boat to Amahai and seafood lunch in Masohi. Drive two hours through rainforest to Saleman, then continue by longboat to Sawai."
+   },
+   {
+    "day": "3",
+    "title": "Snorkelling",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Take a lunch box to Tanjung Batu and other reefs near the village."
+   },
+   {
+    "day": "4",
+    "title": "Salawai River",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Travel by longboat from the river mouth into the jungle, looking for birds and lizards. See sago made from palm trunks, then follow a garden path to a village house for coffee."
+   },
+   {
+    "day": "5",
+    "title": "To Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Drive to Masohi for lunch and take a chartered fast boat to Saparua. The rest of the afternoon is free."
+   },
+   {
+    "day": "6",
+    "title": "Around Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Visit Fort Duurstede, the potters of Ouw, a sago bakery, a traditional baileo meeting house and the market. Swim and snorkel at a secluded beach where lunch is prepared."
+   },
+   {
+    "day": "7",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "An early public fast boat to Ambon, about two hours, and direct transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Boat trips, snorkelling and short walks."
+  ],
+  "season": [
+   "September to April",
+   "Usually drier on Seram and Saparua, where the middle of the year is wet."
+  ],
+  "days": 7,
+  "nights": 6,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Is the snorkelling suitable for beginners?",
+    "Yes. There is coral right in front of the guesthouse in Sawai, and your boatman takes you to calm spots."
+   ]
+  ]
+ },
+ "south-sulawesi": {
+  "title": "South Sulawesi",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Bira",
+   "Sengkang",
+   "Palopo",
+   "Toraja"
+  ],
+  "photo": "boatbuilding",
+  "photos": [
+   "tempe-sunset",
+   "tongkonan",
+   "selayar-beach"
+  ],
+  "summary": "Beaches, boat builders, a floating village and Toraja in one loop from Makassar.",
+  "intro": "This loop shows how varied the south is. Start on the white sand of Bira, continue through the old Bugis kingdom, and finish in the Toraja highlands.",
+  "highlights": [
+   "Phinisi boat builders at Tana Beru",
+   "A free day on Bira beach",
+   "The floating village on Lake Tempe",
+   "Bugis silk weaving",
+   "The burial sites of Toraja"
+  ],
+  "transport": "Car or van with driver, and a canoe on Lake Tempe",
+  "stays": "Cosmo Bungalows in Bira, Hotel BBC in Sengkang, Misiliana Hotel in Toraja and Novotel Makassar, or similar",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Makassar to Bira",
+    "meals": "",
+    "stay": "Cosmo Bungalows, Bira",
+    "text": "Drive south for about six hours, past the salt farms of Jeneponto and the Bisappu waterfall in Bantaeng. After a seafood lunch by the sea, see the famous Bugis-Makassar boat builders at Tana Beru. You reach the white sand of Bira in the afternoon."
+   },
+   {
+    "day": "2",
+    "title": "Free day in Bira",
+    "meals": "B",
+    "stay": "Cosmo Bungalows, Bira",
+    "text": "Swim, snorkel or rent a boat to Liukang Island, a breeding place for green turtles."
+   },
+   {
+    "day": "3",
+    "title": "Bira to Sengkang",
+    "meals": "B",
+    "stay": "Hotel BBC, Sengkang",
+    "text": "In Watampone, visit the museum with the regalia of the Bugis kings, including the famous Arung Palakka. In Sengkang, cross Lake Tempe to the floating village. In the dry season the lake can be too shallow for boats."
+   },
+   {
+    "day": "4",
+    "title": "Sengkang to Toraja",
+    "meals": "B",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Visit a traditional silk-weaving workshop, then drive to the old harbour town of Palopo. After lunch the road climbs to Toraja with spectacular views."
+   },
+   {
+    "day": "5",
+    "title": "Toraja highlights",
+    "meals": "B",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "A full day at Lemo, Suaya, Londa and Kete Kesu, with its tongkonan houses, rice barns and woodcarving."
+   },
+   {
+    "day": "6",
+    "title": "Toraja to Makassar",
+    "meals": "B",
+    "stay": "Novotel Makassar",
+    "text": "Drive back with a stop at the \"Erotic Mountain\" and lunch in Pare-Pare."
+   },
+   {
+    "day": "7",
+    "title": "Makassar",
+    "meals": "B",
+    "stay": "Novotel Makassar",
+    "text": "A short city tour of Fort Rotterdam in front of Losari Beach. The afternoon is free."
+   },
+   {
+    "day": "8",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Free time until your transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "A road trip with sightseeing, short walks and free time at the beach."
+  ],
+  "season": [
+   "May to October",
+   "Usually the drier months in South Sulawesi. Many funeral ceremonies in Toraja take place in July and August. Lake Tempe can be too shallow for boats late in the dry season."
+  ],
+  "days": 8,
+  "nights": 7,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Can we still visit Lake Tempe in the dry season?",
+    "It depends on the water level. If the lake is too shallow for boats, your guide suggests another visit around Sengkang."
+   ]
+  ]
+ },
+ "moluccas-experience": {
+  "title": "Moluccas Experience",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ternate",
+   "Halmahera",
+   "Tidore",
+   "Ambon",
+   "Seram"
+  ],
+  "photo": "hornbill",
+  "photos": [
+   "moluccas",
+   "sawai",
+   "clove-tree"
+  ],
+  "summary": "Spice islands in the north, birds of paradise on Halmahera and jungle nights on Seram.",
+  "intro": "North and south in one trip. You follow the clove trade on Ternate and Tidore, look for Wallace's standardwing on Halmahera, and continue to the stilt village of Sawai and the rainforest of Seram.",
+  "highlights": [
+   "Forts and clove trees of Ternate",
+   "Birdwatching in the Lolobata forest",
+   "Mountain village of Gurabunga",
+   "Guesthouse above the sea in Sawai",
+   "Longboat trip on the Salawai River",
+   "A night in a jungle hut"
+  ],
+  "transport": "Car, chartered speedboat, fast boat, longboat and a domestic flight",
+  "stays": "Hotels, guesthouses and village houses, with one night in a jungle hut",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Jakarta to Ternate",
+    "meals": "",
+    "stay": "",
+    "text": "An early flight to the capital of the clove islands. The day is free, with an optional trip to Sulamadaha beach."
+   },
+   {
+    "day": "2",
+    "title": "Around Ternate",
+    "meals": "",
+    "stay": "",
+    "text": "A full day visiting the Afo clove tree, the old forts and Lake Tolire."
+   },
+   {
+    "day": "3",
+    "title": "To Halmahera",
+    "meals": "",
+    "stay": "",
+    "text": "Take a chartered speedboat to Sofifi and drive to Binagara, on the edge of Lolobata National Park. Your first birdwatching walk is this afternoon."
+   },
+   {
+    "day": "4",
+    "title": "Birds of Lolobata",
+    "meals": "",
+    "stay": "",
+    "text": "Before dawn, hike an hour to see the standardwing, a bird of paradise found only in the North Moluccas. Join village life during the day and return to the forest in the afternoon."
+   },
+   {
+    "day": "5",
+    "title": "To Tidore",
+    "meals": "",
+    "stay": "",
+    "text": "Cross by boat to Soasiu and drive up a winding road to Gurabunga, a village at 800 metres on the volcano."
+   },
+   {
+    "day": "6",
+    "title": "Gurabunga",
+    "meals": "",
+    "stay": "",
+    "text": "A free day to walk between villages or climb Kie Matubu (1,730 m) in about four hours."
+   },
+   {
+    "day": "7",
+    "title": "To Ambon",
+    "meals": "",
+    "stay": "",
+    "text": "Speedboat to Ternate and a flight to Ambon. The afternoon is free."
+   },
+   {
+    "day": "8",
+    "title": "Ambon to Sawai",
+    "meals": "",
+    "stay": "",
+    "text": "A two-hour fast boat to Seram, a seafood lunch in Masohi and a 3.5-hour drive through rainforest to Sawai. Your guesthouse stands on stilts above the sea."
+   },
+   {
+    "day": "9",
+    "title": "Snorkelling",
+    "meals": "",
+    "stay": "",
+    "text": "Visit the reef of Tanjung Batu and a small island with a white beach, where lunch is grilled for you."
+   },
+   {
+    "day": "10",
+    "title": "Salawai River and jungle",
+    "meals": "",
+    "stay": "",
+    "text": "Travel upriver by longboat, see how sago is made, and walk to a waterfall and your jungle hut. At dusk, thousands of bats leave a nearby cave."
+   },
+   {
+    "day": "11",
+    "title": "Birdwatching",
+    "meals": "",
+    "stay": "",
+    "text": "An early walk to look for hornbills, cockatoos, parrots and lories. Walk back towards Sawai and visit the centre near Masihulang where rescued birds are prepared for release."
+   },
+   {
+    "day": "12",
+    "title": "Back to Ambon",
+    "meals": "",
+    "stay": "",
+    "text": "Drive to Masohi for lunch and take the ferry to Ambon. Stay near the beach of Natsepa."
+   },
+   {
+    "day": "13",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to Pattimura airport."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Forest walks before dawn, a trek to a jungle hut and several boat crossings."
+  ],
+  "season": [
+   "September to April",
+   "Usually drier on Seram and Ambon, where the middle of the year is wet."
+  ],
+  "days": 13,
+  "nights": 12,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Which birds can we hope to see?",
+    "The standardwing on Halmahera, and hornbills, cockatoos, parrots and lories on Seram. Your local guides know the best spots, but sightings depend on the day."
+   ]
+  ]
+ },
+ "south-central-kalimantan": {
+  "title": "South & Central Kalimantan",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Banjarmasin",
+   "Loksado",
+   "Palangkaraya",
+   "Sampit",
+   "Pangkalan Bun"
+  ],
+  "photo": "bamboo-raft",
+  "photos": [
+   "diamond-mining",
+   "orangutan-lunch",
+   "tanjung-puting"
+  ],
+  "summary": "Diamond mines, floating markets and bamboo rafts, ending with orangutans on a klotok.",
+  "intro": "A varied route for independent spirits. You travel through the Meratus Mountains and the swamps of South Kalimantan, cross the province by public bus, and end on a houseboat in Tanjung Puting.",
+  "highlights": [
+   "Traditional diamond mining at Martapura",
+   "Trek to Dayak villages near Loksado",
+   "Bamboo rafting on the Amandit River",
+   "Floating market of Banjarmasin",
+   "Orangutan islands on the Rungan River",
+   "Two nights on a klotok"
+  ],
+  "transport": "Car, bamboo raft, public bus and houseboat (klotok)",
+  "stays": "Hotels, a guesthouse, a lodge in Loksado and two nights on board a klotok",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Diamond mines of Martapura",
+    "meals": "",
+    "stay": "Hotel in Banjarmasin",
+    "text": "From Banjarmasin airport, go straight to the traditional diamond mines, then see how the stones are cut at Martapura market."
+   },
+   {
+    "day": "2",
+    "title": "Nagara and Loksado",
+    "meals": "",
+    "stay": "Lodge in Loksado",
+    "text": "Visit a stilt village in the swamps, where water buffaloes swim back to their pens at sunset. Continue to Loksado in the hills."
+   },
+   {
+    "day": "3",
+    "title": "Trekking in the Meratus",
+    "meals": "",
+    "stay": "Lodge in Loksado",
+    "text": "Walk through forest and past waterfalls, crossing hanging bamboo bridges, to meet the Dayak people in their longhouses. Return by a different trail."
+   },
+   {
+    "day": "4",
+    "title": "Bamboo rafting",
+    "meals": "",
+    "stay": "Hotel in Banjarmasin",
+    "text": "Float down the Amandit River on a handmade bamboo raft through tropical forest, then drive back to Banjarmasin."
+   },
+   {
+    "day": "5",
+    "title": "Floating market",
+    "meals": "",
+    "stay": "Hotel in Banjarmasin",
+    "text": "An early boat trip to the floating market and to Kembang Island, home to monkeys and birds. The rest of the day is free."
+   },
+   {
+    "day": "6",
+    "title": "To Palangkaraya",
+    "meals": "",
+    "stay": "Guesthouse in Palangkaraya",
+    "text": "Drive past rice fields and swamp forest. Climb Mount Tangkiling for a view over the jungle and visit the Nyaru Menteng orangutan centre."
+   },
+   {
+    "day": "7",
+    "title": "Orangutan islands",
+    "meals": "",
+    "stay": "Guesthouse in Palangkaraya",
+    "text": "Cruise up the Rungan River to Kaja Island and spot orangutans from the water. The afternoon is free."
+   },
+   {
+    "day": "8",
+    "title": "Bus to Sampit",
+    "meals": "",
+    "stay": "Hotel in Sampit",
+    "text": "Your own adventure: 222 km by public bus, about 4.5 hours."
+   },
+   {
+    "day": "9",
+    "title": "Bus to Pangkalan Bun",
+    "meals": "",
+    "stay": "Hotel in Pangkalan Bun",
+    "text": "Another 236 km through Central Kalimantan. You can also choose to fly from Palangkaraya."
+   },
+   {
+    "day": "10",
+    "title": "Free day",
+    "meals": "",
+    "stay": "Hotel in Pangkalan Bun",
+    "text": "Explore the town and river, or watch wooden Bugis ships load at the harbour."
+   },
+   {
+    "day": "11",
+    "title": "Klotok to Camp Leakey",
+    "meals": "LD",
+    "stay": "On board",
+    "text": "Board your klotok at Kumai. Walk at Camp Leakey, see the afternoon feeding and look for proboscis monkeys and macaques on the way."
+   },
+   {
+    "day": "12",
+    "title": "Pondok Tanggui and Tanjung Harapan",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Visit two more feeding stations. In the evening, fireflies light up the nipa palms during dinner on deck."
+   },
+   {
+    "day": "13",
+    "title": "Back to Pangkalan Bun",
+    "meals": "B",
+    "stay": "Hotel in Pangkalan Bun",
+    "text": "Breakfast on the river, then return to your hotel for a free afternoon."
+   },
+   {
+    "day": "14",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "A day of forest trekking, bamboo rafting and two long rides by public bus."
+  ],
+  "season": [
+   "June to October",
+   "Usually drier for trekking and for the forest paths of Tanjung Puting."
+  ],
+  "days": 14,
+  "nights": 13,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Do we have to take the public bus?",
+    "No. The two bus days are part of the adventure, but you can fly from Palangkaraya to Pangkalan Bun instead."
+   ]
+  ]
+ },
+ "muller-expedition": {
+  "title": "Muller Range Expedition",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Pontianak",
+   "Putussibau",
+   "Tanjung Lokang",
+   "Muller Range",
+   "Long Bagun",
+   "Balikpapan"
+  ],
+  "photo": "trekking-kalimantan",
+  "photos": [
+   "sentarum",
+   "dayak-welcome",
+   "blowpipe"
+  ],
+  "summary": "Cross the heart of Borneo on foot and by longboat, from the Kapuas to the Mahakam.",
+  "intro": "This is a true expedition for fit and experienced hikers. With Dayak porters you follow rivers and jungle trails over the Muller Range, from West to East Kalimantan, sleeping in tents and village houses.",
+  "highlights": [
+   "Lake Sentarum and an Iban longhouse",
+   "Rapids on the Bungan River with expert boatmen",
+   "Eight days of trekking through primary forest",
+   "Crossing the range at 1,000 metres",
+   "Jungle skills from your Dayak porters",
+   "The upper Mahakam by boat"
+  ],
+  "transport": "Domestic flight, speedboat, longboat, public boat and bus",
+  "stays": "Hotels at the start and end, tents and village houses in between",
+  "included": [
+   "Dayak porters and expert boatmen",
+   "Camping meals during the trek"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Pontianak to Putussibau",
+    "meals": "",
+    "stay": "Hotel in Putussibau",
+    "text": "We meet you at Pontianak airport for your connecting flight to Putussibau, followed by rest and a briefing."
+   },
+   {
+    "day": "2",
+    "title": "Lake Sentarum and Iban longhouse",
+    "meals": "",
+    "stay": "Hotel in Putussibau",
+    "text": "Explore the lake by speedboat and stop for coffee at a floating house. Visit an Iban longhouse shared by more than 40 families."
+   },
+   {
+    "day": "3",
+    "title": "Up the Bungan River",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "Travel by longboat to the headwaters of the Kapuas. In shallow or rough water everyone helps to push the boat or walks along the bank, while the boatmen steer around every rock."
+   },
+   {
+    "day": "4",
+    "title": "To Tanjung Lokang",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "More rapids and forest until you reach Tanjung Lokang, a remote Punan village in Betung Kerihun National Park. See rattan weaving, machetes, blowpipes and palm-leaf hats."
+   },
+   {
+    "day": "5",
+    "title": "The trek begins",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "Cross farmland and secondary forest, climb for two hours and continue through jungle and dry riverbeds to your first camp."
+   },
+   {
+    "day": "6",
+    "title": "Rivers and caves",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "Up and down through the forest, crossing rivers and passing caves and hunters' huts while you look for the plants and animals of Borneo."
+   },
+   {
+    "day": "7",
+    "title": "Along the Bungan",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "A tougher day, partly wading through water up to a metre deep and walking over rocks beside the river."
+   },
+   {
+    "day": "8",
+    "title": "The hardest day",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "The longest and toughest stage, with constant climbs, rocks and river crossings before camp on the riverbank."
+   },
+   {
+    "day": "9",
+    "title": "Over the Muller Range",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "Walk two hours to the foot of the range, then climb from 500 to 1,000 metres, where West meets East Kalimantan. After lunch, descend to the next camp."
+   },
+   {
+    "day": "10",
+    "title": "Jungle skills",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "On the way through rivers and forest, your porters show you how to collect rattan, catch fish and set traps."
+   },
+   {
+    "day": "11",
+    "title": "A short day",
+    "meals": "BLD",
+    "stay": "Tent",
+    "text": "Three hours of walking, then time to swim and rest."
+   },
+   {
+    "day": "12",
+    "title": "Reach the Mahakam",
+    "meals": "BLD",
+    "stay": "Village house in Tiong Ohang",
+    "text": "Walk three more hours to the upper Mahakam. A longboat takes you to Tiong Ohang in about two hours."
+   },
+   {
+    "day": "13",
+    "title": "Down the rapids",
+    "meals": "BLD",
+    "stay": "Village house in Long Bagun",
+    "text": "A full day by public boat through rapids and rainforest, with village life along the banks."
+   },
+   {
+    "day": "14",
+    "title": "To Balikpapan",
+    "meals": "B",
+    "stay": "Hotel in Balikpapan",
+    "text": "Travel by public bus to Balikpapan and check in at your hotel."
+   },
+   {
+    "day": "15",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Free time until your transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Expedition",
+   "Eight days on foot with steep climbs, wet rocks and many river crossings. For very fit, experienced hikers."
+  ],
+  "season": [
+   "June to September",
+   "Usually the driest months. The rivers must be low enough to cross."
+  ],
+  "days": 15,
+  "nights": 14,
+  "note": "You need to be in very good physical condition. The trail includes steep climbs, wet rocks and many river crossings.",
+  "hero": "",
+  "faq": [
+   [
+    "What if someone cannot continue the trek?",
+    "This is a remote area without roads. We discuss fitness, equipment and emergency plans with you before you book, and insurance that covers evacuation is essential."
+   ]
+  ]
+ },
+ "sulawesi-baliem": {
+  "title": "Sulawesi & Baliem Valley",
+  "region": "combination",
+  "islands": [
+   "Sulawesi",
+   "Papua"
+  ],
+  "route": [
+   "Makassar",
+   "Toraja",
+   "Bada Valley",
+   "Manado",
+   "Tangkoko",
+   "Wamena"
+  ],
+  "photo": "megalith",
+  "photos": [
+   "baliem-festival",
+   "leang-leang",
+   "tarsier"
+  ],
+  "summary": "From prehistoric Sulawesi to the highland villages of Papua.",
+  "intro": "A journey for travellers who love culture. You see cave art, Toraja and the mysterious statues of Bada Valley, then fly to Papua to trek among the Dani.",
+  "highlights": [
+   "Cave paintings at Leang-Leang",
+   "Sunset on Lake Tempe",
+   "A night in a Torajan village",
+   "The megaliths of Bada Valley",
+   "Tarsiers in Tangkoko",
+   "A trek in the Baliem Valley"
+  ],
+  "transport": "Car, domestic flights and walking",
+  "stays": "Hotels, eco-lodge, cottages by Lake Poso and village houses",
+  "included": [
+   "Trekking guide, cook and porters in the Baliem Valley"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Makassar",
+    "meals": "",
+    "stay": "Hotel in Makassar",
+    "text": "Meet your guide and driver. City tour today or tomorrow, depending on your arrival time."
+   },
+   {
+    "day": "2",
+    "title": "Leang-Leang and Rammang-Rammang",
+    "meals": "",
+    "stay": "Eco-lodge, Rammang-Rammang",
+    "text": "See hand stencils and animal paintings in the caves of Leang-Leang and visit the geopark museum. Lunch at your eco-lodge, then explore the karst hills."
+   },
+   {
+    "day": "3",
+    "title": "Sengkang",
+    "meals": "",
+    "stay": "Hotel BBC, Sengkang",
+    "text": "Drive about four hours into the Bugis heartland. In the afternoon, visit the floating village on Lake Tempe and watch the birds at sunset."
+   },
+   {
+    "day": "4",
+    "title": "To Toraja",
+    "meals": "D",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Cross into Toraja with photo and coffee stops on the way."
+   },
+   {
+    "day": "5",
+    "title": "Toraja sites",
+    "meals": "D",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "A full day at the cave graves of Londa, the cliff graves of Lemo and more."
+   },
+   {
+    "day": "6",
+    "title": "Toraja trekking",
+    "meals": "LD",
+    "stay": "Village house",
+    "text": "Walk past old houses, house graves and rice terraces. Your hosts serve traditional vegetarian food."
+   },
+   {
+    "day": "7",
+    "title": "Back to Rantepao",
+    "meals": "LD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Another half day through villages, gardens and rice fields."
+   },
+   {
+    "day": "8",
+    "title": "To Pendolo",
+    "meals": "BLD",
+    "stay": "Hotel on Lake Poso",
+    "text": "Drive via Palopo market, winding roads, rainforest and cocoa plantations into Central Sulawesi."
+   },
+   {
+    "day": "9",
+    "title": "Lake Poso",
+    "meals": "D",
+    "stay": "Siuri Cottages",
+    "text": "Swim from the white sand of one of the clearest lakes in the world, then follow the shore to Tentena."
+   },
+   {
+    "day": "10",
+    "title": "Tentena",
+    "meals": "D",
+    "stay": "Siuri Cottages",
+    "text": "Visit a Balinese village and a cascading waterfall in the forest."
+   },
+   {
+    "day": "11",
+    "title": "Bada Valley",
+    "meals": "LD",
+    "stay": "Simple guesthouse",
+    "text": "A local guide takes you across the wide plain to the ancient stone statues. Some walking is included."
+   },
+   {
+    "day": "12",
+    "title": "To Manado",
+    "meals": "BD",
+    "stay": "Hotel in Manado",
+    "text": "Drive to Poso airport and fly to the north of the island."
+   },
+   {
+    "day": "13",
+    "title": "Tangkoko",
+    "meals": "LD",
+    "stay": "Hotel in Manado",
+    "text": "Stop at the waruga tombs of Sawangan. After lunch in Batuputih, explore the forest and see tarsiers appear at dusk."
+   },
+   {
+    "day": "14",
+    "title": "Fly to Jayapura",
+    "meals": "D",
+    "stay": "Hotel in Jayapura",
+    "text": "A free morning, then your flight to Papua."
+   },
+   {
+    "day": "15",
+    "title": "To the Baliem Valley",
+    "meals": "D",
+    "stay": "Hotel in Wamena",
+    "text": "Fly to Wamena. Your guide arranges the trekking permit. Flight times depend on the weather."
+   },
+   {
+    "day": "16",
+    "title": "Baliem Valley tour",
+    "meals": "D",
+    "stay": "Hotel in Wamena",
+    "text": "Visit a village that preserves a mummified ancestor and the busy market of Sogokmo."
+   },
+   {
+    "day": "17-18",
+    "title": "Trekking",
+    "meals": "BLD",
+    "stay": "Village houses",
+    "text": "Walk south of the Baliem Gorge with a guide, cook and porters, past gardens and traditional villages."
+   },
+   {
+    "day": "19",
+    "title": "Back to Wamena",
+    "meals": "D",
+    "stay": "Hotel in Wamena",
+    "text": "Return around noon and rest or explore the town."
+   },
+   {
+    "day": "20",
+    "title": "Departure",
+    "meals": "",
+    "stay": "",
+    "text": "The first flight to Jayapura for your connection."
+   }
+  ],
+  "difficulty": [
+   "Challenging",
+   "Two village treks, in Toraja and in the Baliem Valley, both with hilly paths."
+  ],
+  "season": [
+   "May to September",
+   "Usually the driest months in South Sulawesi and the Baliem Valley."
+  ],
+  "days": 20,
+  "nights": 19,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Why does the Papua part need flexibility?",
+    "Flights to Wamena depend on the weather in the mountains. We plan spare time around them and adapt the programme if needed."
+   ]
+  ]
+ },
+ "trans-sulawesi": {
+  "title": "Trans-Sulawesi Overland",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Bira",
+   "Toraja",
+   "Lake Poso",
+   "Palu",
+   "Gorontalo",
+   "Manado"
+  ],
+  "photo": "trekking",
+  "photos": [
+   "poso-boat",
+   "bunaken-boat",
+   "buffalo-market"
+  ],
+  "summary": "The whole island by road, from the harbours of Makassar to the reefs of Bunaken.",
+  "intro": "One of the great overland journeys of Indonesia. In twenty days you cross Sulawesi from south to north and watch the landscape, food, houses and languages change along the way.",
+  "highlights": [
+   "Limestone valley of Rammang-Rammang",
+   "Three days around Toraja",
+   "Boat across Lake Poso",
+   "The old harbour town of Donggala",
+   "Volcanic lakes and gardens of Tomohon",
+   "Bunaken National Marine Park"
+  ],
+  "transport": "Car or van with driver, lake boat and a boat to Bunaken",
+  "stays": "Hotels and guesthouses on the way, chosen with you",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Makassar",
+    "meals": "LD",
+    "stay": "",
+    "text": "Visit Paotere harbour and Fort Rotterdam, then watch the sunset from Losari Beach."
+   },
+   {
+    "day": "2",
+    "title": "Rammang-Rammang",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Explore the limestone valley by boat on the Pute River. Walk to a prehistoric cave, have lunch cooked by the people of Kampung Berua and visit the Stone Garden. The rice fields are at their best from May to August."
+   },
+   {
+    "day": "3",
+    "title": "Makassar to Bira",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Drive south past the salt farms of Jeneponto and Bisappu waterfall, and stop to see the phinisi boat builders at Tana Beru."
+   },
+   {
+    "day": "4",
+    "title": "Free day in Bira",
+    "meals": "BD",
+    "stay": "",
+    "text": "Relax on the beach, snorkel or visit Liukang Island, where green turtles breed."
+   },
+   {
+    "day": "5",
+    "title": "Bira to Sengkang",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Stop at the Bugis royal museum in Watampone, then cross Lake Tempe to the floating village, water level permitting."
+   },
+   {
+    "day": "6",
+    "title": "Sengkang to Toraja",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Visit a silk-weaving centre and drive via Enrekang and the \"Erotic Mountain\". On arrival, see the tau-tau and hanging graves of Lemo."
+   },
+   {
+    "day": "7",
+    "title": "Suaya, Londa and Kete Kesu",
+    "meals": "BLD",
+    "stay": "",
+    "text": "A full day in Toraja: the baby tree of Suaya, the cave grave of Londa and the old village of Kete Kesu."
+   },
+   {
+    "day": "8",
+    "title": "Batutumonga and Bori",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Mountain views from Batutumonga, a two-hour walk through rice fields and villages, and the megaliths of Bori."
+   },
+   {
+    "day": "9",
+    "title": "Toraja to Pendolo",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Cross the mountains to Palopo, an old port with a historic mosque, then continue about six hours to Pendolo on the south shore of Lake Poso."
+   },
+   {
+    "day": "10",
+    "title": "Lake Poso to Tentena",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Cross the clear lake by local boat when available. Visit a Balinese village and the Sulewana waterfall."
+   },
+   {
+    "day": "11",
+    "title": "Tentena to Palu",
+    "meals": "BLD",
+    "stay": "",
+    "text": "An eight-hour drive through Poso and the rainforest of Kebun Kopi to Palu, the capital of Central Sulawesi."
+   },
+   {
+    "day": "12",
+    "title": "Donggala",
+    "meals": "BLD",
+    "stay": "",
+    "text": "See the traditional house of a former Kaili king, a fishing village and the sandy beaches around Donggala."
+   },
+   {
+    "day": "13",
+    "title": "To Marisa",
+    "meals": "BLD",
+    "stay": "",
+    "text": "A travel day along the bay towards Gorontalo, with a night in the small town of Marisa."
+   },
+   {
+    "day": "14",
+    "title": "Marisa to Gorontalo",
+    "meals": "BLD",
+    "stay": "",
+    "text": "A long, scenic drive with views of the Sulawesi Sea to the old colonial city of Gorontalo."
+   },
+   {
+    "day": "15",
+    "title": "Gorontalo to Tomohon",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Continue to Tomohon, a cool mountain town between two active volcanoes."
+   },
+   {
+    "day": "16",
+    "title": "Tomohon",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Explore the \"city of flowers\" and its famous traditional market. The afternoon is free."
+   },
+   {
+    "day": "17",
+    "title": "Highland lakes to Manado",
+    "meals": "BLD",
+    "stay": "",
+    "text": "See the changing colours of Lake Linow and have lunch beside Lake Tondano, then drive down to Manado."
+   },
+   {
+    "day": "18",
+    "title": "Bunaken",
+    "meals": "BLD",
+    "stay": "",
+    "text": "Take a boat to Bunaken National Marine Park to swim, snorkel or dive over its colourful reefs."
+   },
+   {
+    "day": "19",
+    "title": "Manado",
+    "meals": "BLD",
+    "stay": "",
+    "text": "A short city tour with views from the hills above the bay. The afternoon is free."
+   },
+   {
+    "day": "20",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Transfer to Manado airport."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "The walks are easy, but there are several travel days of six to eight hours."
+  ],
+  "season": [
+   "May to October",
+   "Usually drier in the south. Weather in the north and centre differs, so we advise you for your dates."
+  ],
+  "days": 20,
+  "nights": 19,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Is this tour only driving?",
+    "No. There are free afternoons and beach time in Bira, Tomohon and Manado, plus boat trips, village walks and snorkelling. We can also replace long drives with a flight."
+   ]
+  ]
+ },
+ "mahakam-sulawesi": {
+  "title": "Mahakam & Sulawesi",
+  "region": "combination",
+  "islands": [
+   "Kalimantan",
+   "Sulawesi"
+  ],
+  "route": [
+   "Samboja",
+   "Mahakam",
+   "Makassar",
+   "Toraja",
+   "Sengkang",
+   "Bunaken"
+  ],
+  "photo": "longhouse",
+  "photos": [
+   "mahakam-boat",
+   "tau-tau",
+   "bunaken-sunset"
+  ],
+  "summary": "Six days on the Mahakam, three in Toraja and three on the reefs of Bunaken.",
+  "intro": "This route goes further up the Mahakam than our other trips, to the villages of the Dayak Kenyah. Then you fly to Sulawesi for Toraja in the south and Bunaken in the north.",
+  "highlights": [
+   "Six days by houseboat",
+   "A night in a Dayak Kenyah village",
+   "Longhouse and dance in Eheng",
+   "Three days in Toraja",
+   "Silk weavers and Lake Tempe",
+   "Snorkelling or a dive course at Bunaken"
+  ],
+  "transport": "Houseboat, canoe, car, domestic flights and a private boat",
+  "stays": "Eco-lodge, air-conditioned houseboat, hotels and Bunaken Island",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Balikpapan",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight via Singapore."
+   },
+   {
+    "day": "2",
+    "title": "Samboja Lestari",
+    "meals": "",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Stay in a lodge in the replanted rainforest, home to rescued orangutans and sun bears."
+   },
+   {
+    "day": "3",
+    "title": "Nature trails",
+    "meals": "",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Look for wildlife and learn how the forest is being restored."
+   },
+   {
+    "day": "4",
+    "title": "Board the houseboat",
+    "meals": "",
+    "stay": "On board",
+    "text": "Your floating hotel for six days, with an open deck and an air-conditioned sleeping room."
+   },
+   {
+    "day": "5",
+    "title": "Muara Muntai and Mancong",
+    "meals": "",
+    "stay": "On board",
+    "text": "Cross Lake Jempang by canoe, look for wildlife along the Ohong creek and visit the longhouse in Mancong. In Tanjung Isuy, the Dayak Benuaq welcome you with a dance."
+   },
+   {
+    "day": "6-7",
+    "title": "Upper Mahakam",
+    "meals": "",
+    "stay": "On board or village house",
+    "text": "Look for Irrawaddy dolphins and cruise to Datah Bilang and Rukun Damai, villages of the Dayak Kenyah. You may spend a night in a local house."
+   },
+   {
+    "day": "8",
+    "title": "Eheng and Melak",
+    "meals": "",
+    "stay": "On board",
+    "text": "Visit the longhouse of Eheng, see a traditional dance and swim below a waterfall."
+   },
+   {
+    "day": "9",
+    "title": "Tenggarong",
+    "meals": "",
+    "stay": "Hotel in Balikpapan",
+    "text": "See the collection of the Mulawarman museum, then drive to Balikpapan."
+   },
+   {
+    "day": "10",
+    "title": "Fly to Makassar",
+    "meals": "",
+    "stay": "Hotel in Makassar",
+    "text": "Visit Fort Rotterdam and a shell collection, and watch the sunset at Paotere."
+   },
+   {
+    "day": "11",
+    "title": "Karst and caves",
+    "meals": "",
+    "stay": "Hotel in Pare-Pare",
+    "text": "Hike two hours to caves with prehistoric paintings and rest in village houses. Continue to Pare-Pare."
+   },
+   {
+    "day": "12",
+    "title": "To Toraja",
+    "meals": "",
+    "stay": "Hotel in Toraja",
+    "text": "Coffee with a view of Buntu Kabobong and lunch on arrival."
+   },
+   {
+    "day": "13-15",
+    "title": "Toraja",
+    "meals": "",
+    "stay": "Hotel in Toraja",
+    "text": "Three days for Lemo, Londa, Kete Kesu, any ceremonies that take place and a full-day walk to quiet villages."
+   },
+   {
+    "day": "16",
+    "title": "Sengkang",
+    "meals": "",
+    "stay": "Hotel in Sengkang",
+    "text": "Meet the silk weavers of Lempangan and visit the floating village on Lake Tempe at sunset."
+   },
+   {
+    "day": "17",
+    "title": "Bantimurung and Manado",
+    "meals": "",
+    "stay": "Hotel in Manado",
+    "text": "Cool off at the waterfall, known for its butterflies, before your flight north."
+   },
+   {
+    "day": "18-20",
+    "title": "Bunaken",
+    "meals": "",
+    "stay": "Bunaken Island",
+    "text": "Snorkel at different spots with a private boat, look for dolphins or take a dive course."
+   },
+   {
+    "day": "21",
+    "title": "Departure",
+    "meals": "",
+    "stay": "",
+    "text": "Boat to Manado and transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Relaxed river days, short walks and one full-day walk in Toraja."
+  ],
+  "season": [
+   "May to October",
+   "Usually drier. River trips depend on the water level."
+  ],
+  "days": 21,
+  "nights": 20,
+  "note": "The river programme depends on the water level of the Mahakam.",
+  "hero": "",
+  "faq": [
+   [
+    "What is the houseboat like?",
+    "It has an open deck to watch the river and an air-conditioned sleeping room. The crew cooks and looks after you."
+   ]
+  ]
+ },
+ "best-of-kalimantan": {
+  "title": "Best of Kalimantan",
+  "region": "kalimantan",
+  "islands": [],
+  "route": [
+   "Balikpapan",
+   "Samboja",
+   "Mahakam",
+   "Kutai",
+   "Wahau",
+   "Lesan",
+   "Derawan"
+  ],
+  "photo": "samboja",
+  "photos": [
+   "proboscis-monkey",
+   "longhouse",
+   "derawan"
+  ],
+  "summary": "River cruise, two rainforest parks, Dayak villages and the Derawan Islands in one trip.",
+  "intro": "A route that few foreign visitors have travelled. It combines four days on the Mahakam with trekking in Kutai and Lesan, and ends on the islands off the coast.",
+  "highlights": [
+   "Optional volunteer day at Samboja Lestari",
+   "Four days on a private houseboat",
+   "The equator monument near Bontang",
+   "Searching for wild orangutans in Kutai",
+   "Two nights in the Lesan rainforest",
+   "Turtles, mantas and jellyfish at Derawan"
+  ],
+  "transport": "Car, houseboat, longtail boat, motorised canoe and speedboat",
+  "stays": "Hotels, eco-lodge, houseboat, research station, forest lodge and cottages above the sea",
+  "included": [
+   "Park rangers in Kutai National Park"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Kalimantan",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight to Indonesia."
+   },
+   {
+    "day": "2",
+    "title": "Arrive in Balikpapan",
+    "meals": "",
+    "stay": "Hotel in Balikpapan",
+    "text": "Fly on from Jakarta and meet your guide. In the evening you get a first briefing."
+   },
+   {
+    "day": "3",
+    "title": "Margomulyo mangroves",
+    "meals": "B",
+    "stay": "Hotel in Balikpapan",
+    "text": "A free morning for the pool or Kebun Sayur market. In the afternoon, take an open boat through a mangrove forest run by local people, a good place to see proboscis monkeys."
+   },
+   {
+    "day": "4",
+    "title": "To Samboja Lestari",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Many of the orangutans here were rescued from cages and illegal trade. You stay in an eco-lodge in the forest, and your visit helps to pay for their care."
+   },
+   {
+    "day": "5",
+    "title": "Samboja Lestari",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Join the volunteers of the BOS Foundation for a day, or choose an excursion: a boat trip for proboscis monkeys on Sungai Hitam, or a rainforest walk at Sungai Wain."
+   },
+   {
+    "day": "6",
+    "title": "Start of the river cruise",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Drive 2.5 hours to Loa Janan and board your houseboat. Relax while the crew heads upstream."
+   },
+   {
+    "day": "7",
+    "title": "Lake Jempang and Mancong",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Walk through Muara Muntai, built entirely of ironwood. Continue by longtail boat across the lake and up the Ohong creek to Mancong, where the Dayak welcome you with a dance."
+   },
+   {
+    "day": "8",
+    "title": "Orchids and longhouse",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "From Melak, visit the Kersik Luway reserve to look for black orchids with a ranger, then a centuries-old longhouse with carved totems. Sail downstream at sunset."
+   },
+   {
+    "day": "9",
+    "title": "Tenggarong to Samarinda",
+    "meals": "BL",
+    "stay": "Hotel in Samarinda",
+    "text": "Visit the museum of the Kutai sultans, then say goodbye to your crew in Loa Janan. The afternoon is free."
+   },
+   {
+    "day": "10",
+    "title": "Across the equator to Kutai",
+    "meals": "BD",
+    "stay": "Research station",
+    "text": "Stop at the equator monument and in Bontang. From Sangatta, a longtail boat takes you into Kutai National Park for a first afternoon walk and a night walk."
+   },
+   {
+    "day": "11",
+    "title": "Kutai National Park",
+    "meals": "BLD",
+    "stay": "Research station",
+    "text": "A full day of trekking on small forest trails with a ranger, in search of wild orangutans."
+   },
+   {
+    "day": "12",
+    "title": "Kutai to Sangatta",
+    "meals": "B",
+    "stay": "Hotel in Sangatta",
+    "text": "One more morning walk of two hours, then a short trip to a comfortable hotel with a pool."
+   },
+   {
+    "day": "13",
+    "title": "To Wahau",
+    "meals": "B",
+    "stay": "Guesthouse in Wahau",
+    "text": "Visit the morning market, then drive five hours to Wahau. In the Dayak village of Miau Baru, see fine carvings and perhaps meet the last women with traditional tattoos and long earlobes."
+   },
+   {
+    "day": "14",
+    "title": "Into the Lesan forest",
+    "meals": "BLD",
+    "stay": "Forest lodge",
+    "text": "Register with the chief of a Dayak Gaai village, then travel 50 minutes upriver by motorised canoe. Your lodge is simple, without electricity, and surrounded by forest."
+   },
+   {
+    "day": "15",
+    "title": "Lesan trek",
+    "meals": "BLD",
+    "stay": "Forest lodge",
+    "text": "Start with an early wildlife walk. Then follow a hilly trail of about 3.5 hours to a waterfall for a swim."
+   },
+   {
+    "day": "16",
+    "title": "To Berau",
+    "meals": "B",
+    "stay": "Hotel in Berau",
+    "text": "A last morning walk before you return by longboat and bus to Berau."
+   },
+   {
+    "day": "17",
+    "title": "To Derawan",
+    "meals": "BLD",
+    "stay": "Cottage on stilts",
+    "text": "Drive three hours to Tanjung Batu and cross by speedboat. Turtles swim around your cottage."
+   },
+   {
+    "day": "18",
+    "title": "Island hopping",
+    "meals": "BLD",
+    "stay": "Cottage on stilts",
+    "text": "Snorkel at Maratua, swim with stingless jellyfish on Kakaban and look for manta rays at Sangalaki."
+   },
+   {
+    "day": "19",
+    "title": "Free day on Derawan",
+    "meals": "BLD",
+    "stay": "Cottage on stilts",
+    "text": "Snorkel at another reef or visit the turtle hatchery."
+   },
+   {
+    "day": "20",
+    "title": "Back to Berau",
+    "meals": "B",
+    "stay": "Hotel in Berau",
+    "text": "Return by speedboat and van for your last evening in Kalimantan."
+   },
+   {
+    "day": "21",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Fly home via Balikpapan and Jakarta."
+   },
+   {
+    "day": "22",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Several rainforest walks of two to four hours in heat and humidity, and simple lodging in the forest."
+  ],
+  "season": [
+   "June to October",
+   "Usually drier for jungle walks, with a calmer sea around Derawan."
+  ],
+  "days": 22,
+  "nights": 20,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "How basic is the accommodation in the forest?",
+    "The research station in Kutai and the lodge in Lesan are simple, and Lesan has no electricity. Comfortable hotels before and after let you rest."
+   ]
+  ]
+ },
+ "best-of-east-indonesia": {
+  "title": "Best of East Indonesia",
+  "region": "combination",
+  "islands": [
+   "Kalimantan",
+   "Sulawesi",
+   "Moluccas"
+  ],
+  "route": [
+   "Balikpapan",
+   "Samboja",
+   "Mahakam",
+   "Toraja",
+   "Sengkang",
+   "Seram",
+   "Saparua"
+  ],
+  "photo": "samboja",
+  "photos": [
+   "toraja",
+   "sawai",
+   "hornbill"
+  ],
+  "summary": "Orangutans, a private houseboat, Toraja and the rainforest of Seram in one trip.",
+  "intro": "Our signature combination links three very different regions. You help at an orangutan centre, cruise the Mahakam, walk in Toraja and end with reefs and jungle in the Moluccas.",
+  "highlights": [
+   "Volunteer day at Samboja Lestari",
+   "Three days on a private houseboat",
+   "Dayak welcome ceremony",
+   "Proboscis monkeys near Balikpapan",
+   "Walks and ceremonies in Toraja",
+   "Snorkelling and a jungle night on Seram"
+  ],
+  "transport": "Domestic flights, houseboat, car, fast boat and longboat",
+  "stays": "Eco-lodge, houseboat, hotels, a guesthouse above the sea and one jungle night",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Indonesia",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight to Jakarta and on to Balikpapan."
+   },
+   {
+    "day": "2",
+    "title": "Samboja Lestari",
+    "meals": "D",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Drive 1.5 hours to one of the largest orangutan rehabilitation centres in Kalimantan and stay in a comfortable eco-lodge in the forest."
+   },
+   {
+    "day": "3",
+    "title": "With the orangutans",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Spend the day as a BOS Foundation volunteer and visit the orangutan islands with a guide. You can also choose a boat trip to see proboscis monkeys or a rainforest walk."
+   },
+   {
+    "day": "4",
+    "title": "Start of the river cruise",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Drive to Loa Janan, board your houseboat and watch life on the river as you head for Muara Muntai."
+   },
+   {
+    "day": "5",
+    "title": "Lake Jempang and Mancong",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Explore a town built of ironwood, cross the lake by longtail boat and look for monkeys along the Ohong creek. In Mancong, the Dayak welcome you with a dance."
+   },
+   {
+    "day": "6",
+    "title": "Tenggarong and mangroves",
+    "meals": "B",
+    "stay": "Hotel in Balikpapan",
+    "text": "Visit the museum of the Kutai sultans and return to Balikpapan. In the afternoon, take a boat through the Margomulyo mangroves."
+   },
+   {
+    "day": "7",
+    "title": "Fly to Makassar",
+    "meals": "B",
+    "stay": "Hotel in Makassar",
+    "text": "Explore Rammang-Rammang on foot and by canoe: limestone towers, a prehistoric cave and a snack in a village house."
+   },
+   {
+    "day": "8",
+    "title": "To Toraja",
+    "meals": "B",
+    "stay": "Hotel in Rantepao",
+    "text": "A drive of eight to nine hours with stops in Pare-Pare and at the \"Erotic Mountain\"."
+   },
+   {
+    "day": "9",
+    "title": "Toraja sites",
+    "meals": "B",
+    "stay": "Hotel in Rantepao",
+    "text": "A full day at Lemo, Londa and Kete Kesu."
+   },
+   {
+    "day": "10",
+    "title": "Toraja on foot",
+    "meals": "B",
+    "stay": "Hotel in Rantepao",
+    "text": "Walk all day between villages that cars can hardly reach, past rice terraces and mountain views."
+   },
+   {
+    "day": "11",
+    "title": "Free day in Toraja",
+    "meals": "B",
+    "stay": "Hotel in Rantepao",
+    "text": "Attend a ceremony if there is one, or join a Torajan cooking class."
+   },
+   {
+    "day": "12",
+    "title": "To Sengkang",
+    "meals": "B",
+    "stay": "Hotel BBC, Sengkang",
+    "text": "Travel via Palopo to the silk weavers of Sengkang and watch the sunset on Lake Tempe from a canoe."
+   },
+   {
+    "day": "13",
+    "title": "Fly to Ambon",
+    "meals": "B",
+    "stay": "Hotel in Ambon",
+    "text": "Drive to Makassar airport for your afternoon flight."
+   },
+   {
+    "day": "14",
+    "title": "To Sawai on Seram",
+    "meals": "BD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Fast boat, seafood lunch in Masohi, a drive through the rainforest and a longboat to the village."
+   },
+   {
+    "day": "15",
+    "title": "Snorkelling",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "The reefs of Tanjung Batu and a barbecue on a white island beach."
+   },
+   {
+    "day": "16",
+    "title": "Jungle river",
+    "meals": "BLD",
+    "stay": "Jungle hut or tent",
+    "text": "Travel up the Salawai River, see sago making and swim at a waterfall. Catch river shrimp with the villagers."
+   },
+   {
+    "day": "17",
+    "title": "Manusela rainforest",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Walk through the forest looking for hornbills and parrots, visit the bird rescue centre near Masihulang and return to Sawai."
+   },
+   {
+    "day": "18",
+    "title": "To Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Cross from Seram by speedboat and swim in front of Fort Duurstede."
+   },
+   {
+    "day": "19",
+    "title": "Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Half a day at the fort, the potters of Ouw, a sago bakery, a baileo house and Haria market."
+   },
+   {
+    "day": "20",
+    "title": "Molana Island",
+    "meals": "BL",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "A 30-minute boat trip to an uninhabited island with a white beach, snorkelling and a barbecue under the palms."
+   },
+   {
+    "day": "21",
+    "title": "Back to Ambon",
+    "meals": "B",
+    "stay": "Hotel in Ambon",
+    "text": "Return by fast boat, with a free afternoon."
+   },
+   {
+    "day": "22",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "A free morning before your flight to Jakarta and home."
+   },
+   {
+    "day": "23",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "One full day of walking in Toraja, a jungle night on Seram and several long travel days."
+  ],
+  "season": [
+   "September and October",
+   "Usually still dry in Kalimantan and Sulawesi and getting drier on Seram."
+  ],
+  "days": 23,
+  "nights": 22,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "How much time do we spend travelling?",
+    "The islands are far apart, so expect three domestic flights and about four long travel days in 23 days. Free days in between give you time to rest."
+   ]
+  ]
+ },
+ "kalimantan-sulawesi-moluccas": {
+  "title": "Kalimantan, Sulawesi & Moluccas",
+  "region": "combination",
+  "islands": [
+   "Kalimantan",
+   "Sulawesi",
+   "Moluccas"
+  ],
+  "route": [
+   "Balikpapan",
+   "Mahakam",
+   "Toraja",
+   "Bira",
+   "Ambon",
+   "Saparua"
+  ],
+  "photo": "mahakam-boat",
+  "photos": [
+   "tongkonan",
+   "boatbuilding",
+   "seram-beach"
+  ],
+  "summary": "Orangutans, houseboat and Toraja, with beach time in Bira and on Saparua.",
+  "intro": "A relaxed version of our three-region journey. It replaces the jungle nights with more beach days and stays in good hotels between the adventures.",
+  "highlights": [
+   "Samboja Lestari orangutan centre",
+   "Three-day Mahakam cruise",
+   "Proboscis monkeys in the mangroves",
+   "Two days in Toraja",
+   "Free time on Bira beach",
+   "Saparua and Molana Island"
+  ],
+  "transport": "Domestic flights, houseboat, car, canoe and fast boat",
+  "stays": "Eco-lodge, houseboat, hotels and beach bungalows",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Indonesia",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight to Jakarta and on to Balikpapan."
+   },
+   {
+    "day": "2",
+    "title": "Arrive in Balikpapan",
+    "meals": "",
+    "stay": "Hotel in Balikpapan",
+    "text": "Check in close to the airport and meet your tour leader for a briefing."
+   },
+   {
+    "day": "3",
+    "title": "Samboja Lestari",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Help as a volunteer at the BOS Foundation, visit the orangutan islands and sleep in the forest lodge."
+   },
+   {
+    "day": "4",
+    "title": "Start of the river cruise",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "An optional early excursion to see proboscis monkeys or the rainforest. After a late breakfast, board your houseboat in Loa Janan."
+   },
+   {
+    "day": "5",
+    "title": "Lake Jempang and Mancong",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Muara Muntai, the lake villages, wildlife along the Ohong creek and a Dayak welcome dance."
+   },
+   {
+    "day": "6",
+    "title": "Tenggarong and mangroves",
+    "meals": "BL",
+    "stay": "Hotel in Balikpapan",
+    "text": "Visit the sultan's museum, return to Balikpapan and see monkeys in the Margomulyo mangroves."
+   },
+   {
+    "day": "7",
+    "title": "Rammang-Rammang",
+    "meals": "B",
+    "stay": "Hotel in Pare-Pare",
+    "text": "Fly to Makassar, explore the karst on foot and by canoe, then continue two hours to the coast."
+   },
+   {
+    "day": "8",
+    "title": "To Toraja",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Five hours into the mountains, with coffee at Buntu Kabobong."
+   },
+   {
+    "day": "9",
+    "title": "Toraja sites",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Lemo, Londa and Kete Kesu, with lunch in Rantepao."
+   },
+   {
+    "day": "10",
+    "title": "Toraja on foot",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "A full-day walk between villages, rice terraces and viewpoints."
+   },
+   {
+    "day": "11",
+    "title": "Sengkang",
+    "meals": "B",
+    "stay": "Hotel BBC, Sengkang",
+    "text": "Travel via Palopo, meet the silk weavers and enjoy sunset on Lake Tempe."
+   },
+   {
+    "day": "12",
+    "title": "To Bira",
+    "meals": "B",
+    "stay": "Beach bungalow, Bira",
+    "text": "See the Bugis regalia in Watampone and the black houses of the Kajang people."
+   },
+   {
+    "day": "13",
+    "title": "Free day in Bira",
+    "meals": "B",
+    "stay": "Beach bungalow, Bira",
+    "text": "Swim, snorkel or visit the weavers of Liukang Island."
+   },
+   {
+    "day": "14",
+    "title": "To Makassar",
+    "meals": "B",
+    "stay": "Hotel in Makassar",
+    "text": "Stop at the boat builders, the seaweed farms and a waterfall in Bantaeng."
+   },
+   {
+    "day": "15",
+    "title": "Free day in Makassar",
+    "meals": "B",
+    "stay": "Hotel in Makassar",
+    "text": "Walk to Fort Rotterdam or take a speedboat to Samalona Island."
+   },
+   {
+    "day": "16",
+    "title": "Fly to Ambon",
+    "meals": "B",
+    "stay": "Hotel in Ambon",
+    "text": "Arrive in the \"province of a thousand islands\"."
+   },
+   {
+    "day": "17",
+    "title": "Free day in Ambon",
+    "meals": "B",
+    "stay": "Hotel in Ambon",
+    "text": "Visit the market, Soya Atas or the beaches. Sunset is best at the Red and White Bridge."
+   },
+   {
+    "day": "18",
+    "title": "To Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Fast boat from Tulehu, then a visit to the Dutch fort and a swim."
+   },
+   {
+    "day": "19",
+    "title": "Around Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Booi, Haria, the potters of Ouw, sago cookies and a beach."
+   },
+   {
+    "day": "20",
+    "title": "Molana Island",
+    "meals": "BL",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "A picnic on a white beach 30 minutes away by boat."
+   },
+   {
+    "day": "21",
+    "title": "Back to Ambon",
+    "meals": "B",
+    "stay": "The Natsepa Resort, Ambon",
+    "text": "A last night at the best beach resort of Ambon."
+   },
+   {
+    "day": "22",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Fly to Jakarta and home."
+   },
+   {
+    "day": "23",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "Sightseeing, short walks and one full day on foot in Toraja."
+  ],
+  "season": [
+   "September to November",
+   "Usually still dry in Kalimantan and Sulawesi and getting drier around Ambon."
+  ],
+  "days": 23,
+  "nights": 21,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Is there time to relax at the beach?",
+    "Yes. You have a free day in Bira, time on Saparua and Molana Island, and a last night at a beach resort near Ambon."
+   ]
+  ]
+ },
+ "sulawesi-flores": {
+  "title": "Sulawesi & Flores",
+  "region": "combination",
+  "islands": [
+   "Sulawesi",
+   "Flores"
+  ],
+  "route": [
+   "Makassar",
+   "Toraja",
+   "Maumere",
+   "Kelimutu",
+   "Bajawa",
+   "Ruteng",
+   "Komodo"
+  ],
+  "photo": "komodo",
+  "photos": [
+   "tongkonan",
+   "flores-house",
+   "tau-tau"
+  ],
+  "summary": "Toraja, coloured crater lakes and Komodo dragons, ending on a private boat.",
+  "intro": "Two islands known for strong traditions and beautiful landscapes. You trek in Toraja, cross Flores from east to west and sail through Komodo National Park.",
+  "highlights": [
+   "Three-day trek in Toraja",
+   "Sunrise over the Kelimutu crater lakes",
+   "The 17 Islands of Riung",
+   "A night in a traditional Ngada village",
+   "Spider-web rice fields near Ruteng",
+   "Two days by private boat in Komodo"
+  ],
+  "transport": "Bus and car, domestic flights and a private boat",
+  "stays": "Hotels, lodges, village houses, a convent guesthouse and one night on board",
+  "included": [
+   "Park ranger on Rinca and Komodo"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Indonesia",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight."
+   },
+   {
+    "day": "2",
+    "title": "Arrive in Makassar",
+    "meals": "",
+    "stay": "Hotel in Makassar",
+    "text": "Connect in Jakarta and transfer to your hotel."
+   },
+   {
+    "day": "3",
+    "title": "Free day in Makassar",
+    "meals": "B",
+    "stay": "Hotel in Makassar",
+    "text": "See Fort Rotterdam and Paotere by becak, or take a snorkelling trip to the islands."
+   },
+   {
+    "day": "4",
+    "title": "To Toraja",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Eight hours by comfortable bus, with lunch in Pare-Pare and coffee at the \"Erotic Mountain\"."
+   },
+   {
+    "day": "5",
+    "title": "Toraja sites",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Kete Kesu, Londa, Lemo and the royal graves of Sangalla."
+   },
+   {
+    "day": "6-7",
+    "title": "Toraja trekking",
+    "meals": "BLD",
+    "stay": "Village houses",
+    "text": "Walk through remote villages and stay in tongkonan houses. You may be welcomed at a ceremony."
+   },
+   {
+    "day": "8",
+    "title": "Back to Rantepao",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "A last morning among rice fields, then lunch and return to your hotel."
+   },
+   {
+    "day": "9",
+    "title": "To Bali",
+    "meals": "B",
+    "stay": "Airport hotel, Bali",
+    "text": "Drive to Makassar airport and fly to Bali, your stopover on the way to Flores."
+   },
+   {
+    "day": "10",
+    "title": "Fly to Maumere",
+    "meals": "B",
+    "stay": "Beach resort, Maumere",
+    "text": "Visit the stilt village of Wuring and the local market."
+   },
+   {
+    "day": "11",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Beach resort, Maumere",
+    "text": "Snorkel in front of your hotel or relax by the pool."
+   },
+   {
+    "day": "12",
+    "title": "To Moni",
+    "meals": "B",
+    "stay": "Kelimutu lodge",
+    "text": "Visit the museum of Ledalero, the 1899 Portuguese church in Sikka and its ikat weavers, then have lunch at Paga beach."
+   },
+   {
+    "day": "13",
+    "title": "Kelimutu to Riung",
+    "meals": "B",
+    "stay": "Guesthouse in Riung",
+    "text": "Leave at 4 am to see sunrise over the three coloured lakes. Continue through Lio villages and Ende, and see the blue stone beach of Penggajawa."
+   },
+   {
+    "day": "14",
+    "title": "The 17 Islands",
+    "meals": "BL",
+    "stay": "Hotel in Bajawa",
+    "text": "Snorkel over the reefs and enjoy a barbecue on a white beach. Later, relax in the hot spring of Soa on the way to Bajawa."
+   },
+   {
+    "day": "15",
+    "title": "Sunrise and Bena",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "Climb the Wawo Muda volcano for sunrise. Visit the megalithic village of Bena and walk two hours past plantations to the village where you stay."
+   },
+   {
+    "day": "16",
+    "title": "Hot spring",
+    "meals": "B",
+    "stay": "Hotel in Bajawa",
+    "text": "Walk through more villages and soak in the hot spring of Malanage."
+   },
+   {
+    "day": "17",
+    "title": "To Ruteng",
+    "meals": "B",
+    "stay": "Convent guesthouse, Ruteng",
+    "text": "See palm spirit distilled in Aimere and stop at Lake Ranamese. Visit Liang Bua, the cave where Homo floresiensis was found."
+   },
+   {
+    "day": "18",
+    "title": "To Labuan Bajo",
+    "meals": "B",
+    "stay": "Hotel in Labuan Bajo",
+    "text": "Stop at Cancar to see rice fields laid out like spider webs."
+   },
+   {
+    "day": "19",
+    "title": "Rinca Island",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Sail 2.5 hours to Rinca for a walk among Komodo dragons, deer and buffaloes. At dusk, watch the flying foxes leave Kalong Island."
+   },
+   {
+    "day": "20",
+    "title": "Komodo",
+    "meals": "BLD",
+    "stay": "Hotel in Labuan Bajo",
+    "text": "Trek on Komodo with a ranger, swim at Pink Beach and look for manta rays before sailing back."
+   },
+   {
+    "day": "21",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Hotel in Labuan Bajo",
+    "text": "Rent a bike, book a massage or enjoy the harbour."
+   },
+   {
+    "day": "22",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Fly via Bali and Jakarta."
+   },
+   {
+    "day": "23",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Village trekking in Toraja, early starts for sunrise walks and hikes on Komodo and Rinca."
+  ],
+  "season": [
+   "April to October",
+   "The drier season on Bali, Java and Flores. It is also a good time for Toraja."
+  ],
+  "days": 23,
+  "nights": 20,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Will we see Komodo dragons?",
+    "Almost certainly. You walk with a ranger on both Rinca and Komodo, where the dragons live in the wild."
+   ]
+  ]
+ },
+ "sumatra-java-sulawesi": {
+  "title": "Sumatra, Java & Sulawesi",
+  "region": "combination",
+  "islands": [
+   "Sumatra",
+   "Java",
+   "Sulawesi"
+  ],
+  "route": [
+   "Bukit Lawang",
+   "Tangkahan",
+   "Lake Toba",
+   "Yogyakarta",
+   "Borobudur",
+   "Toraja"
+  ],
+  "photo": "java-temple",
+  "photos": [
+   "tongkonan",
+   "tau-tau",
+   "bromo"
+  ],
+  "summary": "Jungle, temples and ancestral culture: our recommended highlights of Indonesia.",
+  "intro": "If this is your first visit and you want to see the best of the country, this is the combination we recommend. It joins the rainforest of Sumatra, the great temples of Java and the culture of Toraja.",
+  "highlights": [
+   "Two-day jungle trek at Bukit Lawang",
+   "Tubing back to the village",
+   "Three nights on Lake Toba",
+   "Sunrise at Borobudur",
+   "Dieng Plateau and Prambanan",
+   "Three days in Toraja"
+  ],
+  "transport": "Car, domestic flights, ferry and river raft",
+  "stays": "Guesthouses, one jungle camp, cottages at Lake Toba and hotels",
+  "included": [
+   "Local jungle guides"
+  ],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Medan to Bukit Lawang",
+    "meals": "",
+    "stay": "Guesthouse in Bukit Lawang",
+    "text": "Drive from Medan to the edge of Gunung Leuser National Park, the best place to see Sumatran orangutans."
+   },
+   {
+    "day": "2",
+    "title": "Village walk",
+    "meals": "BL",
+    "stay": "Guesthouse in Bukit Lawang",
+    "text": "Follow a small river past cacao, rubber and rice fields, with lunch in a village house."
+   },
+   {
+    "day": "3",
+    "title": "Jungle trek",
+    "meals": "BLD",
+    "stay": "Jungle camp",
+    "text": "Two days in the rainforest begin. Look for gibbons, Thomas's leaf monkeys, hornbills and wild orangutans."
+   },
+   {
+    "day": "4",
+    "title": "Trek and tubing",
+    "meals": "BL",
+    "stay": "Guesthouse in Bukit Lawang",
+    "text": "Wake with the sounds of the jungle, walk on, and float back to the village by raft."
+   },
+   {
+    "day": "5",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Guesthouse in Bukit Lawang",
+    "text": "An optional cooking class with a local family, or a day of rest."
+   },
+   {
+    "day": "6",
+    "title": "To Tangkahan",
+    "meals": "B",
+    "stay": "Guesthouse in Tangkahan",
+    "text": "A village that moved from illegal logging to protecting the forest and earning from tourism."
+   },
+   {
+    "day": "7",
+    "title": "Elephant patrol camp",
+    "meals": "B",
+    "stay": "Guesthouse in Tangkahan",
+    "text": "Meet the elephants that help the rangers at bath time, and learn about their food plants on a forest walk."
+   },
+   {
+    "day": "8",
+    "title": "Forest hike",
+    "meals": "BL",
+    "stay": "Guesthouse in Tangkahan",
+    "text": "About five hours in the jungle with a local guide."
+   },
+   {
+    "day": "9",
+    "title": "To Lake Toba",
+    "meals": "B",
+    "stay": "Cottages on Samosir",
+    "text": "Eight hours by road via the Sipiso-Piso waterfall, then the ferry to Samosir Island."
+   },
+   {
+    "day": "10-11",
+    "title": "Lake Toba",
+    "meals": "B",
+    "stay": "Cottages on Samosir",
+    "text": "Two free days. Swim in the clear lake, or cycle to Tomok and Ambarita to see Batak dances and the stone chairs of the old kings."
+   },
+   {
+    "day": "12",
+    "title": "Fly to Yogyakarta",
+    "meals": "B",
+    "stay": "Royal Ambarrukmo, Yogyakarta",
+    "text": "Boat to Parapat, transfer to Silangit airport and fly via Jakarta."
+   },
+   {
+    "day": "13",
+    "title": "Yogyakarta",
+    "meals": "B",
+    "stay": "Royal Ambarrukmo, Yogyakarta",
+    "text": "The Kraton, the Water Castle, batik and shadow puppet makers, and the Sonobudoyo museum."
+   },
+   {
+    "day": "14",
+    "title": "Dieng Plateau",
+    "meals": "B",
+    "stay": "Hotel near Borobudur",
+    "text": "Visit the mountain village known as Nepal van Java, then the crater, lake and temples of Dieng."
+   },
+   {
+    "day": "15",
+    "title": "Sunrise at Borobudur",
+    "meals": "B",
+    "stay": "Hotel near Borobudur",
+    "text": "Watch the sun rise from a hill, tour a village by horse cart and learn some gamelan. Then visit Borobudur, Pawon and Mendut."
+   },
+   {
+    "day": "16",
+    "title": "Prambanan",
+    "meals": "B",
+    "stay": "Royal Ambarrukmo, Yogyakarta",
+    "text": "Return via silversmiths and stone carvers, and end in Malioboro street."
+   },
+   {
+    "day": "17",
+    "title": "Fly to Makassar",
+    "meals": "B",
+    "stay": "Aston Makassar or similar",
+    "text": "A free morning, then your flight and a short city tour with dinner."
+   },
+   {
+    "day": "18",
+    "title": "To Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Overland through Bugis country, with seafood lunch in Pare-Pare."
+   },
+   {
+    "day": "19",
+    "title": "South Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Lemo, Suaya and the baby grave, with a traditional lunch."
+   },
+   {
+    "day": "20",
+    "title": "North and east Toraja",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Kete Kesu, Bori and Pallawa."
+   },
+   {
+    "day": "21",
+    "title": "Ceremony or mountains",
+    "meals": "BLD",
+    "stay": "Misiliana Hotel, Rantepao",
+    "text": "Attend a local event if there is one, or visit Batutumonga."
+   },
+   {
+    "day": "22",
+    "title": "Back to Makassar",
+    "meals": "BLD",
+    "stay": "Aston Makassar or similar",
+    "text": "Drive back with lunch in Pare-Pare and dinner in the city."
+   },
+   {
+    "day": "23",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "A free morning, then lunch and transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Two days of jungle trekking with a night in camp, and a five-hour forest hike."
+  ],
+  "season": [
+   "May to September",
+   "Usually drier in all three regions."
+  ],
+  "days": 23,
+  "nights": 22,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Is this a good first trip to Indonesia?",
+    "Yes. It combines wild orangutans, the great temples of Java and the living traditions of Toraja, with free days to rest."
+   ]
+  ]
+ },
+ "bali-java": {
+  "title": "Bali & Java",
+  "region": "combination",
+  "islands": [
+   "Bali",
+   "Java"
+  ],
+  "route": [
+   "Sanur",
+   "Lovina",
+   "Bromo",
+   "Solo",
+   "Borobudur",
+   "Yogyakarta",
+   "Bandung",
+   "Bogor"
+  ],
+  "photo": "bromo",
+  "photos": [
+   "java-temple",
+   "rafting"
+  ],
+  "summary": "Overland from the beaches of Bali to Jakarta, past volcanoes, temples and tea fields.",
+  "intro": "Beyond the east we also know Java and Bali well. With your own driver you travel at your own pace, with several free days to plan along the way.",
+  "highlights": [
+   "Turtle patrol at Sukamade beach",
+   "Sunrise at Mount Bromo",
+   "Batik and palaces of Solo",
+   "Borobudur and village life in Candirejo",
+   "Four nights for Yogyakarta and Borobudur",
+   "Tea plantations at Puncak Pass"
+  ],
+  "transport": "Car with driver, ferry and jeep",
+  "stays": "Beach hotels, plantation hotel, resorts and city hotels",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Arrive in Bali",
+    "meals": "",
+    "stay": "Beach hotel, Sanur",
+    "text": "Transfer to your hotel on the beach."
+   },
+   {
+    "day": "2",
+    "title": "Free day in Sanur",
+    "meals": "B",
+    "stay": "Beach hotel, Sanur",
+    "text": "Recover from your flight by the sea or the pool."
+   },
+   {
+    "day": "3",
+    "title": "Across Bali to Lovina",
+    "meals": "B",
+    "stay": "Cottages in Lovina",
+    "text": "Travel through the mountains with a stop at the lake temple of Bedugul. End the day with sunset on the beach."
+   },
+   {
+    "day": "4",
+    "title": "To Java",
+    "meals": "B",
+    "stay": "Hotel in Banyuwangi",
+    "text": "Follow the north coast to Pulaki temple and take the ferry to Java."
+   },
+   {
+    "day": "5",
+    "title": "Sukamade",
+    "meals": "BLD",
+    "stay": "Guesthouse in Sukamade",
+    "text": "A real jeep adventure over dirt roads and through rivers. At night, join the patrol to see turtles lay their eggs."
+   },
+   {
+    "day": "6",
+    "title": "To Kalibaru",
+    "meals": "B",
+    "stay": "Plantation hotel, Kalibaru",
+    "text": "Explore the beach once more, then visit a plantation full of spices and herbs."
+   },
+   {
+    "day": "7",
+    "title": "Mount Bromo",
+    "meals": "B",
+    "stay": "Hotel at the crater rim",
+    "text": "Travel to the volcano. Before dawn, a jeep takes you to the viewpoint for sunrise, followed by the sea of sand and the crater."
+   },
+   {
+    "day": "8",
+    "title": "Malang",
+    "meals": "B",
+    "stay": "Hotel in Malang",
+    "text": "A pleasant hill town with many colonial houses."
+   },
+   {
+    "day": "9",
+    "title": "To Solo",
+    "meals": "B",
+    "stay": "Hotel in Solo",
+    "text": "A longer travel day to the old royal city in Central Java."
+   },
+   {
+    "day": "10",
+    "title": "Solo",
+    "meals": "B",
+    "stay": "Hotel in Solo",
+    "text": "Batik workshops in Laweyan, the Klewer market and the palace, or the mountain temples of Sukuh and Cetho."
+   },
+   {
+    "day": "11",
+    "title": "To Ambarawa",
+    "meals": "B",
+    "stay": "Resort in Bandungan",
+    "text": "Visit a gong workshop on the way to the cool hills."
+   },
+   {
+    "day": "12",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Resort in Bandungan",
+    "text": "Relax or plan a short trip with your driver."
+   },
+   {
+    "day": "13",
+    "title": "Semarang",
+    "meals": "B",
+    "stay": "Resort in Bandungan",
+    "text": "The old town, the Sam Poo Kong temple and Lawang Sewu, the building of a thousand doors."
+   },
+   {
+    "day": "14",
+    "title": "To Borobudur",
+    "meals": "B",
+    "stay": "Hotel near Borobudur",
+    "text": "Drive through the villages of Central Java."
+   },
+   {
+    "day": "15",
+    "title": "Borobudur and Candirejo",
+    "meals": "BL",
+    "stay": "Hotel near Borobudur",
+    "text": "Visit the temple, then tour the village of Candirejo by horse cart, play gamelan and have lunch with the villagers."
+   },
+   {
+    "day": "16",
+    "title": "To Yogyakarta",
+    "meals": "B",
+    "stay": "Hotel in Yogyakarta",
+    "text": "Stop at the stone carvers of Muntilan."
+   },
+   {
+    "day": "17-18",
+    "title": "Yogyakarta",
+    "meals": "B",
+    "stay": "Hotel in Yogyakarta",
+    "text": "Two days to fill as you like with your guide."
+   },
+   {
+    "day": "19",
+    "title": "To Purwokerto",
+    "meals": "B",
+    "stay": "Hotel in Purwokerto",
+    "text": "Five hours through the countryside, with time for the Baturraden waterfall."
+   },
+   {
+    "day": "20",
+    "title": "To Bandung",
+    "meals": "B",
+    "stay": "Hotel in Bandung",
+    "text": "Six hours via Tasikmalaya, with stops for local food."
+   },
+   {
+    "day": "21-22",
+    "title": "Bandung",
+    "meals": "B",
+    "stay": "Hotel in Bandung",
+    "text": "Hear the angklung orchestra of Saung Udjo, visit the Tangkuban Perahu volcano or explore the city."
+   },
+   {
+    "day": "23",
+    "title": "Puncak Pass to Bogor",
+    "meals": "B",
+    "stay": "Hotel in Bogor",
+    "text": "See the tea plantations of Gunung Mas and the presidential palace at Cipanas."
+   },
+   {
+    "day": "24",
+    "title": "Bogor",
+    "meals": "B",
+    "stay": "Hotel in Bogor",
+    "text": "A last day in the famous botanical garden."
+   },
+   {
+    "day": "25",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Two hours by toll road to Jakarta airport."
+   }
+  ],
+  "difficulty": [
+   "Easy",
+   "An overland journey with short walks. Bromo and Sukamade mean early or late hours."
+  ],
+  "season": [
+   "April to October",
+   "The drier season on Bali, Java and Flores."
+  ],
+  "days": 25,
+  "nights": 24,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Do we need to be fit for Mount Bromo?",
+    "Not especially. A jeep takes you to the viewpoint, and the walk across the sand to the crater ends with a flight of steps."
+   ]
+  ]
+ },
+ "kalimantan-sulawesi-bali": {
+  "title": "Kalimantan, Sulawesi & Bali",
+  "region": "combination",
+  "islands": [
+   "Kalimantan",
+   "Sulawesi",
+   "Bali"
+  ],
+  "route": [
+   "Balikpapan",
+   "Mahakam",
+   "Makassar",
+   "Toraja",
+   "Bira",
+   "Ubud"
+  ],
+  "photo": "dayak-dance",
+  "photos": [
+   "sun-bear",
+   "trekking",
+   "selayar-beach"
+  ],
+  "summary": "Volunteering, river cruising, trekking, snorkelling and cycling, with time to rest.",
+  "intro": "A balanced holiday on three islands. Active days alternate with free time, and the last days in Ubud are a gentle way to finish.",
+  "highlights": [
+   "Orangutans and sun bears at Samboja",
+   "Five days on a private houseboat",
+   "Two nights in a karst village",
+   "Three-day trek in Toraja",
+   "Beach days in Bira",
+   "Cycling near Ubud"
+  ],
+  "transport": "Domestic flights, houseboat, car, canoe and bicycle",
+  "stays": "Eco-lodge, houseboat, hotels and village houses",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Balikpapan",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight via Singapore."
+   },
+   {
+    "day": "2",
+    "title": "Samboja Lestari",
+    "meals": "LD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Settle in at the lodge in a forest that was replanted for orangutans and other wildlife."
+   },
+   {
+    "day": "3",
+    "title": "Nature trails",
+    "meals": "BLD",
+    "stay": "Samboja Lestari Lodge",
+    "text": "Walk with a local guide and see the work of the orangutan and sun bear centres."
+   },
+   {
+    "day": "4",
+    "title": "Board the houseboat",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Drive to Loa Janan and start your cruise on the Mahakam."
+   },
+   {
+    "day": "5",
+    "title": "Muara Muntai and Mancong",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Cross Lake Jempang by canoe, look for proboscis monkeys and enjoy a Dayak Benuaq dance at the longhouse."
+   },
+   {
+    "day": "6",
+    "title": "River dolphins",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Look for Irrawaddy dolphins and stop at Dayak villages upstream."
+   },
+   {
+    "day": "7",
+    "title": "Eheng and Melak",
+    "meals": "BLD",
+    "stay": "On board",
+    "text": "Visit an old longhouse, a waterfall and the black orchid reserve."
+   },
+   {
+    "day": "8",
+    "title": "Fly to Makassar",
+    "meals": "BL",
+    "stay": "Hotel in Makassar",
+    "text": "See the museum of Tenggarong, then drive to Balikpapan airport."
+   },
+   {
+    "day": "9-10",
+    "title": "Bantimurung and karst village",
+    "meals": "BLD",
+    "stay": "Village house",
+    "text": "Visit the waterfall, hike two hours to caves with prehistoric paintings and spend two nights with a village community. Join your hosts in the fields or see how palm sugar is made."
+   },
+   {
+    "day": "11",
+    "title": "To Toraja",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Lunch in Pare-Pare and views of the \"Erotic Mountain\" on the way."
+   },
+   {
+    "day": "12",
+    "title": "Free day in Toraja",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "Visit Lemo, Londa and Kete Kesu, or attend a ceremony."
+   },
+   {
+    "day": "13-15",
+    "title": "Toraja trekking",
+    "meals": "BLD",
+    "stay": "Tongkonan in the villages",
+    "text": "Three days and two nights in remote villages, with meals prepared by your cook. Back in Rantepao on day 15."
+   },
+   {
+    "day": "16",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "See what you missed or relax by the pool."
+   },
+   {
+    "day": "17",
+    "title": "Sengkang",
+    "meals": "B",
+    "stay": "Hotel in Sengkang",
+    "text": "Watch silk being woven in Lempangan and enjoy coffee and fried banana in the floating village at sunset."
+   },
+   {
+    "day": "18",
+    "title": "To Bira",
+    "meals": "B",
+    "stay": "Hotel in Bira",
+    "text": "Stop at the Bugis museum in Watampone and at the wooden boat builders of Bonto Bahari."
+   },
+   {
+    "day": "19-20",
+    "title": "Bira beach",
+    "meals": "B",
+    "stay": "Hotel in Bira",
+    "text": "Two free days on fine white sand. Snorkel, dive or visit Liukang Island."
+   },
+   {
+    "day": "21",
+    "title": "Fly to Bali",
+    "meals": "B",
+    "stay": "Hotel in Ubud",
+    "text": "Drive five hours to Makassar airport, fly to Bali and continue to Ubud."
+   },
+   {
+    "day": "22",
+    "title": "Cycling tour",
+    "meals": "B",
+    "stay": "Hotel in Ubud",
+    "text": "From Kintamani, with its view of Mount Batur, cycle through villages and rice fields."
+   },
+   {
+    "day": "23",
+    "title": "Free day in Ubud",
+    "meals": "B",
+    "stay": "Hotel in Ubud",
+    "text": "Visit galleries and the art market or relax by the pool."
+   },
+   {
+    "day": "24",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Free time until your transfer to the airport."
+   },
+   {
+    "day": "25",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Three days of village trekking in Toraja, a two-hour cave hike and a cycling tour."
+  ],
+  "season": [
+   "May to October",
+   "Usually the driest months on all three islands."
+  ],
+  "days": 25,
+  "nights": 22,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "How long is the cycling tour in Bali?",
+    "It is a one-day trip from Kintamani through villages and rice fields. We can swap it for another activity."
+   ]
+  ]
+ },
+ "moluccas-complete": {
+  "title": "Moluccas Complete",
+  "region": "moluccas",
+  "islands": [],
+  "route": [
+   "Ternate",
+   "Tidore",
+   "Ambon",
+   "Banda",
+   "Seram",
+   "Saparua"
+  ],
+  "photo": "zum-island",
+  "photos": [
+   "ternate-guards",
+   "nutmeg",
+   "seram-beach"
+  ],
+  "summary": "Every highlight of the original Spice Islands in one journey, with plenty of free days.",
+  "intro": "Cloves in the north, nutmeg in Banda and rainforest on Seram. This original route takes you to places that very few travellers see, at a pace that leaves room to rest.",
+  "highlights": [
+   "Ternate and Tidore, the clove islands",
+   "A night with a family on Tidore",
+   "Four nights on Banda",
+   "Two days in the Manusela rainforest",
+   "Pottery and forts on Saparua",
+   "Free days with optional activities"
+  ],
+  "transport": "Domestic flights, fast boat, longboat, chartered speedboat and car",
+  "stays": "Hotels and guesthouses, one village house and one jungle hut",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Jakarta",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight to Indonesia."
+   },
+   {
+    "day": "2",
+    "title": "Jakarta",
+    "meals": "B",
+    "stay": "Airport hotel, Jakarta",
+    "text": "Rest at a simple hotel near the airport before your night flight."
+   },
+   {
+    "day": "3",
+    "title": "To Ternate",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Fly to Ternate. The day is free, with an optional trip to Sulamadaha beach."
+   },
+   {
+    "day": "4",
+    "title": "Around Ternate",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "The Afo clove tree, four historic forts and Lake Tolire."
+   },
+   {
+    "day": "5",
+    "title": "Tidore",
+    "meals": "BD",
+    "stay": "Village house",
+    "text": "Visit the Sultanate museum and the Portuguese and Spanish forts, then stay with a family on the slopes of Kie Matubu."
+   },
+   {
+    "day": "6",
+    "title": "Village walk",
+    "meals": "BL",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Walk to mountain villages or climb the volcano, then return to Ternate."
+   },
+   {
+    "day": "7",
+    "title": "Free day",
+    "meals": "B",
+    "stay": "Villa Marasai, Ternate",
+    "text": "Relax, or take a longboat to Moti and Makian to snorkel and look for dolphins."
+   },
+   {
+    "day": "8",
+    "title": "Ternate to Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "A flight of about 1 hour and 20 minutes to the capital of the Moluccas."
+   },
+   {
+    "day": "9",
+    "title": "Free day in Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Enjoy Latuhalat beach or take a tour to the Peace Gong, the war memorial and Soya Atas."
+   },
+   {
+    "day": "10",
+    "title": "To Banda",
+    "meals": "B",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "Four to five hours by fast boat to the nutmeg islands."
+   },
+   {
+    "day": "11",
+    "title": "Ai Island",
+    "meals": "BL",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "A full day of snorkelling and beach on the best island for it."
+   },
+   {
+    "day": "12",
+    "title": "Banda Besar",
+    "meals": "BL",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "Walk between villages, meet a nutmeg planter of Dutch descent and snorkel at Belakang Salamun."
+   },
+   {
+    "day": "13",
+    "title": "Free day on Banda",
+    "meals": "B",
+    "stay": "Delfika 2 guesthouse, Banda",
+    "text": "Visit Fort Belgica or charter a boat to Hatta Island."
+   },
+   {
+    "day": "14",
+    "title": "Back to Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Return by fast boat."
+   },
+   {
+    "day": "15",
+    "title": "Free day in Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Time to rest or snorkel."
+   },
+   {
+    "day": "16",
+    "title": "To Sawai",
+    "meals": "BD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Fast boat to Seram, lunch in Masohi and a drive through the rainforest to the stilt village of Sawai."
+   },
+   {
+    "day": "17",
+    "title": "Snorkelling",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "The reefs of Tanjung Batu and a barbecue lunch on a small white island."
+   },
+   {
+    "day": "18",
+    "title": "Jungle river",
+    "meals": "BLD",
+    "stay": "Jungle hut",
+    "text": "Up the Salawai River by longboat, past sago makers, to a waterfall and a simple hut in the forest."
+   },
+   {
+    "day": "19",
+    "title": "Rainforest birds",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "An early bird walk and a trek through primary forest. Your guide shows how he climbs a 40-metre tree. Visit the bird rescue centre near Masihulang."
+   },
+   {
+    "day": "20",
+    "title": "Free day in Sawai",
+    "meals": "BLD",
+    "stay": "Lisar Bahari Guesthouse, Sawai",
+    "text": "Swim, walk through the village or simply enjoy the view."
+   },
+   {
+    "day": "21",
+    "title": "To Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "Chartered speedboat from Seram and a half-day tour of the island."
+   },
+   {
+    "day": "22",
+    "title": "Around Saparua",
+    "meals": "B",
+    "stay": "Hotel Perdana, Saparua",
+    "text": "The fort, the villages of Booi and Haria, the potters of Ouw, sago cookies and a swim."
+   },
+   {
+    "day": "23",
+    "title": "Back to Ambon",
+    "meals": "B",
+    "stay": "Hotel Pacific, Ambon",
+    "text": "Return by fast boat, with a free afternoon."
+   },
+   {
+    "day": "24",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Fly to Jakarta and connect to your international flight."
+   },
+   {
+    "day": "25",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Island life with a jungle night, forest walks and many boat crossings."
+  ],
+  "season": [
+   "September to November, March and April",
+   "Usually the best balance of dry weather on Seram and calm sea around Banda."
+  ],
+  "days": 25,
+  "nights": 22,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "Can we shorten this tour?",
+    "Yes. North Moluccas, Banda and Seram with Saparua also work as separate tours of six to seven days."
+   ]
+  ]
+ },
+ "best-of-sulawesi": {
+  "title": "Best of Sulawesi",
+  "region": "sulawesi",
+  "islands": [],
+  "route": [
+   "Makassar",
+   "Toraja",
+   "Tentena",
+   "Togian",
+   "Gorontalo",
+   "Tangkoko",
+   "Bunaken"
+  ],
+  "photo": "togian",
+  "photos": [
+   "tarsier",
+   "waterfall-visitor",
+   "tongkonan-row"
+  ],
+  "summary": "Our most complete Sulawesi journey, with a Toraja trek, the Togian Islands and the wildlife of the north.",
+  "intro": "For travellers with time. This route combines three days of trekking in Toraja with island days in the Togians, and ends with tarsiers, black macaques and the reefs of Bunaken.",
+  "highlights": [
+   "Three-day trek between Torajan villages",
+   "Boat journey across Lake Poso",
+   "Two free days on the Togian Islands",
+   "Trek and hot spring near Gorontalo",
+   "Tarsiers and macaques in Tangkoko",
+   "Snorkelling and dolphins around Bunaken"
+  ],
+  "transport": "Car or van, public lake boat and ferry, speedboat and chartered boat",
+  "stays": "Hotels in towns, two nights in Torajan village houses, a resort on the Togian Islands and cottages on Bunaken",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Indonesia",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight to Makassar."
+   },
+   {
+    "day": "2",
+    "title": "Arrive in Makassar",
+    "meals": "",
+    "stay": "Hotel in Makassar",
+    "text": "We meet you at the airport in the evening and take you to your hotel."
+   },
+   {
+    "day": "3",
+    "title": "Makassar by becak",
+    "meals": "B",
+    "stay": "Hotel in Makassar",
+    "text": "Tour the city by cycle rickshaw: Fort Rotterdam, the sailing ships of Paotere and sunset on the boulevard."
+   },
+   {
+    "day": "4",
+    "title": "Bantimurung and Sengkang",
+    "meals": "B",
+    "stay": "Hotel in Sengkang",
+    "text": "Stop at Bantimurung waterfall, known for its butterflies. In Sengkang, take a motorised canoe across Lake Tempe, drink tea with a family in the floating village and return at sunset."
+   },
+   {
+    "day": "5",
+    "title": "Sengkang to Toraja",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "See how silk sarongs are made, then drive six to seven hours into the highlands with a coffee stop at Bambapuang."
+   },
+   {
+    "day": "6",
+    "title": "Toraja sites",
+    "meals": "B",
+    "stay": "Hotel Toraja Prince",
+    "text": "A full day at Lemo, Londa and Kete Kesu."
+   },
+   {
+    "day": "7-9",
+    "title": "Toraja trekking",
+    "meals": "B",
+    "stay": "Tongkonan in the villages",
+    "text": "Walk for three days through remote villages, sleeping two nights in traditional tongkonan houses. Your cook prepares local food, and you may be invited to a ceremony. Back in Rantepao on the afternoon of day 9."
+   },
+   {
+    "day": "10",
+    "title": "Toraja to Lake Poso",
+    "meals": "B",
+    "stay": "Hotel in Pendolo",
+    "text": "Drive to Central Sulawesi, with a break at a waterfall in the rainforest. Swim in the lake on arrival."
+   },
+   {
+    "day": "11",
+    "title": "By boat to Tentena",
+    "meals": "B",
+    "stay": "Hotel in Tentena",
+    "text": "A scenic three-hour trip on the public lake boat. In the afternoon, swim at the terraced Saluopa waterfall in the forest."
+   },
+   {
+    "day": "12",
+    "title": "Tentena to Ampana",
+    "meals": "B",
+    "stay": "Hotel in Ampana",
+    "text": "Five hours along the coast, with sea views and fishing villages, to the gateway to the Togian Islands."
+   },
+   {
+    "day": "13",
+    "title": "To the Togian Islands",
+    "meals": "B",
+    "stay": "Kadidiri Paradise Resort",
+    "text": "Cross by public ferry to Wakai in about five hours and continue by speedboat to Kadidiri beach."
+   },
+   {
+    "day": "14-15",
+    "title": "Togian Islands",
+    "meals": "BLD",
+    "stay": "Kadidiri Paradise Resort",
+    "text": "Two full days to snorkel, dive or visit the village that the Bajo people built on a coral atoll."
+   },
+   {
+    "day": "16",
+    "title": "Boat to Marisa and Gorontalo",
+    "meals": "B",
+    "stay": "Hotel in Gorontalo",
+    "text": "A chartered boat takes about five hours to Marisa, and a van continues to Gorontalo. In rough seas we return by ferry to Ampana instead and cross to Gorontalo on the night ferry from Pagimana."
+   },
+   {
+    "day": "17",
+    "title": "Gorontalo",
+    "meals": "B",
+    "stay": "Hotel in Gorontalo",
+    "text": "A free day. Optional visits include Fort Otanaha and Lahilote beach."
+   },
+   {
+    "day": "18",
+    "title": "Suwawa trek",
+    "meals": "B",
+    "stay": "Hotel in Gorontalo",
+    "text": "A half-day walk with local guides on the edge of Nani Wartabone National Park, with a swim at a waterfall and in the Lombongo hot spring."
+   },
+   {
+    "day": "19",
+    "title": "To Kotamobagu",
+    "meals": "B",
+    "stay": "Hotel in Kotamobagu",
+    "text": "A travel day, breaking the long journey to Manado."
+   },
+   {
+    "day": "20",
+    "title": "To Manado",
+    "meals": "B",
+    "stay": "Hotel in Manado",
+    "text": "Six more hours along the beautiful coast of North Sulawesi. The afternoon is free."
+   },
+   {
+    "day": "21",
+    "title": "Tangkoko",
+    "meals": "BLD",
+    "stay": "Homestay in Batuputih",
+    "text": "See the ancient waruga stone tombs at Sawangan. In the afternoon, enter Tangkoko with a ranger and watch tarsiers leave their tree to hunt insects."
+   },
+   {
+    "day": "22",
+    "title": "Macaques and Bunaken",
+    "meals": "B",
+    "stay": "Cottages on Bunaken",
+    "text": "Set out before dawn to find the black macaques, which live in groups of 70 to 200. After breakfast, return to Manado and cross to Bunaken by speedboat."
+   },
+   {
+    "day": "23-24",
+    "title": "Bunaken",
+    "meals": "BLD",
+    "stay": "Cottages on Bunaken",
+    "text": "Two free days to snorkel, dive or look for dolphins with your boatman."
+   },
+   {
+    "day": "25",
+    "title": "Departure",
+    "meals": "B",
+    "stay": "",
+    "text": "Boat to Manado and transfer to the airport."
+   },
+   {
+    "day": "26",
+    "title": "Arrive home",
+    "meals": "",
+    "stay": "",
+    "text": "End of your journey."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Three days of village trekking in Toraja, a half-day jungle walk and some long journeys by road and boat."
+  ],
+  "season": [
+   "May to October",
+   "Usually drier, with a calmer sea around the Togian Islands."
+  ],
+  "days": 26,
+  "nights": 25,
+  "note": "",
+  "hero": "",
+  "faq": [
+   [
+    "What happens if the sea is too rough to cross to Marisa?",
+    "We return by ferry to Ampana and cross to Gorontalo on the night ferry from Pagimana. The programme has room for this."
+   ]
+  ]
+ },
+ "sulawesi-moluccas": {
+  "title": "Sulawesi & North Moluccas",
+  "region": "combination",
+  "islands": [
+   "Sulawesi",
+   "Moluccas"
+  ],
+  "route": [
+   "Manado",
+   "Ternate",
+   "Halmahera",
+   "Morotai",
+   "Toraja",
+   "Bunaken"
+  ],
+  "photo": "zum-island",
+  "photos": [
+   "moluccas",
+   "toraja-ceremony",
+   "bunaken-boat"
+  ],
+  "summary": "A month of island hopping through the clove islands, Halmahera, Morotai and Sulawesi.",
+  "intro": "Our longest journey, for travellers who like to go where tourism has hardly begun. You sail between small islands with white beaches, follow the history of the Second World War on Morotai, and end in Toraja and Bunaken.",
+  "highlights": [
+   "Highlands and markets around Manado",
+   "Island hopping around Guraici",
+   "Beaches and lagoons of Halmahera",
+   "War history on Morotai",
+   "Three days in Toraja",
+   "Three days at Bunaken"
+  ],
+  "transport": "Domestic flights, speedboat, chartered boat and car",
+  "stays": "Hotels, an island resort on Lei-Lei and accommodation on Bunaken",
+  "included": [],
+  "itinerary": [
+   {
+    "day": "1",
+    "title": "Fly to Manado",
+    "meals": "",
+    "stay": "",
+    "text": "Your international flight via Singapore."
+   },
+   {
+    "day": "2",
+    "title": "Manado and the highlands",
+    "meals": "",
+    "stay": "Hotel in Manado",
+    "text": "Welcome to North Sulawesi. Your programme includes a highland tour to Tomohon market, the wooden house builders of Woloan, the green Lake Linow and the potters of Pulutan."
+   },
+   {
+    "day": "3",
+    "title": "To Ternate",
+    "meals": "",
+    "stay": "Hotel in Ternate",
+    "text": "Fly via Makassar, where your tour leader joins you for the rest of the trip."
+   },
+   {
+    "day": "4-5",
+    "title": "Ternate",
+    "meals": "",
+    "stay": "Hotel in Ternate",
+    "text": "Visit Fort Oranje, built by the Dutch in 1607, the Portuguese forts, the Kedaton museum and Lake Tolire."
+   },
+   {
+    "day": "6",
+    "title": "To Lei-Lei Island",
+    "meals": "",
+    "stay": "Lei-Lei Island",
+    "text": "A three-hour speedboat trip to a small island developed for ecotourism."
+   },
+   {
+    "day": "7-8",
+    "title": "Lei-Lei and Guraici",
+    "meals": "",
+    "stay": "Lei-Lei Island",
+    "text": "Two days by chartered boat between white beaches and coral reefs full of fish."
+   },
+   {
+    "day": "9",
+    "title": "Back to Ternate",
+    "meals": "",
+    "stay": "Hotel in Ternate",
+    "text": "Return by speedboat."
+   },
+   {
+    "day": "10",
+    "title": "Ternate",
+    "meals": "",
+    "stay": "Hotel in Ternate",
+    "text": "A free day, with an optional walk to the giant clove trees."
+   },
+   {
+    "day": "11",
+    "title": "To Tobelo",
+    "meals": "",
+    "stay": "Hotel in Tobelo",
+    "text": "Cross to Halmahera and drive four hours along bays and palm beaches, with a snorkelling stop near a Japanese shipwreck if time allows."
+   },
+   {
+    "day": "12-13",
+    "title": "Tobelo and Galela",
+    "meals": "",
+    "stay": "Hotel in Tobelo",
+    "text": "Explore the beaches of Tagalaya, Dorume, Kupa-Kupa and Luari, and the Blue Lagoon of Talaga Biru."
+   },
+   {
+    "day": "14",
+    "title": "To Morotai",
+    "meals": "",
+    "stay": "Daruba, Morotai",
+    "text": "About 2.5 hours by speedboat, weather permitting."
+   },
+   {
+    "day": "15-17",
+    "title": "Morotai",
+    "meals": "",
+    "stay": "Daruba, Morotai",
+    "text": "Three days of white beaches, coral reefs and small islands, and the story of the Allied base from which General MacArthur's forces moved on to the Philippines."
+   },
+   {
+    "day": "18",
+    "title": "Back to Halmahera",
+    "meals": "",
+    "stay": "Hotel in Tobelo",
+    "text": "A full day is kept free for the crossing."
+   },
+   {
+    "day": "19",
+    "title": "To Ternate",
+    "meals": "",
+    "stay": "Hotel in Ternate",
+    "text": "Drive to Sindangoli and cross by speedboat."
+   },
+   {
+    "day": "20",
+    "title": "Fly to Makassar",
+    "meals": "",
+    "stay": "Hotel in Makassar",
+    "text": "City tour of Fort Rotterdam and sunset at Paotere."
+   },
+   {
+    "day": "21",
+    "title": "Karst and caves",
+    "meals": "",
+    "stay": "Hotel in Pare-Pare",
+    "text": "Hike to caves with prehistoric paintings and meet the villagers on the way."
+   },
+   {
+    "day": "22",
+    "title": "To Toraja",
+    "meals": "",
+    "stay": "Hotel in Toraja",
+    "text": "Drive into the highlands with a view of Buntu Kabobong."
+   },
+   {
+    "day": "23-25",
+    "title": "Toraja",
+    "meals": "",
+    "stay": "Hotel in Toraja",
+    "text": "Three days of villages, burial sites, a full-day walk and perhaps a ceremony."
+   },
+   {
+    "day": "26",
+    "title": "Sengkang",
+    "meals": "",
+    "stay": "Hotel in Sengkang",
+    "text": "Silk weaving in Lempangan and a canoe trip on Lake Tempe."
+   },
+   {
+    "day": "27",
+    "title": "Bantimurung and Manado",
+    "meals": "",
+    "stay": "Hotel in Manado",
+    "text": "Visit the waterfall and its butterflies, then fly north."
+   },
+   {
+    "day": "28-30",
+    "title": "Bunaken",
+    "meals": "",
+    "stay": "Bunaken Island",
+    "text": "Three days of snorkelling or diving, with a private boat."
+   },
+   {
+    "day": "31",
+    "title": "Departure",
+    "meals": "",
+    "stay": "",
+    "text": "Boat to Manado and transfer to the airport."
+   }
+  ],
+  "difficulty": [
+   "Moderate",
+   "Mostly easy, but with many boat crossings and a full-day walk in Toraja."
+  ],
+  "season": [
+   "All year",
+   "Sea conditions in the North Moluccas change quickly, so the programme has spare days."
+  ],
+  "days": 31,
+  "nights": 30,
+  "note": "Boat times in the North Moluccas depend on the weather, so the programme leaves room for changes.",
+  "hero": "",
+  "faq": [
+   [
+    "What makes Morotai special?",
+    "It has white beaches, reefs and small islands, and it was an important Allied air base in the Second World War."
+   ]
+  ]
+ }
+}

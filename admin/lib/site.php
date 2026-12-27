@@ -215,6 +215,12 @@ function fill_page(string $path, string $html): string
     }, $html);
 }
 
+/** What is the same on every page: shared texts, testimonials, partners, logo and contact details. */
+function finish(string $html): string
+{
+    return settings_page(reviews_page(shared_texts($html)), settings());
+}
+
 /** The finished page at an address, or null when there is none. */
 function site_page(string $path): ?string
 {
@@ -223,15 +229,15 @@ function site_page(string $path): ?string
         $changed = array_filter(items('tour'), fn($item) => $item['data'] || $item['hidden']);
         if ($changed) {
             $tour = tours()[$m[1]] ?? null;
-            if ($tour) return settings_page(tour_page($tour), settings());
+            if ($tour) return finish(tour_page($tour));
             $region = (items('tour')[$m[1]]['data'] ?? site_data('tours')[$m[1]] ?? null)['region'] ?? null;
             if ($region) throw new Moved($region === 'combination' ? '/island-combinations/' : "/destinations/$region/");
             return null;
         }
     }
-    if (is_file($file)) return settings_page(fill_page($path, file_get_contents($file)), settings());
+    if (is_file($file)) return finish(fill_page($path, page_texts($path, file_get_contents($file))));
     if (preg_match('~^/travel-info/([a-z0-9-]+)/$~', $path, $m)) {
-        foreach (articles() as $article) if ($article['slug'] === $m[1]) return settings_page(article_page($article), settings());
+        foreach (articles() as $article) if ($article['slug'] === $m[1]) return finish(article_page($article));
     }
     return null;
 }

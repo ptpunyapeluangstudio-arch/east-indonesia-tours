@@ -2,7 +2,7 @@
 // Checks that the dashboard writes the same HTML as build.py, and that it can find the standard contact details.
 //   python3 build.py && php check.php
 declare(strict_types=1);
-foreach (['core', 'site', 'maps', 'tours', 'settings'] as $file) require __DIR__ . "/admin/lib/$file.php";
+foreach (['core', 'site', 'maps', 'tours', 'settings', 'texts', 'reviews'] as $file) require __DIR__ . "/admin/lib/$file.php";
 
 // No database here: nothing has been changed
 $bad = 0;
@@ -28,6 +28,28 @@ foreach (['', 'tours/', 'destinations/', 'destinations/sulawesi/', 'island-combi
     $check("page /$page", fill_tours("/$page", $built) === $built);
 }
 
+// Testimonials and partners, and every text and photo that the dashboard can change
+$home = file_get_contents(__DIR__ . '/public/index.html');
+$about = file_get_contents(__DIR__ . '/public/about/index.html');
+$reviews = site_data('reviews');
+foreach ([[review($reviews['main'], true), $home], [reviews($reviews), $home], [partners($reviews), $home], [review($reviews['main']), $about], [partners($reviews), $about]] as $n => [$block, $html]) {
+    $check("testimonials $n", str_contains($html, $block));
+}
+$texts = site_data('texts');
+$slots = 0;
+foreach ($texts['pages'] as $name => $page) {
+    $built = file_get_contents(__DIR__ . "/public{$page['url']}index.html");
+    $check("page_in $name", page_in($name, array_column(page_slots($page), 'text', 'id') + array_column(page_slots($page), 'photo', 'id') + $page) === []);
+    foreach (page_slots($page) as $slot) {
+        $slots++;
+        $check("place $name {$slot['id']}", substr($built, $slot['at'], strlen($slot['html'])) === $slot['html']);
+        $check("same $name {$slot['id']}: {$slot['html']}", str_replace('</picture>', '', slot_html($slot, $slot['text'] ?? $slot['photo'])) === str_replace('</picture>', '', $slot['html'])
+            || preg_match('/&nbsp;|nowrap|\n| band-| hero-people|face-high/', $slot['html']));
+    }
+}
+$all = implode('', array_map(fn($page) => file_get_contents(__DIR__ . "/public{$page['url']}index.html"), $texts['pages']));
+foreach (page_slots($texts['shared']) as $slot) $check("shared {$slot['id']}", str_contains($all . file_get_contents(__DIR__ . '/admin/data/article.html'), $slot['before'] . $slot['html'] . $slot['after']));
+
 // With other settings nothing of the standard ones may be left over on any page
 $new = ['logo' => 'logo-1', 'name' => 'New & Name', 'tagline' => 'Travel', 'whatsapp' => '+62 800 000 0000', 'email' => 'new@example.com', 'email2' => '',
     'street' => 'New Street 1', 'street2' => '', 'city' => 'Newtown', 'postcode' => '1', 'facebook' => '', 'instagram' => 'https://www.instagram.com/new/', 'x' => '', 'linkedin' => ''];
@@ -41,5 +63,5 @@ foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator(__DIR__ . 
     preg_match_all('~<script type="application/ld\+json">(.*?)</script>~s', $made, $data);
     foreach ($data[1] as $json) $check("data $file", json_decode($json) !== null);
 }
-echo $bad ? "$bad wrong\n" : count($tours) . " tours and all pages the same\n";
+echo $bad ? "$bad wrong\n" : count($tours) . " tours, $slots texts and photos and all pages the same\n";
 exit($bad ? 1 : 0);

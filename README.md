@@ -22,7 +22,7 @@ After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visito
 
 ## Dashboard
 
-`admin/` is a small PHP and MySQL dashboard at https://eastindonesiatours.com/admin/ for tours, articles, photos, the gallery, the logo and the contact details. It is part of the Hostinger version only, not of the GitHub Pages demo. There is no build step and nothing to install besides PHP 8.1.
+`admin/` is a small PHP and MySQL dashboard at https://eastindonesiatours.com/admin/ for tours, page texts, articles, photos, the gallery, testimonials, the logo and the contact details. It is part of the Hostinger version only, not of the GitHub Pages demo. There is no build step and nothing to install besides PHP 8.1.
 
 Set up once in hPanel:
 
@@ -35,6 +35,8 @@ How it works:
 - Everything that is changed is in the database, uploaded photos in `eit-data/` next to `public_html`, so a new deploy does not touch them. Back up both
 - `.htaccess` sends every page through `admin/page.php`, which fills in the marks of the built pages (`<!--articles 3-->`, `<!--gallery name-->`, `<!--tours region-->`, `<!--picked ...-->`, `<!--count-->`) and keeps the result in `eit-data/cache/`. Without settings or database visitors get the page as built
 - Tours: a tour that was changed in the dashboard replaces the one in `src/tours/`. The others still come from there. "Versi asli website" in the dashboard brings a tour back to the version in `src/tours/`
+- Pages: `texts.py` lists every text and photo of the built pages in `admin/data/texts.json`, `admin/lib/texts.php` puts the changes in. A change belongs to the original text: when you change that text in `src/`, the change of the dashboard no longer applies and has to be made again
+- Testimonials and partner logos come from `src/reviews.json` until they are changed in the dashboard
 - Settings: the standard name, logo and contact details in the built pages are swapped for the new ones, see `admin/lib/settings.php`. When you change them in `src/`, change `DEFAULT_SETTINGS` too
 - `build.py` writes `admin/data/`: the pages around articles and tours, and the lists of tours, photos and places
 - `admin/lib/site.php`, `tours.php` and `maps.php` write the same HTML as `build.py` and `maps.py`. Change both together and run `python3 build.py && php check.php`, which compares all tours

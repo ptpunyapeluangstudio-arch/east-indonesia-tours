@@ -1,0 +1,60 @@
+{
+ "main": {
+  "photo": "/assets/img/wilco-112.webp",
+  "name": "Wilco PM de Jong",
+  "from": "marketingmoment.com",
+  "text": "I know Budin Nur as a true professional in the international travel trade. He deeply understands what modern travelers look for and where tourism is heading. I recommend Budin without hesitation to anyone planning an unforgettable journey through Indonesia."
+ },
+ "quotes": [
+  {
+   "photo": "/assets/img/jasper-112.webp",
+   "name": "Jasper Broers",
+   "from": "The Netherlands",
+   "text": "I came first time to Indonesia as a student, and since then my heart stays in this beautiful country. I have visited several areas of Indonesia, always with the advice of Mr. Budin and his travel company. Highly recommended."
+  },
+  {
+   "photo": "/assets/img/tonjes-112.webp",
+   "name": "Mr. & Mrs. Tonjes",
+   "from": "Drachten, The Netherlands",
+   "text": "Eastindonesiatours.com was our top choice list when we explore Indonesia. We had explored many parts of Indonesia within the last 18 years with this amazing organization."
+  },
+  {
+   "photo": "/assets/img/ton-anneke-112.webp",
+   "name": "Ton, Anneke, Jari & Jonne",
+   "from": "The Netherlands",
+   "text": "We have known Budin and his travel company for the last 5 years. We had arranged some tours with him. We really had a great time in Sumatra last year. Thanks!"
+  }
+ ],
+ "partners": [
+  {
+   "logo": "/assets/img/partner-asita.webp",
+   "w": 214,
+   "h": 140,
+   "name": "ASITA, Association of the Indonesian Tours and Travel Agencies"
+  },
+  {
+   "logo": "/assets/img/partner-gipi.webp",
+   "w": 251,
+   "h": 140,
+   "name": "GIPI, Indonesia Tourism Board"
+  },
+  {
+   "logo": "/assets/img/partner-indecon.webp",
+   "w": 300,
+   "h": 95,
+   "name": "Indecon, Indonesian Ecotourism Network"
+  },
+  {
+   "logo": "/assets/img/partner-pum.webp",
+   "w": 300,
+   "h": 133,
+   "name": "PUM Netherlands senior experts"
+  },
+  {
+   "logo": "/assets/img/partner-cbi.webp",
+   "w": 300,
+   "h": 113,
+   "name": "CBI, Ministry of Foreign Affairs of the Netherlands"
+  }
+ ]
+}

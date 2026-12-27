@@ -410,8 +410,39 @@ if (itemForm) {
     holder.dataset.ref = chosen.ref;
     $('img', holder)?.remove();
     holder.prepend(make('img', { src: chosen.thumb, alt: '' }));
-    if (holder.dataset.photo === 'photo' && chosen.w < 1200) say('Foto ini agak kecil. Untuk foto utama sebaiknya minimal 1200 piksel.', true);
+    if ((holder.dataset.photo === 'photo' || holder.matches('.wide-photo')) && chosen.w < 1200) say('Foto ini agak kecil. Untuk foto utama sebaiknya minimal 1200 piksel.', true);
   }));
+
+  // Any picture as a PNG of at most 800 pixels, the server makes the final sizes
+  const sendImage = async (file, use) => {
+    const source = make('img', { src: URL.createObjectURL(file) });
+    await source.decode().catch(() => { throw new Error('Gambar tidak bisa dibaca. Pakai PNG, JPG, WebP, atau SVG.'); });
+    const [width, height] = [source.naturalWidth || 600, source.naturalHeight || 600];
+    const scale = file.type === 'image/svg+xml' ? 800 / Math.max(width, height) : Math.min(1, 800 / Math.max(width, height));
+    const canvas = make('canvas', { width: Math.round(width * scale), height: Math.round(height * scale) });
+    canvas.getContext('2d').drawImage(source, 0, 0, canvas.width, canvas.height);
+    const data = new FormData();
+    data.append('photo', await new Promise((done) => { canvas.toBlob(done, 'image/png'); }), 'image.png');
+    data.append('use', use);
+    return (await send('logo-add', data)).logo;
+  };
+  const setImage = (field, src) => {
+    const image = $('img', field);
+    $('[data-key=photo]', field).value = src;
+    image.src = src;
+    image.hidden = !src;
+    const off = $('[data-image-off]', field);
+    if (off) off.hidden = !src;
+  };
+  itemForm.addEventListener('change', ({ target }) => {
+    const [file] = (target.matches('[data-image]') && target.files) || [];
+    if (!file) return;
+    attempt(async () => { setImage(target.closest('.image-field'), await sendImage(file, target.dataset.image)); });
+    target.value = '';
+  });
+  itemForm.addEventListener('click', ({ target }) => {
+    if (target.closest('[data-image-off]')) setImage(target.closest('.image-field'), '');
+  });
 
   const logoFile = $('[data-logo-file]', itemForm);
   if (logoFile) {
@@ -422,16 +453,7 @@ if (itemForm) {
       const [file] = logoFile.files;
       logoFile.value = '';
       if (!file) return;
-      const source = make('img', { src: URL.createObjectURL(file) });
-      await source.decode().catch(() => { throw new Error('Logo tidak bisa dibaca. Pakai PNG, JPG, WebP, atau SVG.'); });
-      const [width, height] = [source.naturalWidth || 600, source.naturalHeight || 600];
-      const vector = file.type === 'image/svg+xml';
-      const scale = vector ? 800 / Math.max(width, height) : Math.min(1, 800 / Math.max(width, height));
-      const canvas = make('canvas', { width: Math.round(width * scale), height: Math.round(height * scale) });
-      canvas.getContext('2d').drawImage(source, 0, 0, canvas.width, canvas.height);
-      const data = new FormData();
-      data.append('photo', await new Promise((done) => { canvas.toBlob(done, 'image/png'); }), 'logo.png');
-      logo.value = (await send('logo-add', data)).logo;
+      logo.value = await sendImage(file, 'logo');
       image.src = `/media/${logo.value}-208.webp`;
       old.hidden = false;
       say('Logo siap. Klik Terbitkan untuk memakainya.');
@@ -460,7 +482,7 @@ if (itemForm) {
     }
   };
   const { item } = itemForm.dataset;
-  const address = () => (item === 'settings' ? '/admin/?p=settings' : `/admin/?p=tour&name=${itemForm.dataset.name}`);
+  const address = () => `/admin/?p=${item}${itemForm.dataset.name === 'site' ? '' : `&name=${itemForm.dataset.name}`}`;
   $$('[data-save]', itemForm).forEach((node) => node.addEventListener('click', async () => {
     const published = node.dataset.save === '1';
     if (!await save(published)) return;
@@ -471,7 +493,7 @@ if (itemForm) {
     const view = window.open('', 'eit-preview');
     if (await save(false)) {
       history.replaceState(null, '', address());
-      view.location = `/admin/?p=preview&kind=${item}&name=${itemForm.dataset.name}`;
+      view.location = `/admin/?p=preview&kind=${item}&name=${itemForm.dataset.name}${item === 'reviews' ? '#reviews' : ''}`;
     } else view.close();
   });
   itemForm.addEventListener('submit', (event) => event.preventDefault());

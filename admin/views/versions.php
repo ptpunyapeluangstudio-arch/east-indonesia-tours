@@ -16,7 +16,7 @@
     <?php foreach ($list as $n => $v): ?>
     <li><a href="<?= h(item_page($kind, $name) . "&version={$v['id']}") ?>"><?= (new DateTime($v['created']))->format('d-m-Y H:i') ?></a> <small><?= h($v['who']) ?><?= $n ? '' : ', terbaru' ?></small></li>
     <?php endforeach ?>
-    <?php if (original($kind, $name)): ?><li><a href="<?= h(item_page($kind, $name) . '&version=original') ?>">Versi asli website</a></li><?php endif ?>
+    <?php if (original($kind, $name) !== null): ?><li><a href="<?= h(item_page($kind, $name) . '&version=original') ?>">Versi asli website</a></li><?php endif ?>
   </ul>
 </details>
 <?php endif ?>

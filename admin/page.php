@@ -2,7 +2,7 @@
 // Serves every public page, with the changes of the dashboard in it.
 // Without a dashboard, or when something is wrong with it, visitors simply get the page as it was built.
 declare(strict_types=1);
-foreach (['core', 'site', 'maps', 'tours', 'settings'] as $file) require __DIR__ . "/lib/$file.php";
+foreach (['core', 'site', 'maps', 'tours', 'settings', 'texts', 'reviews'] as $file) require __DIR__ . "/lib/$file.php";
 
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 if (!preg_match('~^/(([a-z0-9-]+/)*|sitemap\.xml)$~', $path) || str_starts_with($path, '/admin/')) $path = '/404/';
@@ -19,7 +19,7 @@ try {
         update_tables();
         $html = $path === '/404/' ? null : site_page($path);
         if (!$html) {  // not kept, or every wrong address would leave a file
-            $html = settings_page(file_get_contents(web_root() . '/404.html'), settings());
+            $html = finish(file_get_contents(web_root() . '/404.html'));
             $status = 404;
         } else {
             file_put_contents(data_dir('cache') . '/' . basename($cache), $html, LOCK_EX);

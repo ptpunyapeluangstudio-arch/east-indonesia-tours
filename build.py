@@ -8,6 +8,7 @@ src/pages/*.html  one file per page: "key: value" lines, a blank line, then HTML
 src/tours/*.md    one file per tour, see the README for the format
 src/shared/*.html blocks used on more than one page
 src/photos.json   caption, alt text and size of every photo
+src/reviews.json  testimonials and partner logos
 src/places.json   coordinates for the route maps, src/land.json holds the coastlines
 src/site.json     launch switch, Google Analytics ID and Search Console token
 """
@@ -18,13 +19,14 @@ from pathlib import Path
 from urllib.parse import quote
 
 import maps
+import texts
 
 ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 ADMIN = ROOT / 'admin/data'  # what the dashboard needs to know about the site
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '46'  # raise after every change to the CSS, JS or icons
+VERSION = '47'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -35,6 +37,7 @@ REGIONS = {
 }
 MEALS = {'B': 'Breakfast', 'L': 'Lunch', 'D': 'Dinner'}
 PHOTOS = json.loads((SRC / 'photos.json').read_text())
+REVIEWS = json.loads((SRC / 'reviews.json').read_text())
 CONFIG = json.loads((SRC / 'site.json').read_text())
 
 
@@ -182,6 +185,26 @@ def quote_band(name, text='Share your dates and wishes. Get a custom route and h
     return expand((SRC / 'shared/quote-band.html').read_text().replace('[photo]', name).replace('[text]', text))
 
 
+# review(), reviews() and partners() in admin/lib/reviews.php write the same HTML
+def review(item, large=False):
+    face = f'<img src="{item["photo"]}" width="56" height="56" alt="" loading="lazy" decoding="async">' if item['photo'] else ''
+    return f'''<figure class="quote{' quote-large' if large else ''}">
+  <blockquote><p>{escape(item['text'], quote=False)}</p></blockquote>
+  <figcaption>{face}<span><strong class="notranslate">{escape(item['name'])}</strong> {escape(item['from'])}</span></figcaption>
+</figure>'''
+
+
+def reviews(_):
+    return ('<div class="quotes swipe" tabindex="0" role="group" aria-label="Guest reviews">\n'
+            + ''.join(review(item) + '\n' for item in REVIEWS['quotes']) + '</div>')
+
+
+def partners(_):
+    logos = ''.join(f'<li><img src="{p["logo"]}" width="{p["w"]}" height="{p["h"]}" alt="{escape(p["name"])}" loading="lazy" decoding="async"></li>\n'
+                    for p in REVIEWS['partners'])
+    return f'<h2 class="partners-title">Memberships and support</h2>\n<ul class="partners">\n{logos}</ul>'
+
+
 def shared(name):
     """A block of HTML used on more than one page."""
     return lambda _: expand((SRC / 'shared' / f'{name}.html').read_text())
@@ -193,7 +216,9 @@ COMPONENTS = {
     'reasons': shared('reasons'),
     'steps': shared('steps'),
     'articles': shared('articles'),
-    'partners': shared('partners'),
+    'main_quote': lambda size: review(REVIEWS['main'], size == 'large'),
+    'quotes': reviews,
+    'partners': partners,
     'quote_form': shared('quote-form'),
     'quote_band': lambda arg: quote_band(*arg.split('|')),
     'expedition': lambda arg: expedition(*arg.split('|')),
@@ -519,6 +544,7 @@ def save_data(name, data):
 def tour_data():
     """All tours, with the page around a tour, for the dashboard."""
     keys = ('title', 'region', 'islands', 'route', 'photo', 'photos', 'summary', 'intro', 'highlights', 'transport', 'stays', 'included', 'itinerary', 'difficulty', 'season')
+    save_data('reviews', REVIEWS)
     save_data('tours', {t['slug']: {**{key: t[key] for key in keys}, 'days': int(t['days']), 'nights': int(t['nights']),
                                     'note': t.get('note', ''), 'hero': t.get('hero', ''), 'faq': [t['faq']]} for t in TOURS})
     for name, data in (('places', maps.PLACES), ('land', maps.LAND), ('photos', PHOTOS), ('site', {'version': VERSION, 'tour_count': len(TOURS)})):
@@ -528,6 +554,21 @@ def tour_data():
     shell.write_text(re.sub(r'(<script type="application/ld\+json">\n).*?(\n</script>)', r'\1EIT-DATA\2', shell.read_text(), flags=re.S))
 
 
+def page_texts():
+    """Every text and photo of the pages that can be changed in the dashboard."""
+    blocks = {'Alasan memilih kami': COMPONENTS['reasons'](''), 'Cara memesan': COMPONENTS['steps'](''),
+              'Untuk agen perjalanan': COMPONENTS['agents'](''), 'Kartu Travel info': COMPONENTS['articles'](''),
+              'Ajakan di bawah halaman': quote_band('outrigger-sunset')}
+    common = texts.shared(blocks, LAYOUT)
+    pages = {}
+    for path in (SRC / 'pages').glob('*.html'):
+        page, _ = read_fields(path.read_text())
+        if path.stem != '404':
+            html = (OUT / page['url'].strip('/') / 'index.html').read_text()
+            pages[path.stem.removeprefix('destination-')] = {'url': page['url'], 'title': page['title'] if page['url'] != '/' else 'Home', **texts.page(html, common)}
+    save_data('texts', {'shared': common, 'pages': pages})
+
+
 def main():
     for path in sorted((SRC / 'pages').glob('*.html')):
         content_page(*read_fields(path.read_text()))
@@ -535,6 +576,7 @@ def main():
     gallery_data()
     tour_data()
     article_template()
+    page_texts()
     for tour in TOURS:
         tour_page(tour)
 

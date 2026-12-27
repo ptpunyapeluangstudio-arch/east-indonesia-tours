@@ -151,9 +151,10 @@ function update_tables(): void
 }
 
 /** Everything of one kind that was changed in the dashboard: name => data, draft, hidden, updated. */
-function items(string $kind): array
+function items(string $kind, ?array $preview = null): array
 {
     static $items = [];
+    if ($preview) return $items[$kind] = $preview + items($kind);  // for this request only
     if (!isset($items[$kind])) {
         $items[$kind] = [];
         foreach (q('SELECT * FROM eit_items WHERE kind = ? ORDER BY name', [$kind])->fetchAll() as $row) {

@@ -102,16 +102,28 @@ function settings_in(array $in, array $old): array
     return $s;
 }
 
-/** A square logo with a transparent background, in the sizes the website needs. */
-function add_logo(array $file): string
+/** A logo in the sizes the website needs, the face beside a testimonial or the logo of a partner. */
+function add_logo(array $file, string $use = 'logo'): string
 {
-    if (($file['error'] ?? 1) !== UPLOAD_ERR_OK || !is_uploaded_file($file['tmp_name'])) throw new Problem('Logo gagal di-upload. Coba lagi.');
+    if (($file['error'] ?? 1) !== UPLOAD_ERR_OK || !is_uploaded_file($file['tmp_name'])) throw new Problem('Gambar gagal di-upload. Coba lagi.');
     $info = @getimagesize($file['tmp_name']);
-    if (($info[2] ?? 0) !== IMAGETYPE_PNG || $info[0] * $info[1] > 4_000_000) throw new Problem('Logo tidak bisa dibaca. Pakai file PNG, JPG, WebP, atau SVG.');
-    if (max($info[0], $info[1]) < 150) throw new Problem('Logo terlalu kecil. Pakai gambar minimal 200 × 200 piksel.');
-    $image = @imagecreatefrompng($file['tmp_name']) ?: throw new Problem('Logo tidak bisa dibaca. Simpan ulang sebagai PNG.');
-    $name = 'logo-' . bin2hex(random_bytes(4));
+    if (($info[2] ?? 0) !== IMAGETYPE_PNG || $info[0] * $info[1] > 4_000_000) throw new Problem('Gambar tidak bisa dibaca. Pakai file PNG, JPG, WebP, atau SVG.');
+    if (max($info[0], $info[1]) < 112) throw new Problem('Gambar terlalu kecil. Pakai gambar minimal 200 × 200 piksel.');
+    $image = @imagecreatefrompng($file['tmp_name']) ?: throw new Problem('Gambar tidak bisa dibaca. Simpan ulang sebagai PNG.');
+    $name = "$use-" . bin2hex(random_bytes(4));
     $base = data_dir('photos') . "/$name";
+    if ($use !== 'logo') {
+        // A face fills its circle, from a little above the middle. A partner logo is at most 300 x 140
+        $side = min($info[0], $info[1]);
+        $scale = min(300 / $info[0], 140 / $info[1], 1);
+        [$x, $y, $from_w, $from_h, $w, $h] = $use === 'face' ? [intdiv($info[0] - $side, 2), intdiv($info[1] - $side, 3), $side, $side, 112, 112]
+            : [0, 0, $info[0], $info[1], max(1, (int) round($info[0] * $scale)), max(1, (int) round($info[1] * $scale))];
+        $small = imagecreatetruecolor($w, $h);
+        imagealphablending($small, false);
+        imagesavealpha($small, true);
+        imagecopyresampled($small, $image, 0, 0, $x, $y, $w, $h, $from_w, $from_h);
+        return imagewebp($small, "$base-$w.webp", 85) ? "/media/$name-$w.webp" : throw new Problem('Gambar tidak bisa disimpan di hosting.', 500);
+    }
     // Phones put the icon on a black field when it is transparent, so the largest one gets the ivory of the website
     foreach ([[208, 'webp', false], [64, 'png', false], [180, 'png', true]] as [$size, $kind, $filled]) {
         $square = imagecreatetruecolor($size, $size);

@@ -1,7 +1,7 @@
 <?php
 // The dashboard: pages for GET, one action per POST (JSON or a photo upload).
 declare(strict_types=1);
-foreach (['core', 'auth', 'clean', 'photos', 'site', 'maps', 'tours', 'settings', 'items', 'actions'] as $file) require __DIR__ . "/lib/$file.php";
+foreach (['core', 'auth', 'clean', 'photos', 'site', 'maps', 'tours', 'settings', 'texts', 'reviews', 'items', 'actions'] as $file) require __DIR__ . "/lib/$file.php";
 
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
@@ -50,7 +50,7 @@ try {
 if ($page === 'preview' && $user && isset($_GET['kind'])) {
     header("Content-Security-Policy: frame-ancestors 'none'");
     try {
-        echo item_preview($_GET['kind'] === 'settings' ? 'settings' : 'tour', is_string($_GET['name'] ?? null) ? $_GET['name'] : '');
+        echo item_preview(in_array($_GET['kind'], KINDS, true) ? $_GET['kind'] : 'tour', is_string($_GET['name'] ?? null) ? $_GET['name'] : '');
     } catch (Problem $e) {
         http_response_code($e->status);
         echo h($e->getMessage());
@@ -62,7 +62,7 @@ if ($page === 'preview' && $user) {
     $article = article((int) ($_GET['id'] ?? 0));
     if ($article && $article['name']) {
         header("Content-Security-Policy: frame-ancestors 'none'");
-        echo settings_page(article_page($article), settings());
+        echo finish(article_page($article));
     } else {
         header('Location: /admin/?p=articles');
     }
@@ -70,8 +70,8 @@ if ($page === 'preview' && $user) {
 }
 
 header("Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'");
-$pages = ['home' => 'Ringkasan', 'tours' => 'Paket wisata', 'articles' => 'Artikel', 'photos' => 'Pustaka foto', 'gallery' => 'Galeri', 'settings' => 'Pengaturan', 'account' => 'Akun'];
-$titles = $pages + ['article' => 'Tulis artikel', 'tour' => 'Ubah paket', 'login' => 'Masuk', 'setup' => $ready ? 'Password baru' : 'Pasang dashboard', 'problem' => 'Belum siap'];
+$pages = ['home' => 'Ringkasan', 'tours' => 'Paket wisata', 'pages' => 'Halaman', 'articles' => 'Artikel', 'photos' => 'Pustaka foto', 'gallery' => 'Galeri', 'reviews' => 'Testimoni & mitra', 'settings' => 'Pengaturan', 'account' => 'Akun'];
+$titles = $pages + ['article' => 'Tulis artikel', 'tour' => 'Ubah paket', 'page' => 'Ubah halaman', 'login' => 'Masuk', 'setup' => $ready ? 'Password baru' : 'Pasang dashboard', 'problem' => 'Belum siap'];
 if (!isset($titles[$page])) $page = 'home';
 $inside = $user && !in_array($page, ['login', 'setup', 'problem'], true);
 $asset = fn($file) => "/admin/$file?v=" . filemtime(__DIR__ . "/$file");

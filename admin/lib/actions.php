@@ -102,7 +102,7 @@ function run_action(string $action, array $in): array
             return delete_tour($in);
 
         case 'logo-add':
-            return ['logo' => add_logo($_FILES['photo'] ?? [])];
+            return ['logo' => add_logo($_FILES['photo'] ?? [], in_array($in['use'] ?? '', ['face', 'partner'], true) ? $in['use'] : 'logo')];
 
         case 'password':
             check_attempts("user:{$user['id']}");

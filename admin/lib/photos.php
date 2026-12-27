@@ -77,7 +77,7 @@ function photo_uses(array $photo): array
 {
     $uses = q('SELECT title FROM eit_articles WHERE photo_id = ? OR body LIKE ?', [$photo['id'], "%/media/{$photo['name']}-%"])->fetchAll(PDO::FETCH_COLUMN);
     if (q('SELECT 1 FROM eit_gallery WHERE photo_id = ?', [$photo['id']])->fetch()) $uses[] = 'Galeri';
-    foreach (q('SELECT kind, name FROM eit_items WHERE data LIKE ? OR draft LIKE ?', array_fill(0, 2, "%\"up:{$photo['name']}\"%"))->fetchAll() as $item) $uses[] = "Paket {$item['name']}";
+    foreach (q('SELECT kind, name FROM eit_items WHERE data LIKE ? OR draft LIKE ?', array_fill(0, 2, "%\"up:{$photo['name']}\"%"))->fetchAll() as $item) $uses[] = ['tour' => 'Paket ', 'page' => 'Halaman '][$item['kind']] . $item['name'];
     return $uses;
 }
 

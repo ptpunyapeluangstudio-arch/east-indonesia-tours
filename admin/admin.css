@@ -195,3 +195,19 @@ textarea { field-sizing: content; min-height: 4.5rem; max-height: 24rem; }
   [data-item] { padding-bottom: 5rem; }
   body:has([data-item]) .toast { bottom: 5.5rem; }
 }
+
+/* ---------- Pages, testimonials and partners ---------- */
+.part > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 32px; cursor: pointer; list-style: none; }
+.part > summary::-webkit-details-marker { display: none; }
+.part > summary h2 { margin: 0; }
+.part > summary::after { content: ""; flex: none; order: 3; width: 9px; height: 9px; margin-right: 4px; border: solid var(--soft); border-width: 0 2px 2px 0; rotate: 45deg; }
+.part[open] > summary::after { rotate: 225deg; }
+.part > summary .tag { margin-left: auto; }
+.part[open] > summary { margin-bottom: 1.25rem; }
+.photo-field { max-width: 340px; }
+.tips p:last-child { margin-bottom: 0; }
+.image-field { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1.15rem; }
+.image-field img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+.image-field.partner img { width: auto; max-width: 130px; height: auto; max-height: 64px; border-radius: 0; }
+.image-field .btn { margin: 0; }
+.image-field .btn input { position: absolute; width: 1px; height: 1px; opacity: 0; }

@@ -471,7 +471,7 @@ p.center { margin: 2.5rem 0 0; }
   .quote-form { padding: 2.5rem; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .trust, .tour-facts { grid-template-columns: repeat(4, 1fr); }
-  .quotes { grid-template-columns: repeat(3, 1fr); }
+  .quotes { grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); }
   .mosaic { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 150px; }
   .mosaic img { aspect-ratio: auto; }
   .mosaic .big { grid-column: span 2; grid-row: span 2; }

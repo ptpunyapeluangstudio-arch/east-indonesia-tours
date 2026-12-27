@@ -35,10 +35,18 @@ What happens on this day.
 
 The four cards are `{{expedition title|length|route|photo}}` lines in `src/pages/home.html`. They open the quote form, because these routes have no itinerary yet. Once a tour has its own file in `src/tours/`, link the card to that page.
 
-## Launch on eastindonesiatours.com
+## Launch on eastindonesiatours.com (Hostinger)
 
-1. Add the domain in Netlify (Domain management) and change the DNS records at the domain provider. Leave the MX and other email records as they are, or email will stop working.
-2. Set `live` to `true` in `src/site.json`, build and push. This lets Google index the site and sends the preview address to the real domain.
+The `hostinger` branch holds the version for the real domain, ready for `public_html`. `hostinger.py` makes it: it leaves out the Netlify files and writes `.htaccess` with https, the forwarding of old addresses, the 404 page and caching. It has no `noindex`, so Google may index it. To publish a change, run `build.py`, then:
+
+```bash
+rm -rf /tmp/host && python3 hostinger.py /tmp/host
+```
+
+Commit the contents of `/tmp/host` to the `hostinger` branch and push. The domain and the email are both at Hostinger: leave the DNS and MX records as they are. After an update, clear the cache in hPanel if the old version still shows.
+
+1. In hPanel, back up the old site, empty `public_html` and deploy the `hostinger` branch there (or upload the ZIP).
+2. Leave `live` in `src/site.json` at `false` while the GitHub Pages demo is in use. It only controls the Netlify and GitHub Pages copies.
 3. In Google Search Console, add the site. Put the code of the HTML tag method in `search_console_token`, build, push and verify. Then submit `https://eastindonesiatours.com/sitemap.xml`.
 4. Create a GA4 property and put its ID (`G-...`) in `ga4_id`. Visitors are asked for permission first. Clicks on WhatsApp are counted as `whatsapp_click`, sent quote forms as `generate_lead`.
 
@@ -50,7 +58,7 @@ The `gh-pages` branch holds a copy for https://ptpunyapeluangstudio-arch.github.
 rm -rf /tmp/pages && python3 pages.py /tmp/pages
 ```
 
-Commit the contents of `/tmp/pages` to the `gh-pages` branch and push. To use the real domain here instead of on Netlify, first set `live` to `true`; the script then leaves the subfolder out and adds the `CNAME` file.
+Commit the contents of `/tmp/pages` to the `gh-pages` branch and push. To use the real domain here instead of on Hostinger, first set `live` to `true`; the script then leaves the subfolder out and adds the `CNAME` file.
 
 ## Languages
 

@@ -81,7 +81,8 @@ $$('[data-form]').forEach((form) => form.addEventListener('submit', async (event
 $$('[data-post]').forEach((button) => button.addEventListener('click', () => {
   if (button.dataset.ask && !confirm(button.dataset.ask)) return;
   leaving = true;
-  attempt(() => send(button.dataset.post, { id: button.dataset.id }));
+  const { post, ask, ...data } = button.dataset;
+  attempt(() => send(post, data));
 }));
 
 // ---------- Uploads ----------
@@ -160,7 +161,8 @@ const askTexts = (title, first, values) => new Promise((done) => {
   form.addEventListener('submit', (event) => { event.preventDefault(); done([name.value.trim(), alt.value.trim()]); dialog.close(); });
 });
 
-const pickPhotos = (many) => new Promise((done) => {
+// The uploads, and with "site" also the photos that came with the website
+const pickPhotos = (many, site = false) => new Promise((done) => {
   const chosen = new Map();
   const list = make('ul', { className: 'photos' });
   const use = button('Pakai foto', 'btn', () => { done([...chosen.values()]); dialog.close(); });
@@ -179,11 +181,31 @@ const pickPhotos = (many) => new Promise((done) => {
     return pick;
   };
   const area = make('label', { className: 'drop' }, make('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', multiple: true }), make('b', { textContent: 'Upload foto baru' }));
-  const dialog = openDialog(false, make('h2', { textContent: 'Pilih foto' }), area, list,
+  const tabs = make('div', { className: 'pick-tabs' });
+  const search = make('input', { type: 'search', className: 'search', placeholder: 'Cari foto, contoh Toraja', ariaLabel: 'Cari foto' });
+  const show = async (source) => {
+    $$('button', tabs).forEach((tab) => tab.setAttribute('aria-pressed', String(tab.value === source)));
+    area.hidden = source !== 'photo-list';
+    search.value = '';
+    chosen.clear();
+    use.disabled = true;
+    list.replaceChildren();
+    await attempt(async () => (await send(source)).photos.forEach((photo) => add(photo)));
+  };
+  [['photo-list', 'Foto upload'], ['site-photos', 'Foto website']].forEach(([value, text]) => {
+    const tab = button(text, '', () => show(value));
+    tab.value = value;
+    tabs.append(tab);
+  });
+  tabs.hidden = !site;
+  search.addEventListener('input', () => {
+    $$('li', list).forEach((item) => { item.hidden = !`${item.textContent} ${$('img', item).alt}`.toLowerCase().includes(search.value.trim().toLowerCase()); });
+  });
+  const dialog = openDialog(false, make('h2', { textContent: 'Pilih foto' }), tabs, area, search, list,
     make('div', { className: 'dialog-end' }, button('Batal', 'btn plain', () => dialog.close()), use));
   dialog.addEventListener('close', () => done([]));
   dropArea(area, (photo) => add(photo, true).click());
-  attempt(async () => (await send('photo-list')).photos.forEach((photo) => add(photo)));
+  show(site ? 'site-photos' : 'photo-list');
 });
 
 // ---------- Photo library ----------
@@ -279,8 +301,188 @@ if (gallery) {
   addEventListener('beforeunload', (event) => { if (order().join() !== saved) event.preventDefault(); });
 }
 
-// ---------- Article ----------
+// ---------- Tours and settings ----------
 let leaving = false;
+$('[data-search]')?.addEventListener('input', (event) => {
+  const wanted = event.target.value.trim().toLowerCase();
+  $$('[data-tour]').forEach((row) => { row.hidden = !row.dataset.tour.includes(wanted); });
+  $$('[data-group]').forEach((group) => { group.hidden = !$('[data-tour]:not([hidden])', group); });
+});
+
+const itemForm = $('[data-item]');
+if (itemForm) {
+  const error = $('.error', itemForm);
+  const collect = () => {
+    const data = {};
+    $$('[name]', itemForm).forEach((field) => { data[field.name] = field.value; });
+    ['islands', 'highlights', 'included'].forEach((key) => { if (key in data) data[key] = data[key].split('\n'); });
+    $$('[data-rows]', itemForm).forEach((list) => {
+      data[list.dataset.rows] = $$('.row', list).map((row) => ({
+        ...Object.fromEntries($$('[data-key]', row).map((field) => [field.dataset.key, field.value])),
+        meals: $$('[data-meal]:checked', row).map((box) => box.dataset.meal).join(''),
+      }));
+    });
+    const route = $('[data-route]', itemForm);
+    if (route) {
+      data.route = $$('[data-place]', route).map((stop) => stop.dataset.place);
+      data.places = JSON.parse(route.dataset.places);
+    }
+    $$('[data-photo]', itemForm).forEach(({ dataset }) => {
+      if (dataset.photo === 'photos') (data.photos ??= []).push(dataset.ref); else data[dataset.photo] = dataset.ref;
+    });
+    return data;
+  };
+
+  // Rows and places can move, and go away
+  itemForm.addEventListener('click', (event) => {
+    const pressed = event.target.closest('[data-up], [data-down], [data-drop]');
+    if (!pressed) return;
+    const row = pressed.closest('li');
+    if ('up' in pressed.dataset) row.previousElementSibling?.before(row);
+    else if ('down' in pressed.dataset) row.nextElementSibling?.after(row);
+    else if (!row.matches('.row') || !$$('[data-key]:not([data-key=day])', row).some((field) => field.value) || confirm('Hapus baris ini?')) row.remove();
+    if (row.isConnected) pressed.focus();
+    checkDays();
+  });
+  const newRow = (key) => $(`[data-new=${key}]`, itemForm).content.firstElementChild.cloneNode(true);
+
+  const days = $('[data-days]', itemForm);
+  const checkDays = () => {
+    if (!days) return;
+    const last = $$('[data-rows=itinerary] [data-key=day]', itemForm).at(-1)?.value.split(/[-–]/).at(-1) ?? '';
+    const total = itemForm.elements.days.value;
+    days.textContent = last && last !== total ? `Program berakhir di hari ${last}, sedangkan lama paket ${total} hari.` : '';
+  };
+  $$('[data-add]', itemForm).forEach((add) => add.addEventListener('click', () => {
+    const list = $(`[data-rows=${add.dataset.add}]`, itemForm);
+    const last = $$('[data-key=day]', list).at(-1)?.value.split(/[-–]/).at(-1) ?? 0;
+    const row = newRow(add.dataset.add);
+    list.append(row);
+    if (add.dataset.add === 'itinerary') $('[data-key=day]', row).value = Number(last) + 1;
+    $('[data-key]:not([data-key=day])', row).focus();
+    checkDays();
+  }));
+  itemForm.addEventListener('input', checkDays);
+  checkDays();
+
+  const region = itemForm.elements.region;
+  if (region) {
+    const showIslands = () => { $('[data-islands]', itemForm).hidden = region.value !== 'combination'; };
+    region.addEventListener('change', showIslands);
+    showIslands();
+
+    const place = $('[data-place-name]', itemForm);
+    const spot = $('[data-place-spot]', itemForm);
+    const known = new Set($$('#places option').map((option) => option.value));
+    const route = $('[data-route]', itemForm);
+    const addPlace = () => {
+      const typed = place.value.trim();
+      if (!typed) return;
+      const name = [...known].find((other) => other.toLowerCase() === typed.toLowerCase()) ?? typed;
+      const places = JSON.parse(route.dataset.places);
+      if (!known.has(name) && !places[name]) {
+        const [lat, lon] = spot.value.split(',').map(Number);
+        if (spot.value && lat >= -12 && lat <= 8 && lon >= 94 && lon <= 142) {
+          route.dataset.places = JSON.stringify({ ...places, [name]: [lon, lat] });
+        } else {
+          if (spot.value) say('Koordinatnya bukan di Indonesia. Contoh: -4.130, 120.030', true);
+          $('[data-spot]', itemForm).hidden = false;
+          spot.focus();
+          return;
+        }
+      }
+      const stop = newRow('route');
+      stop.dataset.place = name;
+      $('span', stop).textContent = name;
+      route.append(stop);
+      place.value = '';
+      spot.value = '';
+      $('[data-spot]', itemForm).hidden = true;
+      place.focus();
+    };
+    $('[data-place-add]', itemForm).addEventListener('click', addPlace);
+    [place, spot].forEach((field) => field.addEventListener('keydown', (event) => { if (event.key === 'Enter') { event.preventDefault(); addPlace(); } }));
+  }
+
+  $$('[data-photo]', itemForm).forEach((holder) => holder.addEventListener('click', async () => {
+    const [chosen] = await pickPhotos(false, true);
+    if (!chosen) return;
+    holder.dataset.ref = chosen.ref;
+    $('img', holder)?.remove();
+    holder.prepend(make('img', { src: chosen.thumb, alt: '' }));
+    if (holder.dataset.photo === 'photo' && chosen.w < 1200) say('Foto ini agak kecil. Untuk foto utama sebaiknya minimal 1200 piksel.', true);
+  }));
+
+  const logoFile = $('[data-logo-file]', itemForm);
+  if (logoFile) {
+    const { logo } = itemForm.elements;
+    const image = $('[data-logo]', itemForm);
+    const old = $('[data-logo-old]', itemForm);
+    logoFile.addEventListener('change', () => attempt(async () => {
+      const [file] = logoFile.files;
+      logoFile.value = '';
+      if (!file) return;
+      const source = make('img', { src: URL.createObjectURL(file) });
+      await source.decode().catch(() => { throw new Error('Logo tidak bisa dibaca. Pakai PNG, JPG, WebP, atau SVG.'); });
+      const [width, height] = [source.naturalWidth || 600, source.naturalHeight || 600];
+      const vector = file.type === 'image/svg+xml';
+      const scale = vector ? 800 / Math.max(width, height) : Math.min(1, 800 / Math.max(width, height));
+      const canvas = make('canvas', { width: Math.round(width * scale), height: Math.round(height * scale) });
+      canvas.getContext('2d').drawImage(source, 0, 0, canvas.width, canvas.height);
+      const data = new FormData();
+      data.append('photo', await new Promise((done) => { canvas.toBlob(done, 'image/png'); }), 'logo.png');
+      logo.value = (await send('logo-add', data)).logo;
+      image.src = `/media/${logo.value}-208.webp`;
+      old.hidden = false;
+      say('Logo siap. Klik Terbitkan untuk memakainya.');
+    }));
+    old.addEventListener('click', () => { logo.value = ''; image.src = '/assets/img/logo-bird.webp'; old.hidden = true; });
+  }
+
+  let saved = JSON.stringify(collect());
+  const save = async (published) => {
+    const buttons = $$('[data-save], [data-look]', itemForm);
+    buttons.forEach((node) => { node.disabled = true; });
+    error.hidden = true;
+    const data = collect();
+    try {
+      const { name } = await send('item-save', { kind: itemForm.dataset.item, name: itemForm.dataset.name, published, data });
+      saved = JSON.stringify(data);
+      itemForm.dataset.name = name;
+      return true;
+    } catch (problem) {
+      error.textContent = problem.message;
+      error.hidden = false;
+      error.scrollIntoView({ block: 'nearest' });
+      return false;
+    } finally {
+      buttons.forEach((node) => { node.disabled = false; });
+    }
+  };
+  const { item } = itemForm.dataset;
+  const address = () => (item === 'settings' ? '/admin/?p=settings' : `/admin/?p=tour&name=${itemForm.dataset.name}`);
+  $$('[data-save]', itemForm).forEach((node) => node.addEventListener('click', async () => {
+    const published = node.dataset.save === '1';
+    if (!await save(published)) return;
+    sessionStorage.setItem('say', published ? 'Sudah tayang di website' : 'Draf tersimpan');
+    location.href = address();
+  }));
+  $('[data-look]', itemForm).addEventListener('click', async () => {
+    const view = window.open('', 'eit-preview');
+    if (await save(false)) {
+      history.replaceState(null, '', address());
+      view.location = `/admin/?p=preview&kind=${item}&name=${itemForm.dataset.name}`;
+    } else view.close();
+  });
+  itemForm.addEventListener('submit', (event) => event.preventDefault());
+  addEventListener('beforeunload', (event) => { if (!leaving && JSON.stringify(collect()) !== saved) event.preventDefault(); });
+}
+if (sessionStorage.getItem('say')) {
+  say(sessionStorage.getItem('say'));
+  sessionStorage.removeItem('say');
+}
+
+// ---------- Article ----------
 const editor = $('[data-article]');
 if (editor) {
   const body = $('[data-body]');

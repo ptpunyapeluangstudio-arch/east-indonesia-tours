@@ -89,6 +89,18 @@ function h(?string $text): string
     return htmlspecialchars((string) $text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+/** Text for the public pages, written exactly like escape() in build.py. */
+function esc(string $text, bool $quotes = true): string
+{
+    return str_replace('&#039;', '&#x27;', htmlspecialchars($text, ($quotes ? ENT_QUOTES : ENT_NOQUOTES) | ENT_SUBSTITUTE, 'UTF-8'));
+}
+
+/** Text for the address of a link. */
+function url_text(string $text): string
+{
+    return str_replace('%2F', '/', rawurlencode($text));
+}
+
 function slug(string $text): string
 {
     $ascii = function_exists('iconv') ? (string) @iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $text) : $text;
@@ -124,5 +136,30 @@ function create_tables(): void
         'eit_gallery (id INT AUTO_INCREMENT PRIMARY KEY, section VARCHAR(30) NOT NULL, pos INT NOT NULL,
             source VARCHAR(80) NULL UNIQUE, photo_id INT NULL, caption VARCHAR(120) NULL, alt VARCHAR(200) NULL, hidden TINYINT NOT NULL DEFAULT 0,
             KEY (section, pos), UNIQUE (section, photo_id), FOREIGN KEY (photo_id) REFERENCES eit_photos(id))',
+        // Tours and settings that were changed here, as JSON. Without "data" the website keeps its own text.
+        'eit_items (kind VARCHAR(20) NOT NULL, name VARCHAR(80) NOT NULL, data MEDIUMTEXT NULL, draft MEDIUMTEXT NULL,
+            hidden TINYINT NOT NULL DEFAULT 0, updated DATETIME NOT NULL, PRIMARY KEY (kind, name))',
+        'eit_versions (id INT AUTO_INCREMENT PRIMARY KEY, kind VARCHAR(20) NOT NULL, name VARCHAR(80) NOT NULL, data MEDIUMTEXT NOT NULL,
+            who VARCHAR(80) NOT NULL, created DATETIME NOT NULL, KEY (kind, name))',
     ] as $table) db()->exec("CREATE TABLE IF NOT EXISTS $table$end");
+}
+
+/** Adds the tables that came with a newer version of the dashboard. */
+function update_tables(): void
+{
+    if (!q("SHOW TABLES LIKE 'eit_versions'")->fetch()) create_tables();
+}
+
+/** Everything of one kind that was changed in the dashboard: name => data, draft, hidden, updated. */
+function items(string $kind): array
+{
+    static $items = [];
+    if (!isset($items[$kind])) {
+        $items[$kind] = [];
+        foreach (q('SELECT * FROM eit_items WHERE kind = ? ORDER BY name', [$kind])->fetchAll() as $row) {
+            foreach (['data', 'draft'] as $key) $row[$key] = $row[$key] === null ? null : json_decode($row[$key], true);
+            $items[$kind][$row['name']] = $row;
+        }
+    }
+    return $items[$kind];
 }

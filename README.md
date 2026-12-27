@@ -20,6 +20,18 @@ After changing CSS, JavaScript or icons, raise `VERSION` in `build.py` so visito
 - `src/redirects.txt`: addresses of the old website and where they lead now
 - `src/site.json`: launch switch, Google Analytics and Search Console
 
+## Articles from the admin panel
+
+Editors write articles on [Pages CMS](https://app.pagescms.org) and sign in with their email address. `.pages.yml` sets what they can change: only articles (`src/articles/*.json`) and photos (`src/uploads/`).
+
+Saving an article starts the workflow in `.github/workflows/publish.yml`. It builds `main` and commits the result to the `hostinger` branch, so everything on `main` goes online at that moment. Keep unapproved changes on another branch.
+
+- `articles.py` reads the articles and lets only safe HTML through
+- `uploads.py` makes small AVIF and WebP files without the location data (needs Pillow). Run it before `build.py`
+- `publish.sh FOLDER` does all steps into a checkout of the `hostinger` branch
+
+An article or photo with an error is left out and reported in the workflow log. The guides on Toraja and adventure travel are designed pages in `src/pages/` and are not in the panel.
+
 ## Add a tour
 
 Copy a file in `src/tours/`. The file name becomes the address. After the fields, write one block per day:

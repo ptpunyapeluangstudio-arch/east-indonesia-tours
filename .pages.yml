@@ -1,0 +1,71 @@
+# Admin panel on https://app.pagescms.org: what editors can change
+media:
+  - name: foto
+    label: Foto
+    icon: Image01
+    input: src/uploads
+    output: /uploads
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 10MB
+content:
+  - name: artikel
+    label: Artikel
+    icon: News01
+    type: collection
+    path: src/articles
+    format: json
+    filename: '{primary}.json'
+    subfolders: false
+    create: { label: Tulis artikel baru }
+    operations: { create: true, rename: false, delete: true }
+    view:
+      primary: title
+      fields: [title, date, published]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Judul
+        description: Dalam bahasa Inggris, singkat dan jelas. Alamat halaman dibuat dari judul pertama.
+        type: string
+        required: true
+        options: { maxlength: 65 }
+      - name: published
+        label: Tampilkan di website
+        description: Matikan untuk menyimpan sebagai draf. Draf tidak muncul di website.
+        type: boolean
+        default: false
+      - name: date
+        label: Tanggal
+        type: date
+        required: true
+      - name: summary
+        label: Ringkasan
+        description: Satu atau dua kalimat. Muncul di bawah judul, di kartu artikel dan di Google.
+        type: text
+        required: true
+        options: { maxlength: 180 }
+      - name: photo
+        label: Foto utama
+        description: Foto mendatar, lebar minimal 1600 piksel. Pakai foto milik sendiri atau yang sudah ada izinnya.
+        type: image
+        required: true
+        options: { media: foto }
+      - name: photo_alt
+        label: Keterangan foto utama
+        description: Apa yang terlihat di foto, dalam bahasa Inggris. Untuk Google dan pembaca tunanetra.
+        type: string
+        required: true
+        options: { maxlength: 160 }
+      - name: text
+        label: Isi artikel
+        description: Pakai Heading 2 untuk subjudul. Foto di dalam teks juga dikecilkan otomatis.
+        type: rich-text
+        required: true
+        options: { format: html, media: foto, switcher: false }
+settings:
+  commit:
+    templates:
+      create: 'Add {filename} from the admin panel'
+      update: 'Update {filename} from the admin panel'
+      delete: 'Delete {filename} from the admin panel'

@@ -7,6 +7,7 @@ src/layout.html   header, footer and <head> shared by every page
 src/pages/*.html  one file per page: "key: value" lines, a blank line, then HTML
 src/tours/*.md    one file per tour, see the README for the format
 src/shared/*.html blocks used on more than one page
+src/articles/*.json articles written in the admin panel, see articles.py and uploads.py
 src/photos.json   caption, alt text and size of every photo
 src/places.json   coordinates for the route maps, src/land.json holds the coastlines
 src/site.json     launch switch, Google Analytics ID and Search Console token
@@ -17,13 +18,14 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+import articles
 import maps
 
 ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'src', ROOT / 'public'
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '44'  # raise after every change to the CSS, JS or icons
+VERSION = '45'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -34,6 +36,8 @@ REGIONS = {
 }
 MEALS = {'B': 'Breakfast', 'L': 'Lunch', 'D': 'Dinner'}
 PHOTOS = json.loads((SRC / 'photos.json').read_text())
+UPLOADS = json.loads((SRC / 'uploads.json').read_text())  # written by uploads.py
+PHOTOS.update({upload['name']: upload for upload in UPLOADS.values()})
 CONFIG = json.loads((SRC / 'site.json').read_text())
 
 
@@ -74,7 +78,7 @@ def icon(name):
     return f'<svg class="icon{brand}" aria-hidden="true"><use href="/assets/icons.svg?v={VERSION}#{name}"/></svg>'
 
 
-def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
+def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False, alt=None):
     p = PHOTOS[name]
     base = f'/assets/img/photos/{name}'
     avif, webp = (', '.join(f'{base}-{w}.{kind} {w}w' for w in p['widths']) for kind in ('avif', 'webp'))
@@ -82,7 +86,7 @@ def photo(name, sizes='(min-width: 900px) 560px, 92vw', css='', eager=False):
     css = f' class="{css}"' if css else ''
     return (f'<picture{css}><source type="image/avif" srcset="{avif}" sizes="{sizes}">'
             f'<img src="{base}-{p["widths"][-1]}.webp" srcset="{webp}" sizes="{sizes}" '
-            f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"])}" {loading}></picture>')
+            f'width="{p["w"]}" height="{p["h"]}" alt="{escape(p["alt"] if alt is None else alt)}" {loading}></picture>')
 
 
 def figure(name, css='', sizes=''):
@@ -151,15 +155,53 @@ def picked_tours(slugs):
     return ''.join(tour_card(TOUR[s]) for s in slugs.split())
 
 
-def article_card(url, name, title, text):
+def article_card(url, name, title, text, alt=None):
     return f'''<li class="card">
-  {photo(name, '(min-width: 1000px) 380px, (min-width: 640px) 46vw, 92vw')}
+  {photo(name, '(min-width: 1000px) 380px, (min-width: 640px) 46vw, 92vw', alt=alt)}
   <div class="card-body">
     <h3><a href="{url}">{escape(title)}</a></h3>
     <p>{escape(text)}</p>
   </div>
 </li>
 '''
+
+
+def upload_name(src):
+    upload = UPLOADS.get(src.rsplit('/', 1)[-1]) if src.startswith('/uploads/') else None
+    return upload['name'] if upload else 'outrigger-sunset'
+
+
+def upload_picture(src, alt):
+    if not src.startswith('/uploads/') or src.rsplit('/', 1)[-1] not in UPLOADS:
+        return ''
+    name = upload_name(src)
+    tall = 'tall' if PHOTOS[name]['h'] > PHOTOS[name]['w'] else ''
+    return photo(name, '(min-width: 800px) 720px, 92vw', tall, alt=alt)
+
+
+def read_articles():
+    """Articles from the admin panel, newest first. A broken one is reported and left out."""
+    found = {}
+    taken = {'toraja', 'adventure-travel'}  # these have a file in src/pages/
+    for path in sorted((SRC / 'articles').glob('*.json')):
+        try:
+            article = articles.read_article(path, upload_name, upload_picture)
+        except Exception as error:
+            print(f'::error::Article {path.name} skipped: {error!r}')
+            continue
+        if article:
+            while not article['slug'] or article['slug'] in found or article['slug'] in taken:
+                article['slug'] = f"{article['slug'] or 'article'}-2"
+            article['url'] = f"/travel-info/{article['slug']}/"
+            found[article['slug']] = article
+    return sorted(found.values(), key=lambda a: (a['date'], a['title']), reverse=True)
+
+
+ARTICLES = read_articles()
+
+
+def new_articles(limit):
+    return ''.join(article_card(a['url'], a['photo'], a['title'], a['summary'], a['alt']) for a in ARTICLES[:int(limit or 1000)])
 
 
 def expedition(title, length, route, name):
@@ -187,6 +229,9 @@ def shared(name):
 
 COMPONENTS = {
     'article': lambda arg: article_card(*arg.split('|')),
+    'new_articles': new_articles,
+    'few_articles': lambda _: '' if ARTICLES else ' cards-2',
+    'guides': shared('guides'),
     'reasons': shared('reasons'),
     'steps': shared('steps'),
     'articles': shared('articles'),
@@ -231,7 +276,7 @@ def hero(page, trail, actions=''):
     if page.get('hero') == 'scene':  # taller than wide on a phone, so the photo is scaled up
         sizes = '(min-width: 900px) 73vw, 170vw'
     return f'''<section class="hero{' hero-wide' if wide else ''}{' hero-' + page['hero'] if page.get('hero') else ''}">
-  {photo(page['photo'], sizes, 'hero-photo', eager=True)}
+  {photo(page['photo'], sizes, 'hero-photo', eager=True, alt=page.get('alt'))}
   <div class="container hero-copy">
     {breadcrumbs(trail)}
     <p class="eyebrow">{escape(page['eyebrow'])}</p>
@@ -450,7 +495,7 @@ WRITTEN = []
 def write(url, title, description, body, data=(), photo_name='outrigger-sunset', filename='index.html'):
     if 'East Indonesia Tours' not in title and len(title) <= 38:
         title += ' | East Indonesia Tours'
-    graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1) if data else ''
+    graph = json.dumps({'@context': 'https://schema.org', '@graph': list(data)}, ensure_ascii=False, indent=1).replace('</', '<\\/') if data else ''
     values = {
         'title': escape(title), 'description': escape(description), 'canonical': SITE + url, 'body': body,
         'image': f'{SITE}/assets/img/og/{photo_name}.jpg', 'version': VERSION, 'ga4': CONFIG['ga4_id'],
@@ -469,8 +514,7 @@ def write(url, title, description, body, data=(), photo_name='outrigger-sunset',
         WRITTEN.append(url)
 
 
-def content_page(path):
-    page, body = read_fields(path.read_text())
+def content_page(page, body):
     url = page['url']
     organization = json.loads((SRC / 'organization.json').read_text())
     data = organization if url == '/' else organization[:1] if url in ('/about/', '/contact/') else []
@@ -491,9 +535,39 @@ def content_page(path):
           page.get('photo', 'outrigger-sunset'), page.get('filename', 'index.html'))
 
 
+def article_page(article):
+    day = article['date']
+    page = {'url': article['url'], 'parent': 'Travel info /travel-info/', 'title': article['title'],
+            'description': article['summary'], 'eyebrow': 'From our travel journal', 'lead': article['summary'],
+            'photo': article['photo'], 'alt': article['alt'], 'hero': 'scene', 'published': day.isoformat()}
+    more = ''.join(article_card(a['url'], a['photo'], a['title'], a['summary'], a['alt']) for a in ARTICLES if a is not article)
+    cards = re.findall(r'<li class="card">.*?</li>\n', more + expand((SRC / 'shared/guides.html').read_text()), re.S)[:3]
+    content_page(page, f'''
+<section class="section">
+  <div class="container narrow prose article">
+    <p class="small">Published <time datetime="{day.isoformat()}">{day.day} {day:%B %Y}</time></p>
+{article['text']}
+  </div>
+</section>
+<section class="section section-forest">
+  <div class="container">
+    <h2 class="center">Read More</h2>
+    <ul class="cards">
+{''.join(cards)}    </ul>
+  </div>
+</section>
+{{{{quote_band outrigger-sunset}}}}''')
+
+
 def main():
     for path in sorted((SRC / 'pages').glob('*.html')):
-        content_page(path)
+        content_page(*read_fields(path.read_text()))
+    for article in ARTICLES:
+        article_page(article)
+    for path in (OUT / 'travel-info').glob('*/index.html'):  # articles that were removed or hidden
+        if f'/travel-info/{path.parent.name}/' not in WRITTEN:
+            path.unlink()
+            path.parent.rmdir()
     for tour in TOURS:
         tour_page(tour)
 

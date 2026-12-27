@@ -271,6 +271,17 @@ p.center { margin: 2.5rem 0 0; }
 .link-row a:hover { background: var(--gold); color: var(--rainforest); }
 .prose h2 { margin: 2.75rem 0 .9rem; font-size: 2rem; }
 .prose img { width: 100%; margin-block: 1.75rem; border-radius: var(--radius); }
+.prose .tall { display: block; max-width: 480px; margin-inline: auto; }
+.article h3 { margin: 2rem 0 .7rem; }
+.article :is(ul, ol) { margin: 0 0 1rem; padding-left: 1.4rem; list-style: disc; }
+.article ol { list-style: decimal; }
+.article li { padding-block: .25rem; }
+.article li p { margin: 0; }
+.article li::marker { color: var(--gold); }
+.article blockquote { margin: 1.75rem 0; padding-left: 1.3rem; border-left: 3px solid var(--gold); color: var(--ivory); font-size: 1.2rem; }
+.article table { display: block; width: 100%; margin-block: 1.5rem; overflow-x: auto; border-collapse: collapse; }
+.article :is(th, td) { padding: .6rem .9rem; border: 1px solid rgb(232 224 207 / .2); text-align: left; vertical-align: top; }
+.article a { overflow-wrap: anywhere; }
 .bullets, .link-list { margin: 0 0 1rem; padding-left: 1.25rem; list-style: disc; }
 .bullets li, .link-list li { padding-block: .25rem; }
 .bullets li::marker { color: var(--gold); }

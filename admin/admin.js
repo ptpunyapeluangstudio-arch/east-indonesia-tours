@@ -62,6 +62,27 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && document.body.classList.contains('menu-open')) openMenu(false);
 });
 
+// A button to see what was typed, and a warning for spaces that were copied along
+$$('input[type=password]').forEach((input) => {
+  input.ariaLabel = input.parentElement.firstChild.textContent.trim();
+  const toggle = make('button', { type: 'button', className: 'reveal' }, icon('eye'));
+  const spaces = make('small', { className: 'spaces', textContent: 'Ada spasi di awal atau akhir. Hapus kalau tidak sengaja ikut tersalin.', hidden: true });
+  const show = (visible) => {
+    input.type = visible ? 'text' : 'password';
+    toggle.ariaPressed = String(visible);
+    toggle.title = visible ? 'Sembunyikan password' : 'Lihat password';
+    toggle.ariaLabel = toggle.title;
+  };
+  const box = make('span', { className: 'secret' });
+  input.replaceWith(box);
+  box.append(input, toggle);
+  box.after(spaces);
+  show(false);
+  toggle.addEventListener('click', () => { show(input.type === 'password'); input.focus(); });
+  input.addEventListener('input', () => { spaces.hidden = input.value === input.value.trim(); });
+  input.form.addEventListener('submit', () => show(false));
+});
+
 $$('[data-form]').forEach((form) => form.addEventListener('submit', async (event) => {
   event.preventDefault();
   const button = $('[type=submit]', form);

@@ -1270,31 +1270,31 @@
      "slots": [
       {
        "tag": "hero",
-       "html": "<section class=\"hero hero-wide hero-scene\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/valley-drive-400.avif 400w, /assets/img/photos/valley-drive-800.avif 800w, /assets/img/photos/valley-drive-1200.avif 1200w, /assets/img/photos/valley-drive-1493.avif 1493w\" sizes=\"(min-width: 900px) 73vw, 170vw\"><img src=\"/assets/img/photos/valley-drive-1493.webp\" srcset=\"/assets/img/photos/valley-drive-400.webp 400w, /assets/img/photos/valley-drive-800.webp 800w, /assets/img/photos/valley-drive-1200.webp 1200w, /assets/img/photos/valley-drive-1493.webp 1493w\" sizes=\"(min-width: 900px) 73vw, 170vw\" width=\"1493\" height=\"640\" alt=\"Travellers standing in the back of a white 4WD on a track through tall grass, with green mountains behind\" fetchpriority=\"high\"></picture>",
-       "photo": "valley-drive",
-       "id": "tfbe57ea0d",
-       "at": 5197
+       "html": "<section class=\"hero hero-wide hero-scene\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/grassland-drive-400.avif 400w, /assets/img/photos/grassland-drive-800.avif 800w, /assets/img/photos/grassland-drive-1200.avif 1200w, /assets/img/photos/grassland-drive-1600.avif 1600w\" sizes=\"(min-width: 900px) 73vw, 170vw\"><img src=\"/assets/img/photos/grassland-drive-1600.webp\" srcset=\"/assets/img/photos/grassland-drive-400.webp 400w, /assets/img/photos/grassland-drive-800.webp 800w, /assets/img/photos/grassland-drive-1200.webp 1200w, /assets/img/photos/grassland-drive-1600.webp 1600w\" sizes=\"(min-width: 900px) 73vw, 170vw\" width=\"1600\" height=\"600\" alt=\"Travellers standing in the back of a white 4WD on a track through wide green grassland, with a forested mountain behind\" fetchpriority=\"high\"></picture>",
+       "photo": "grassland-drive",
+       "id": "tfe24a2e03",
+       "at": 5200
       },
       {
        "tag": "eyebrow",
        "text": "Who we are",
        "html": "Who we are",
        "id": "tcef0b875a",
-       "at": 6187
+       "at": 6231
       },
       {
        "tag": "h1",
        "text": "Your Local Pathfinders Across Eastern Indonesia",
        "html": "Your Local Pathfinders Across Eastern Indonesia",
        "id": "t8fc3d1857",
-       "at": 6210
+       "at": 6254
       },
       {
        "tag": "lead",
        "text": "Based in Makassar, our locally run team unlocks remote islands and authentic adventures for curious travelers.",
        "html": "Based in Makassar, our locally run team unlocks remote islands and authentic adventures for curious travelers.",
        "id": "t66af5881e",
-       "at": 6283
+       "at": 6327
       }
      ],
      "title": "Your Local Pathfinders Across Eastern Indonesia"
@@ -1306,63 +1306,63 @@
        "text": "Our founder",
        "html": "Our founder",
        "id": "t703c0a89f",
-       "at": 6544
+       "at": 6588
       },
       {
        "tag": "h2",
        "text": "Meet Budin",
        "html": "Meet Budin",
        "id": "t1abd0af83",
-       "at": 6572
+       "at": 6616
       },
       {
        "tag": "p",
        "text": "For over 30 years, our founder Sahabuddin Nur—known simply as Budin—worked across the archipelago as a guide and tour leader, introducing European families and small groups to the hidden heart of Sulawesi.",
        "html": "For over 30 years, our founder Sahabuddin Nur—known simply as Budin—worked across the archipelago as a guide and tour leader, introducing European families and small groups to the hidden heart of Sulawesi.",
        "id": "t5df0c2a61",
-       "at": 6624
+       "at": 6668
       },
       {
        "tag": "p",
        "text": "In 2003, he turned that lifelong passion into East Indonesia Tours. Because we treat travelers like friends rather than tourists, many of our guests have returned to explore new islands with us for more than 20 years.",
        "html": "In 2003, he turned that lifelong passion into East Indonesia Tours. Because we treat travelers like friends rather than tourists, many of our guests have returned to explore new islands with us for more than 20 years.",
        "id": "t2f2ed03ed",
-       "at": 6849
+       "at": 6893
       },
       {
        "tag": "p",
        "text": "Today, our dedicated team designs every route from scratch around your curiosity—whether you want rugged jungle treks, rare wildlife, living traditions, or quiet coastlines.",
        "html": "Today, our dedicated team designs every route from scratch around your curiosity—whether you want rugged jungle treks, rare wildlife, living traditions, or quiet coastlines.",
        "id": "t53237b964",
-       "at": 7082
+       "at": 7126
       },
       {
        "tag": "photo",
        "html": "<picture><source type=\"image/avif\" srcset=\"/assets/img/photos/budin-400.avif 400w, /assets/img/photos/budin-800.avif 800w, /assets/img/photos/budin-960.avif 960w\" sizes=\"(min-width: 900px) 460px, 92vw\"><img src=\"/assets/img/photos/budin-960.webp\" srcset=\"/assets/img/photos/budin-400.webp 400w, /assets/img/photos/budin-800.webp 800w, /assets/img/photos/budin-960.webp 960w\" sizes=\"(min-width: 900px) 460px, 92vw\" width=\"960\" height=\"800\" alt=\"Sahabuddin Nur smiling with a thumbs up in front of green rice fields and mountains\" loading=\"lazy\" decoding=\"async\"></picture>",
        "photo": "budin",
        "id": "tc19bd0cab",
-       "at": 7353
+       "at": 7397
       },
       {
        "tag": "photo-caption",
        "text": "Sahabuddin “Budin” Nur, our founder",
        "html": "Sahabuddin “Budin” Nur, our founder",
        "id": "t3b6a2c740",
-       "at": 7949
+       "at": 7993
       },
       {
        "tag": "photo",
        "html": "<picture><source type=\"image/avif\" srcset=\"/assets/img/photos/makassar-group-400.avif 400w, /assets/img/photos/makassar-group-800.avif 800w, /assets/img/photos/makassar-group-1200.avif 1200w, /assets/img/photos/makassar-group-1439.avif 1439w\" sizes=\"(min-width: 900px) 700px, 92vw\"><img src=\"/assets/img/photos/makassar-group-1439.webp\" srcset=\"/assets/img/photos/makassar-group-400.webp 400w, /assets/img/photos/makassar-group-800.webp 800w, /assets/img/photos/makassar-group-1200.webp 1200w, /assets/img/photos/makassar-group-1439.webp 1439w\" sizes=\"(min-width: 900px) 700px, 92vw\" width=\"1439\" height=\"774\" alt=\"Group of travellers giving a thumbs up on the Makassar waterfront, with a wooden ship and a mosque with many domes behind them\" loading=\"lazy\" decoding=\"async\"></picture>",
        "photo": "makassar-group",
        "id": "tb6e5df54c",
-       "at": 8037
+       "at": 8081
       },
       {
        "tag": "photo-caption",
        "text": "With our guests in Makassar",
        "html": "With our guests in Makassar",
        "id": "tcb547908f",
-       "at": 8847
+       "at": 8891
       }
      ],
      "title": "Meet Budin"
@@ -1374,56 +1374,56 @@
        "text": "Year founded",
        "html": "Year founded",
        "id": "td24ee9a78",
-       "at": 9013
+       "at": 9057
       },
       {
        "tag": "dd",
        "text": "2003",
        "html": "2003",
        "id": "t57a454ad4",
-       "at": 9034
+       "at": 9078
       },
       {
        "tag": "dt",
        "text": "Guiding expertise",
        "html": "Guiding expertise",
        "id": "tfb37c6d7d",
-       "at": 9065
+       "at": 9109
       },
       {
        "tag": "dd",
        "text": "30+ Years",
        "html": "30+ Years",
        "id": "tdb4d46dbb",
-       "at": 9091
+       "at": 9135
       },
       {
        "tag": "dt",
        "text": "Our office and home base",
        "html": "Our office and home base",
        "id": "ta1fd9cd73",
-       "at": 9127
+       "at": 9171
       },
       {
        "tag": "dd",
        "text": "Makassar",
        "html": "Makassar",
        "id": "t5709e6377",
-       "at": 9160
+       "at": 9204
       },
       {
        "tag": "dt",
        "text": "Ready to customize",
        "html": "Ready to customize",
        "id": "tb7224f76b",
-       "at": 9195
+       "at": 9239
       },
       {
        "tag": "dd",
        "text": "[jumlah paket] Routes",
        "html": "<!--count-->34<!--/count--> Routes",
        "id": "t94ab330da",
-       "at": 9222
+       "at": 9266
       }
      ],
      "title": "Angka penting"
@@ -1435,63 +1435,63 @@
        "text": "Our mission",
        "html": "Our mission",
        "id": "t376308bb2",
-       "at": 9404
+       "at": 9448
       },
       {
        "tag": "h2",
        "text": "Beyond Bali: The Road Less Travelled",
        "html": "Beyond Bali: The Road Less Travelled",
        "id": "t0addc1d19",
-       "at": 9430
+       "at": 9474
       },
       {
        "tag": "p",
        "text": "Most visitors never look past Bali. We exist to show you what lies further east: the untamed landscapes and welcoming communities of Sulawesi, Kalimantan, Maluku, and Papua.",
        "html": "Most visitors never look past Bali. We exist to show you what lies further east: the untamed landscapes and welcoming communities of Sulawesi, Kalimantan, Maluku, and Papua.",
        "id": "tb947c77bd",
-       "at": 9481
+       "at": 9525
       },
       {
        "tag": "p",
        "text": "Remote travel comes with complex logistics, and that is where we shine. Whether you are a couple, two friends, or an adventurous family, we handle every detail so you can focus on living like a local.",
        "html": "Remote travel comes with complex logistics, and that is where we shine. Whether you are a couple, two friends, or an adventurous family, we handle every detail so you can focus on living like a local.",
        "id": "ta94d7792b",
-       "at": 9668
+       "at": 9712
       },
       {
        "tag": "li",
        "text": "**100% Locally Owned:** Run by people who call these islands home.",
        "html": "<strong>100% Locally Owned:</strong> Run by people who call these islands home.",
        "id": "t69b9e43e2",
-       "at": 10036
+       "at": 10080
       },
       {
        "tag": "li",
        "text": "**Deep Regional Knowledge:** Decades of firsthand scouting across remote terrain.",
        "html": "<strong>Deep Regional Knowledge:</strong> Decades of firsthand scouting across remote terrain.",
        "id": "t897ccfb3e",
-       "at": 10232
+       "at": 10276
       },
       {
        "tag": "li",
        "text": "**Honest, Fair Pricing:** Transparent quotes with zero hidden middleman markups.",
        "html": "<strong>Honest, Fair Pricing:</strong> Transparent quotes with zero hidden middleman markups.",
        "id": "t95f2002f2",
-       "at": 10443
+       "at": 10487
       },
       {
        "tag": "li",
        "text": "**Community First:** We partner directly with local hosts, drivers, and village guides.",
        "html": "<strong>Community First:</strong> We partner directly with local hosts, drivers, and village guides.",
        "id": "t2642c020f",
-       "at": 10653
+       "at": 10697
       },
       {
        "tag": "li",
        "text": "**Responsible Travel:** Committed to protecting fragile ecosystems and living cultures.",
        "html": "<strong>Responsible Travel:</strong> Committed to protecting fragile ecosystems and living cultures.",
        "id": "tded719e65",
-       "at": 10870
+       "at": 10914
       }
      ],
      "title": "Beyond Bali: The Road Less Travelled"
@@ -1503,21 +1503,21 @@
        "text": "Fully Licensed & Internationally Trusted",
        "html": "Fully Licensed &amp; Internationally Trusted",
        "id": "t192eed422",
-       "at": 11094
+       "at": 11138
       },
       {
        "tag": "p",
        "text": "Operating under PT. Indonesia Timur Wisata, we are a fully licensed tour operator and proud member of ASITA, Indecon, and GIPI.",
        "html": "Operating under PT. Indonesia Timur Wisata, we are a fully licensed tour operator and proud member of ASITA, Indecon, and GIPI.",
        "id": "tead2812fc",
-       "at": 11151
+       "at": 11195
       },
       {
        "tag": "p",
        "text": "Our service standards have also been shaped through international collaboration with PUM Netherlands senior experts and CBI (the Dutch Centre for the Promotion of Imports from developing countries).",
        "html": "Our service standards have also been shaped through international collaboration with PUM Netherlands senior experts and CBI (the Dutch Centre for the Promotion of Imports from developing countries).",
        "id": "t48a301b10",
-       "at": 11290
+       "at": 11334
       }
      ],
      "title": "Fully Licensed & Internationally Trusted"
@@ -1529,49 +1529,49 @@
        "text": "How We Craft Your Journey",
        "html": "How We Craft Your Journey",
        "id": "t4f199c0b7",
-       "at": 13065
+       "at": 13109
       },
       {
        "tag": "h3",
        "text": "Share Your Vision",
        "html": "Share Your Vision",
        "id": "t3b690962a",
-       "at": 13139
+       "at": 13183
       },
       {
        "tag": "p",
        "text": "Message us on WhatsApp or via our form with your dates, group size, and dream destinations.",
        "html": "Message us on WhatsApp or via our form with your dates, group size, and dream destinations.",
        "id": "tb6e0d5b62",
-       "at": 13164
+       "at": 13208
       },
       {
        "tag": "h3",
        "text": "Co-Design Your Route",
        "html": "Co-Design Your Route",
        "id": "tcfc281236",
-       "at": 13279
+       "at": 13323
       },
       {
        "tag": "p",
        "text": "We refine the pace, stays, and activities together until every detail fits your style and budget.",
        "html": "We refine the pace, stays, and activities together until every detail fits your style and budget.",
        "id": "t12f6802d2",
-       "at": 13307
+       "at": 13351
       },
       {
        "tag": "h3",
        "text": "Arrive & Explore",
        "html": "Arrive &amp; Explore",
        "id": "t64ca4c86b",
-       "at": 13428
+       "at": 13472
       },
       {
        "tag": "p",
        "text": "Once confirmed, simply land—your local guide will be waiting at the airport to lead the way.",
        "html": "Once confirmed, simply land—your local guide will be waiting at the airport to lead the way.",
        "id": "t7334874e8",
-       "at": 13456
+       "at": 13500
       }
      ],
      "title": "How We Craft Your Journey"
@@ -1583,14 +1583,14 @@
        "html": "<section class=\"band band-rice-terraces\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/rice-terraces-400.avif 400w, /assets/img/photos/rice-terraces-800.avif 800w, /assets/img/photos/rice-terraces-1200.avif 1200w, /assets/img/photos/rice-terraces-1600.avif 1600w\" sizes=\"(min-width: 900px) 100vw, 170vw\"><img src=\"/assets/img/photos/rice-terraces-1600.webp\" srcset=\"/assets/img/photos/rice-terraces-400.webp 400w, /assets/img/photos/rice-terraces-800.webp 800w, /assets/img/photos/rice-terraces-1200.webp 1200w, /assets/img/photos/rice-terraces-1600.webp 1600w\" sizes=\"(min-width: 900px) 100vw, 170vw\" width=\"1600\" height=\"568\" alt=\"Bright green rice terraces climbing a hillside in Sulawesi\" loading=\"lazy\" decoding=\"async\"></picture>",
        "photo": "rice-terraces",
        "id": "teda1bcb7e",
-       "at": 14894
+       "at": 14938
       },
       {
        "tag": "lead",
        "text": "Send us your dates and travel wishes. Our local specialists will build a custom route and transparent quote just for you.",
        "html": "Send us your dates and travel wishes. Our local specialists will build a custom route and transparent quote just for you.",
        "id": "t4f36b8b86",
-       "at": 15787
+       "at": 15831
       }
      ],
      "title": "Ajakan di bawah halaman"

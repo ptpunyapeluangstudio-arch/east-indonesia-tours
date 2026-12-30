@@ -2349,5 +2349,17 @@
    1200,
    1493
   ]
+ },
+ "grassland-drive": {
+  "caption": "By 4WD across the grassland",
+  "alt": "Travellers standing in the back of a white 4WD on a track through wide green grassland, with a forested mountain behind",
+  "w": 1600,
+  "h": 600,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
  }
 }

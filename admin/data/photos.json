@@ -2373,5 +2373,17 @@
    1200,
    1493
   ]
+ },
+ "sawai-aerial": {
+  "caption": "Houses above the clear water, Sawai",
+  "alt": "Wooden houses with thatched roofs on stilts above clear green water, below a forested mountain",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }

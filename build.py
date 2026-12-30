@@ -26,7 +26,7 @@ SRC, OUT = ROOT / 'src', ROOT / 'public'
 ADMIN = ROOT / 'admin/data'  # what the dashboard needs to know about the site
 SITE = 'https://eastindonesiatours.com'
 WHATSAPP = 'https://wa.me/628114616461'
-VERSION = '47'  # raise after every change to the CSS, JS or icons
+VERSION = '48'  # raise after every change to the CSS, JS or icons
 
 REGIONS = {
     'sulawesi': 'Sulawesi',
@@ -253,10 +253,11 @@ def quote_url(tour):
 def hero(page, trail, actions=''):
     """Large photo behind the page title. Photos of 1200px and up fill the full width.
     "hero: people" in a page keeps people in the photo clear of the menu and the text,
-    "hero: scene" does the same for something in the middle of the photo, such as a ship."""
+    "hero: scene" does the same for something in the middle of the photo, such as a ship.
+    "hero: scene hero-left" is for a photo with its subject on the left, which moves it out from behind the text."""
     wide = PHOTOS[page['photo']]['widths'][-1] >= 1200
     sizes = '100vw' if wide else '(min-width: 900px) 62vw, 100vw'
-    if page.get('hero') == 'scene':  # taller than wide on a phone, so the photo is scaled up
+    if page.get('hero', '').startswith('scene'):  # taller than wide on a phone, so the photo is scaled up
         sizes = '(min-width: 900px) 73vw, 170vw'
     return f'''<section class="hero{' hero-wide' if wide else ''}{' hero-' + page['hero'] if page.get('hero') else ''}">
   {photo(page['photo'], sizes, 'hero-photo', eager=True)}

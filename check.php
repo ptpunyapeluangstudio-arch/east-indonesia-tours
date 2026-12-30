@@ -44,7 +44,7 @@ foreach ($texts['pages'] as $name => $page) {
         $slots++;
         $check("place $name {$slot['id']}", substr($built, $slot['at'], strlen($slot['html'])) === $slot['html']);
         $check("same $name {$slot['id']}: {$slot['html']}", str_replace('</picture>', '', slot_html($slot, $slot['text'] ?? $slot['photo'])) === str_replace('</picture>', '', $slot['html'])
-            || preg_match('/&nbsp;|nowrap|\n| band-| hero-people|face-high/', $slot['html']));
+            || preg_match('/&nbsp;|nowrap|\n| band-| hero-people| hero-left|face-high/', $slot['html']));
     }
 }
 $all = implode('', array_map(fn($page) => file_get_contents(__DIR__ . "/public{$page['url']}index.html"), $texts['pages']));

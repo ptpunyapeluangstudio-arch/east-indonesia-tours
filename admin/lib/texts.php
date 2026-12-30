@@ -66,7 +66,7 @@ function slot_photo(array $slot, string $ref): string
     }
     [$around] = explode('<picture', $slot['html']);
     // Some photos have their own crop in the CSS, which does not fit another photo
-    $around = preg_replace(['/ band-[a-z-]+/', '/ hero-people/'], ['', ' hero-scene'], $around);
+    $around = preg_replace(['/ band-[a-z-]+| hero-left/', '/ hero-people/'], ['', ' hero-scene'], $around);
     if (max($photo['widths']) < 1200) $around = str_replace(' hero-wide', '', $around);
     preg_match('/sizes="([^"]*)"/', $slot['html'], $sizes);
     preg_match('/<picture class="([^"]*)"/', $slot['html'], $css);

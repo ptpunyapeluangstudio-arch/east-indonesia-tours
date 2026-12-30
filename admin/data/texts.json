@@ -4281,31 +4281,31 @@
      "slots": [
       {
        "tag": "hero",
-       "html": "<section class=\"hero hero-wide hero-people\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/toraja-lookout-400.avif 400w, /assets/img/photos/toraja-lookout-800.avif 800w, /assets/img/photos/toraja-lookout-1200.avif 1200w, /assets/img/photos/toraja-lookout-1600.avif 1600w\" sizes=\"100vw\"><img src=\"/assets/img/photos/toraja-lookout-1600.webp\" srcset=\"/assets/img/photos/toraja-lookout-400.webp 400w, /assets/img/photos/toraja-lookout-800.webp 800w, /assets/img/photos/toraja-lookout-1200.webp 1200w, /assets/img/photos/toraja-lookout-1600.webp 1600w\" sizes=\"100vw\" width=\"1600\" height=\"1205\" alt=\"Two travellers seen from behind on a rock, looking out over rice fields and traditional Torajan roofs under a wide cloudy sky\" fetchpriority=\"high\"></picture>",
-       "photo": "toraja-lookout",
-       "id": "t2a68ecd98",
-       "at": 5896
+       "html": "<section class=\"hero hero-wide hero-scene\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/toraja-couple-400.avif 400w, /assets/img/photos/toraja-couple-800.avif 800w, /assets/img/photos/toraja-couple-1200.avif 1200w, /assets/img/photos/toraja-couple-1493.avif 1493w\" sizes=\"(min-width: 900px) 73vw, 170vw\"><img src=\"/assets/img/photos/toraja-couple-1493.webp\" srcset=\"/assets/img/photos/toraja-couple-400.webp 400w, /assets/img/photos/toraja-couple-800.webp 800w, /assets/img/photos/toraja-couple-1200.webp 1200w, /assets/img/photos/toraja-couple-1493.webp 1493w\" sizes=\"(min-width: 900px) 73vw, 170vw\" width=\"1493\" height=\"640\" alt=\"Two travellers seen from behind, hand in hand on a large rock, looking out over rice terraces and traditional Torajan houses\" fetchpriority=\"high\"></picture>",
+       "photo": "toraja-couple",
+       "id": "t3cce966e7",
+       "at": 5895
       },
       {
        "tag": "eyebrow",
        "text": "Good to know",
        "html": "Good to know",
        "id": "tb5dc7546a",
-       "at": 6879
+       "at": 6916
       },
       {
        "tag": "h1",
        "text": "Travel Info",
        "html": "Travel Info",
        "id": "t07c47b198",
-       "at": 6904
+       "at": 6941
       },
       {
        "tag": "lead",
        "text": "What to check, when to go and what to bring for a trip to the eastern islands.",
        "html": "What to check, when to go and what to bring for a trip to the eastern islands.",
        "id": "t699283753",
-       "at": 6941
+       "at": 6978
       }
      ],
      "title": "Travel Info"
@@ -4317,126 +4317,126 @@
        "text": "Entry rules change often. Always check the official websites below, or ask us, before you book your flights.",
        "html": "Entry rules change often. Always check the official websites below, or ask us, before you book your flights.",
        "id": "t0f2eb4b2c",
-       "at": 7223
+       "at": 7260
       },
       {
        "tag": "h2",
        "text": "Visa and entry",
        "html": "Visa and entry",
        "id": "t2535a3644",
-       "at": 7351
+       "at": 7388
       },
       {
        "tag": "p",
        "text": "Travellers from many countries can get a visa on arrival or apply for one online before departure. Your passport normally needs to be valid for at least six months after you arrive. Everyone also fills in an online arrival card shortly before travelling.",
        "html": "Travellers from many countries can get a visa on arrival or apply for one online before departure. Your passport normally needs to be valid for at least six months after you arrive. Everyone also fills in an online arrival card shortly before travelling.",
        "id": "t43d3f017d",
-       "at": 7378
+       "at": 7415
       },
       {
        "tag": "h2",
        "text": "Health",
        "html": "Health",
        "id": "t3ce97027b",
-       "at": 7871
+       "at": 7908
       },
       {
        "tag": "p",
        "text": "Ask your doctor or a travel clinic for advice at least six weeks before you leave, especially about vaccinations and malaria. Some of our destinations are remote, so take out travel insurance that covers medical evacuation.",
        "html": "Ask your doctor or a travel clinic for advice at least six weeks before you leave, especially about vaccinations and malaria. Some of our destinations are remote, so take out travel insurance that covers medical evacuation.",
        "id": "t36c6dae43",
-       "at": 7890
+       "at": 7927
       },
       {
        "tag": "h2",
        "text": "Best time to go",
        "html": "Best time to go",
        "id": "te768d8796",
-       "at": 8126
+       "at": 8163
       },
       {
        "tag": "p",
        "text": "Indonesia is large, and the seasons differ from island to island. We advise you for your exact route. A few useful dates:",
        "html": "Indonesia is large, and the seasons differ from island to island. We advise you for your exact route. A few useful dates:",
        "id": "tf530469fc",
-       "at": 8154
+       "at": 8191
       },
       {
        "tag": "li",
        "text": "The rice fields of Rammang-Rammang are at their greenest from May to August.",
        "html": "The rice fields of Rammang-Rammang are at their greenest from May to August.",
        "id": "tf50759043",
-       "at": 8315
+       "at": 8352
       },
       {
        "tag": "li",
        "text": "Whale sharks in Cenderawasih Bay are best seen from June to October, around new moon.",
        "html": "Whale sharks in Cenderawasih Bay are best seen from June to October, around new moon.",
        "id": "tbd372a8fd",
-       "at": 8407
+       "at": 8444
       },
       {
        "tag": "li",
        "text": "The Baliem Festival takes place once a year. Ask us for the dates.",
        "html": "The Baliem Festival takes place once a year. Ask us for the dates.",
        "id": "t50457205e",
-       "at": 8508
+       "at": 8545
       },
       {
        "tag": "li",
        "text": "Lake Tempe can be too shallow for boats in the dry season.",
        "html": "Lake Tempe can be too shallow for boats in the dry season.",
        "id": "t0f4ceb28d",
-       "at": 8590
+       "at": 8627
       },
       {
        "tag": "h2",
        "text": "What to pack",
        "html": "What to pack",
        "id": "t99604f550",
-       "at": 8672
+       "at": 8709
       },
       {
        "tag": "li",
        "text": "Light clothes that cover shoulders and knees for villages, mosques and ceremonies",
        "html": "Light clothes that cover shoulders and knees for villages, mosques and ceremonies",
        "id": "t8b5ed82bb",
-       "at": 8725
+       "at": 8762
       },
       {
        "tag": "li",
        "text": "High waterproof boots and leech socks for rainforest walks",
        "html": "High waterproof boots and leech socks for rainforest walks",
        "id": "tf9f3d40d6",
-       "at": 8822
+       "at": 8859
       },
       {
        "tag": "li",
        "text": "Binoculars for birdwatching and river trips",
        "html": "Binoculars for birdwatching and river trips",
        "id": "t4a791bde3",
-       "at": 8896
+       "at": 8933
       },
       {
        "tag": "li",
        "text": "A sheet sleeping bag and mosquito net for nights in huts and village houses",
        "html": "A sheet sleeping bag and mosquito net for nights in huts and village houses",
        "id": "t9df25b79d",
-       "at": 8955
+       "at": 8992
       },
       {
        "tag": "li",
        "text": "Your own mask and snorkel if you prefer a good fit",
        "html": "Your own mask and snorkel if you prefer a good fit",
        "id": "t368091de6",
-       "at": 9046
+       "at": 9083
       },
       {
        "tag": "li",
        "text": "Cash in rupiah, as cards are rarely accepted outside the cities",
        "html": "Cash in rupiah, as cards are rarely accepted outside the cities",
        "id": "tec61443df",
-       "at": 9112
+       "at": 9149
       }
      ],
      "title": "Visa and entry"
@@ -4448,91 +4448,91 @@
        "text": "Common Questions",
        "html": "Common Questions",
        "id": "t601d8806c",
-       "at": 9293
+       "at": 9330
       },
       {
        "tag": "summary",
        "text": "Can you change a tour to suit us?",
        "html": "Can you change a tour to suit us?",
        "id": "t578af7660",
-       "at": 9361
+       "at": 9398
       },
       {
        "tag": "p",
        "text": "Yes. All itineraries on this website are samples. We adapt the route, pace, hotels and budget, or design a completely new trip.",
        "html": "Yes. All itineraries on this website are samples. We adapt the route, pace, hotels and budget, or design a completely new trip.",
        "id": "tc9f4f3030",
-       "at": 9416
+       "at": 9453
       },
       {
        "tag": "summary",
        "text": "How much does a tour cost?",
        "html": "How much does a tour cost?",
        "id": "t9ce5ddc6c",
-       "at": 9582
+       "at": 9619
       },
       {
        "tag": "p",
        "text": "The price depends on your dates, group size and hotels. Send us these details and we will make you a quotation.",
        "html": "The price depends on your dates, group size and hotels. Send us these details and we will make you a quotation.",
        "id": "t648146255",
-       "at": 9630
+       "at": 9667
       },
       {
        "tag": "summary",
        "text": "Are meals included?",
        "html": "Are meals included?",
        "id": "t0deadda33",
-       "at": 9780
+       "at": 9817
       },
       {
        "tag": "p",
        "text": "Each day of an itinerary shows which meals are part of the programme. On houseboats and treks, a cook prepares your food.",
        "html": "Each day of an itinerary shows which meals are part of the programme. On houseboats and treks, a cook prepares your food.",
        "id": "tf4bb882c6",
-       "at": 9821
+       "at": 9858
       },
       {
        "tag": "summary",
        "text": "What kind of places do we stay in?",
        "html": "What kind of places do we stay in?",
        "id": "t9e2a10a84",
-       "at": 9981
+       "at": 10018
       },
       {
        "tag": "p",
        "text": "In towns we choose comfortable hotels. In remote areas you stay in guesthouses, village homes, houseboats or tents, always the best option available there.",
        "html": "In towns we choose comfortable hotels. In remote areas you stay in guesthouses, village homes, houseboats or tents, always the best option available there.",
        "id": "t837ba1d00",
-       "at": 10037
+       "at": 10074
       },
       {
        "tag": "summary",
        "text": "How fit do we need to be?",
        "html": "How fit do we need to be?",
        "id": "tecfdb13e5",
-       "at": 10231
+       "at": 10268
       },
       {
        "tag": "p",
        "text": "Most tours suit anyone who can walk for a few hours. Expeditions such as the Muller Range, Arfak and Korowai need good physical condition, and we say so on the tour page.",
        "html": "Most tours suit anyone who can walk for a few hours. Expeditions such as the Muller Range, Arfak and Korowai need good physical condition, and we say so on the tour page.",
        "id": "ta3f2d1e3e",
-       "at": 10278
+       "at": 10315
       },
       {
        "tag": "summary",
        "text": "Can we attend a funeral ceremony in Toraja?",
        "html": "Can we attend a funeral ceremony in Toraja?",
        "id": "tddea14e1e",
-       "at": 10487
+       "at": 10524
       },
       {
        "tag": "p",
        "text": "Often, yes. Ceremonies cannot be planned long in advance, but your guide knows what is happening and explains how to visit with respect.",
        "html": "Often, yes. Ceremonies cannot be planned long in advance, but your guide knows what is happening and explains how to visit with respect.",
        "id": "t66bc8c0b9",
-       "at": 10552
+       "at": 10589
       }
      ],
      "title": "Common Questions"
@@ -4544,7 +4544,7 @@
        "text": "Read More",
        "html": "Read More",
        "id": "t38066f4c5",
-       "at": 10809
+       "at": 10846
       }
      ],
      "title": "Read More"
@@ -4556,7 +4556,7 @@
        "html": "<section class=\"band band-rice-terraces\">\n  <picture class=\"hero-photo\"><source type=\"image/avif\" srcset=\"/assets/img/photos/rice-terraces-400.avif 400w, /assets/img/photos/rice-terraces-800.avif 800w, /assets/img/photos/rice-terraces-1200.avif 1200w, /assets/img/photos/rice-terraces-1600.avif 1600w\" sizes=\"(min-width: 900px) 100vw, 170vw\"><img src=\"/assets/img/photos/rice-terraces-1600.webp\" srcset=\"/assets/img/photos/rice-terraces-400.webp 400w, /assets/img/photos/rice-terraces-800.webp 800w, /assets/img/photos/rice-terraces-1200.webp 1200w, /assets/img/photos/rice-terraces-1600.webp 1600w\" sizes=\"(min-width: 900px) 100vw, 170vw\" width=\"1600\" height=\"568\" alt=\"Bright green rice terraces climbing a hillside in Sulawesi\" loading=\"lazy\" decoding=\"async\"></picture>",
        "photo": "rice-terraces",
        "id": "teda1bcb7e",
-       "at": 12466
+       "at": 12503
       }
      ],
      "title": "Ajakan di bawah halaman"

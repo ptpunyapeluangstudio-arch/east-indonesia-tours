@@ -2361,5 +2361,17 @@
    1200,
    1600
   ]
+ },
+ "toraja-couple": {
+  "caption": "Looking out over a village in Toraja",
+  "alt": "Two travellers seen from behind, hand in hand on a large rock, looking out over rice terraces and traditional Torajan houses",
+  "w": 1493,
+  "h": 640,
+  "widths": [
+   400,
+   800,
+   1200,
+   1493
+  ]
  }
 }
